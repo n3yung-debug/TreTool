@@ -1,0 +1,219 @@
+# poe2db /us/Ruby | extracted 2026-12-28T19:54:17.273Z | format: T# affix-name i<min item level>: text [tags]
+
+## Base Prefix
+- []
+  T1 Blasting i1: (4—6)% increased Area of Effect
+- [Armour]
+  T1 Armoured i1: (12—18)% increased Armour
+- []
+  T1 Shattering i1: Break (8—12)% increased Armour
+- [Damage,Attack]
+  T1 Combat i1: (8—12)% increased Attack Damage
+- []
+  T1 Protecting i1: (4—6)% increased Block chance
+- [Damage,Critical,Ailment]
+  T1 Rancorous i1: (12—18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits
+- [Damage]
+  T1 Exploiting i1: (16—24)% increased Damage against Enemies with Fully Broken Armour
+- [Damage,Elemental,Fire,Cold,Lightning]
+  T1 Prismatic i1: (8—12)% increased Elemental Damage
+- [Damage,Attack]
+  T1 Empowering i1: Empowered Attacks deal (12—18)% increased Damage
+- [Damage,Elemental,Fire]
+  T1 Flaming i1: (8—12)% increased Fire Damage
+- [Damage,Elemental,Fire]
+  T1 Searing i1: Damage Penetrates (6—9)% Fire Resistance
+- [Damage,Elemental,Fire,Ailment]
+  T1 Burning i1: (8—12)% increased Ignite Magnitude
+- [Damage,Attack]
+  T1 Beating i1: (9—12)% increased Damage with Maces
+  T1 Vicious i1: (9—12)% increased Damage with Swords
+- []
+  T1 Angry i1: +(1—2) to Maximum Rage
+- [Damage,Attack]
+  T1 Clashing i1: (8—12)% increased Melee Damage
+- [Minion]
+  T1 Companion i1: Minions have (5—8)% increased Area of Effect
+- [Life,Minion]
+  T1 Fortuitous i1: Minions have (8—12)% increased maximum Life
+- [Damage,Physical]
+  T1 Sharpened i1: (8—12)% increased Global Physical Damage
+- []
+  T1 Shielding i1: (20—30)% increased Armour, Evasion and Energy Shield from Equipped Shield
+- [Damage,Physical,Attack,Ailment]
+  T1 Haemorrhaging i1: (8—12)% increased Magnitude of Bleeding you inflict
+- [Damage]
+  T1 Retaliating i1: (12—18)% increased Thorns damage
+- [Damage]
+  T1 Shaman's i1: (12—16)% increased Totem Damage
+- [Life]
+  T1 Carved i1: (12—18)% increased Totem Life
+- [Damage]
+  T1 Yelling i1: (12—18)% increased Damage with Warcries
+- []
+  T1 Rallying i1: Banner Skills have (9—12)% increased Area of Effect
+- [Aura]
+  T1 Iconic i1: (16—24)% increased Presence Area of Effect
+- [Damage]
+  T1 Bestial i1: (5—15)% increased Damage while Shapeshifted
+  T1 Overgrown i1: (5—15)% increased Damage with Plant Skills
+
+## Base Suffix
+- []
+  T1 of Resonating i1: (12—18)% increased Armour Break Duration
+- [Physical,Attack,Ailment]
+  T1 of Haemophilia i1: (6—9)% increased Bleeding Duration
+- [Damage,Critical]
+  T1 of Potency i1: (12—18)% increased Critical Damage Bonus
+- [Elemental,Fire,Ailment]
+  T1 of Ignition i1: (12—18)% increased Flammability Magnitude
+- []
+  T1 of Lengthening i1: (6—9)% increased Skill Effect Duration
+- []
+  T1 of Fending i1: (8—12)% increased Knockback Distance
+- [Life]
+  T1 of Sacrifice i1: (4—6)% of Skill Mana Costs Converted to Life Costs
+- [Life]
+  T1 of Frenzy i1: (8—12)% increased amount of Life Leeched
+- [Life]
+  T1 of Regeneration i1: (6—9)% increased Life Regeneration rate
+- [Attack]
+  T1 of Thumping i1: (16—24)% increased Stun Buildup with Maces
+- [Elemental,Fire,Resistance]
+  T1 of the Phoenix i1: +1% to Maximum Fire Resistance
+- [Physical,Minion]
+  T1 of Confidence i1: Minions have (9—12)% additional Physical Damage Reduction
+- [Attack]
+  T1 of Raging i1: Gain 1 Rage on Melee Hit
+- []
+  T1 of Retribution i1: Gain (1—3) Rage when Hit by an Enemy
+- []
+  T1 of Stunning i1: (12—18)% increased Stun Buildup
+- []
+  T1 of Withstanding i1: (9—12)% increased Stun Threshold
+- [Speed]
+  T1 of Ancestry i1: (12—18)% increased Totem Placement speed
+- []
+  T1 of Rallying i1: (8—12)% increased Warcry Cooldown Recovery Rate
+- [Speed]
+  T1 of Lungs i1: (12—18)% increased Warcry Speed
+- []
+  T1 of Valour i1: (14—21)% increased Glory generation for Banner Skills
+- []
+  T1 of Inspiring i1: Banner Skills have (16—24)% increased Duration
+- [Physical]
+  T1 of Kinesis i1: Sand Disks have (4—6)% increased Area of Effect
+- [Physical]
+  T1 of Hurling i1: (4—6)% increased Sand Disk Travel Distance
+- [Physical,Elemental,Fire]
+  T1 of Apocalypse i1: (6—10)% Surpassing Chance to create an additional Fissure
+
+## Liquid Emotions Prefix
+- [Armour]
+  T1 Diluted Liquid Ire i1: (12—18)% increased Armour
+- [Damage,Elemental,Fire]
+  T1 Diluted Liquid Guilt i1: (8—12)% increased Fire Damage
+- [Damage,Physical]
+  T1 Diluted Liquid Greed i1: (8—12)% increased Global Physical Damage
+- [Damage,Attack]
+  T1 Liquid Paranoia i1: (8—12)% increased Attack Damage
+- []
+  T1 Concentrated Liquid Suffering i1: +(1—2) to Maximum Rage
+- []
+  T1 Potent Liquid Ferocity i1: (40—60)% increased Effect of Suffixes
+- []
+  T1 Potent Liquid Contempt i1: +1 Suffix Modifier allowed
+
+## Liquid Emotions Suffix
+- [Life]
+  T1 Liquid Envy i1: (4—6)% of Skill Mana Costs Converted to Life Costs
+- [Life]
+  T1 Liquid Disgust i1: (6—9)% increased Life Regeneration rate
+- [Attack]
+  T1 Liquid Despair i1: Gain 1 Rage on Melee Hit
+- [Damage,Critical]
+  T1 Concentrated Liquid Fear i1: (12—18)% increased Critical Damage Bonus
+- [Elemental,Fire,Resistance]
+  T1 Concentrated Liquid Isolation i1: +1% to Maximum Fire Resistance
+- []
+  T1 Potent Liquid Melancholy i1: Debilitate Enemies on Hit while you have an Emerald and a Sapphire socketed in your tree
+- []
+  T1 Potent Liquid Ferocity i1: (40—60)% increased Effect of Prefixes
+- []
+  T1 Potent Liquid Contempt i1: +1 Prefix Modifier allowed
+
+## Desecrated Modifiers Prefix
+- [Damage,Armour,Evasion,Energy Shield,Elemental,Fire,Lightning,Cold,Life,Minion,Physical,Ailment,Chaos,Aura,Caster,Attack]
+  T1 Lightless i1: (4—8)% increased Warcry Buff Effect(5—10)% increased Damage with Warcries
+  T1 Lightless i1: (5—10)% increased Armour(4—8)% increased Totem Damage
+  T1 Lightless i1: (5—10)% increased Evasion Rating(4—8)% increased Totem Damage
+  T1 Lightless i1: (5—10)% increased maximum Energy Shield(4—8)% increased Totem Damage
+  T1 Lightless i1: (4—8)% increased Fire DamageDamage Penetrates (4—7)% Fire Resistance
+  T1 Lightless i1: (4—8)% increased Lightning DamageDamage Penetrates (4—7)% Lightning Resistance
+  T1 Lightless i1: (4—8)% increased Cold DamageDamage Penetrates (4—7)% Cold Resistance
+  T1 Lightless i1: Companions deal (5—10)% increased DamageCompanions have (5—10)% increased maximum Life
+  T1 Lightless i1: (4—8)% increased Global Physical DamageBreak (4—8)% increased Armour
+  T1 Lightless i1: (4—8)% increased Elemental Damage(4—8)% increased Magnitude of Ailments you inflict
+  T1 Lightless i1: (4—8)% increased Chaos Damage(3—6)% increased Withered Magnitude
+  T1 Lightless i1: Minions have (4—8)% increased maximum Lifeminion area of effect +% [3,6]
+  T1 Lightless i1: (8—15)% increased Presence Area of EffectAura Skills have (2—4)% increased Magnitudes
+  T1 Lightless i1: (4—8)% increased Exposure Effect
+  T1 Lightless i1: (10—20)% increased Magnitude of Abyssal Wasting you inflict
+  T1 Lightless i1: (5—10)% increased Evasion Rating(4—8)% increased Thorns damage
+  T1 Lightless i1: (4—8)% increased Spell Damage(5—10)% increased Armour
+  T1 Lightless i1: (4—8)% increased Spell Damage(5—10)% increased Evasion Rating
+  T1 Lightless i1: (4—8)% increased Spell Damage(5—10)% increased maximum Energy Shield
+  T1 Lightless i1: (5—10)% increased Armour(4—8)% increased Attack Damage
+  T1 Lightless i1: (5—10)% increased Evasion Rating(4—8)% increased Attack Damage
+  T1 Lightless i1: (5—10)% increased maximum Energy Shield(4—8)% increased Attack Damage
+  T1 Lightless i1: (5—10)% increased ArmourMinions deal (4—8)% increased Damage
+  T1 Lightless i1: (5—10)% increased Evasion RatingMinions deal (4—8)% increased Damage
+  T1 Lightless i1: (5—10)% increased maximum Energy ShieldMinions deal (4—8)% increased Damage
+  T1 Lightless i1: (5—10)% increased Armour(4—8)% increased Thorns damage
+  T1 Lightless i1: (5—10)% increased maximum Energy Shield(4—8)% increased Thorns damage
+
+## Desecrated Modifiers Suffix
+- [Attribute]
+  T1 of the Abyss i1: (1—2)% increased Strength
+  T1 of the Abyss i1: (1—2)% increased Dexterity
+  T1 of the Abyss i1: (1—2)% increased Intelligence
+
+## Corrupted
+- [Attribute]
+  T1 CorruptionJewelStrength1 i1: +(4—6) to Strength
+- [Attribute]
+  T1 CorruptionJewelDexterity1 i1: +(4—6) to Dexterity
+- [Attribute]
+  T1 CorruptionJewelIntelligence1 i1: +(4—6) to Intelligence
+- [Elemental,Fire,Resistance]
+  T1 CorruptionJewelFireResist1 i1: +(5—10)% to Fire Resistance
+- [Elemental,Cold,Resistance]
+  T1 CorruptionJewelColdResist1 i1: +(5—10)% to Cold Resistance
+- [Elemental,Lightning,Resistance]
+  T1 CorruptionJewelLightningResist1 i1: +(5—10)% to Lightning Resistance
+- [Chaos,Resistance]
+  T1 CorruptionJewelChaosResist1 i1: +(3—7)% to Chaos Resistance
+- []
+  T1 CorruptionJewelMaimImmunity1 i1: Immune to Maim
+- []
+  T1 CorruptionJewelHinderImmunity1 i1: You cannot be Hindered
+- [Physical,Ailment]
+  T1 CorruptionJewelCorruptedBloodImmunity1 i1: Corrupted Blood cannot be inflicted on you
+- []
+  T1 CorruptionJewelBlindImmunity1 i1: Cannot be Blinded
+
+## Orb of Sacrifice
+- [Chaos,Resistance]
+  T1 CorruptionUpgradeJewelChaosResist1 i1: +(10—13)% to Chaos Resistance
+- [Elemental,Cold,Resistance]
+  T1 CorruptionUpgradeJewelColdResist1 i1: +(15—20)% to Cold Resistance
+- [Attribute]
+  T1 CorruptionUpgradeJewelDexterity1 i1: +(14—16) to Dexterity
+- [Elemental,Fire,Resistance]
+  T1 CorruptionUpgradeJewelFireResist1 i1: +(15—20)% to Fire Resistance
+- [Attribute]
+  T1 CorruptionUpgradeJewelIntelligence1 i1: +(14—16) to Intelligence
+- [Elemental,Lightning,Resistance]
+  T1 CorruptionUpgradeJewelLightningResist1 i1: +(15—20)% to Lightning Resistance
+- [Attribute]
+  T1 CorruptionUpgradeJewelStrength1 i1: +(14—16) to Strength

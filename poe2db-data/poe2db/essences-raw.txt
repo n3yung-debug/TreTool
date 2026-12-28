@@ -1,0 +1,388 @@
+# poe2db /us/Essence | extracted 2026-12-28T19:53:15.305Z
+Essence /97
+Lesser Essence of the Body
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour or Belt: +(30—39) to maximum Life
+Jewellery: +(20—29) to maximum Life
+Lesser Essence of the Mind
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Belt, Boots, Gloves, Helmet or Jewellery: +(25—34) to maximum Mana
+Lesser Essence of Enhancement
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour: (27—42)% increased Armour, Evasion and Energy Shield
+Lesser Essence of Abrasion
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (4—6) to (7—11) Physical Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (5—8) to (9—14) Physical Damage
+Lesser Essence of Flames
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (4—6) to (7—10) Fire Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (5—9) to (9—15) Fire Damage
+Lesser Essence of Ice
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (3—5) to (6—9) Cold Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (5—8) to (8—13) Cold Damage
+Lesser Essence of Electricity
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds 1 to (13—19) Lightning Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (1—2) to (17—25) Lightning Damage
+Lesser Essence of Ruin
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(4—7)% to Chaos Resistance
+Lesser Essence of Battle
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Martial Weapon: +(61—84) to Accuracy Rating
+Lesser Essence of Sorcery
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Wand: (24—26)% more Spell Damage
+Focus: (13—15)% more Spell Damage
+Staff: (38—43)% more Spell Damage
+Lesser Essence of Haste
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Melee Weapon: (11—13)% increased Attack Speed
+Ranged Weapon: (8—10)% increased Attack Speed
+Lesser Essence of the Infinite
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Equipment: +(9—12) to Strength, Dexterity or Intelligence
+Essence of the Body
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Belt, Body Armour, Helmet or Shield: +(100—119) to maximum Life
+Amulet, Boots, Gloves or Ring: +(80—99) to maximum Life
+Essence of the Mind
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Belt, Boots, Gloves or Helmet: +(65—79) to maximum Mana
+Jewellery: +(80—89) to maximum Mana
+Essence of Enhancement
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour: (56—67)% increased Armour, Evasion and Energy Shield
+Essence of Abrasion
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (10—15) to (18—26) Physical Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (13—20) to (23—34) Physical Damage
+Essence of Flames
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (20—24) to (32—37) Fire Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (27—34) to (41—52) Fire Damage
+Essence of Ice
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (17—20) to (26—32) Cold Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (23—28) to (35—43) Cold Damage
+Essence of Electricity
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (1—3) to (55—60) Lightning Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (1—4) to (73—81) Lightning Damage
+Essence of Ruin
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(8—11)% to Chaos Resistance
+Essence of Battle
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Martial Weapon: +(124—167) to Accuracy Rating
+Essence of Sorcery
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Wand: (32—36)% more Spell Damage
+Focus: (16—17)% more Spell Damage
+Staff: (51—57)% more Spell Damage
+Essence of Haste
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Melee Weapon: (17—19)% increased Attack Speed
+Ranged Weapon: (11—13)% increased Attack Speed
+Essence of the Infinite
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Equipment: +(17—20) to Strength, Dexterity or Intelligence
+Greater Essence of the Body
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Belt, Body Armour, Helmet or Shield: +(120—139) to maximum Life
+Amulet, Boots or Gloves: +(100—119) to maximum Life
+Greater Essence of the Mind
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Belt, Boots, Gloves or Helmet: +(80—89) to maximum Mana
+Jewellery: +(90—104) to maximum Mana
+Greater Essence of Enhancement
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour: (68—79)% increased Armour, Evasion and Energy Shield
+Greater Essence of Abrasion
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (16—24) to (28—42) Physical Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (21—32) to (36—54) Physical Damage
+Greater Essence of Flames
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (35—44) to (56—71) Fire Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (51—64) to (77—98) Fire Damage
+Greater Essence of Ice
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (31—38) to (47—59) Cold Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (42—53) to (64—81) Cold Damage
+Greater Essence of Electricity
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+One Handed Melee Weapon or Bow: Adds (1—6) to (85—107) Lightning Damage
+Two Handed Melee Weapon, Trap or Crossbow: Adds (1—8) to (117—149) Lightning Damage
+Greater Essence of Ruin
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(16—19)% to Chaos Resistance
+Greater Essence of Battle
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Martial Weapon, Gloves or Quiver: +(237—346) to Accuracy Rating
+Greater Essence of Sorcery
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Wand: (42—46)% more Spell Damage
+Focus: (18—19)% more Spell Damage
+Staff: (67—76)% more Spell Damage
+Greater Essence of Haste
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Melee Weapon: (23—25)% increased Attack Speed
+Ranged Weapon: (14—16)% increased Attack Speed
+Greater Essence of the Infinite
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Equipment: +(25—27) to Strength, Dexterity or Intelligence
+Perfect Essence of the Body
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Body Armour: (8—10)% increased maximum Life
+Perfect Essence of the Mind
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Ring: (4—6)% increased maximum Mana
+Perfect Essence of Enhancement
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Amulet: (20—30)% increased Global Armour, Evasion and Energy Shield
+Perfect Essence of Abrasion
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+One Handed Melee Weapon or Bow: Gain (15—20)% of Damage as Extra Physical Damage
+Two Handed Melee Weapon, Trap or Crossbow: Gain (25—33)% of Damage as Extra Physical Damage
+Perfect Essence of Flames
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+One Handed Melee Weapon or Bow: Gain (15—20)% of Damage as Extra Fire Damage
+Two Handed Melee Weapon, Trap or Crossbow: Gain (25—33)% of Damage as Extra Fire Damage
+Perfect Essence of Ice
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+One Handed Melee Weapon or Bow: Gain (15—20)% of Damage as Extra Cold Damage
+Two Handed Melee Weapon, Trap or Crossbow: Gain (25—33)% of Damage as Extra Cold Damage
+Perfect Essence of Electricity
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+One Handed Melee Weapon or Bow: Gain (15—20)% of Damage as Extra Lightning Damage
+Two Handed Melee Weapon, Trap or Crossbow: Gain (25—33)% of Damage as Extra Lightning Damage
+Perfect Essence of Ruin
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Body Armour: (10—15)% of Physical Damage from Hits taken as Chaos Damage
+Perfect Essence of Battle
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+One Handed Melee Weapon or Bow: +2 to Level of all Attack Skills
+Two Handed Melee Weapon, Trap or Crossbow: +3 to Level of all Attack Skills
+Perfect Essence of Sorcery
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Wand: +2 to Level of all Spell Skills
+Staff: +3 to Level of all Spell Skills
+Perfect Essence of Haste
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Martial Weapon: (20—25)% chance to gain Onslaught on Killing Hits with this Weapon
+Perfect Essence of the Infinite
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Amulet: (7—10)% increased Strength, Dexterity or Intelligence
+Lesser Essence of Seeking
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Martial Weapon: (17—26)% increased Critical Hit Chance
+Focus or Wand: (34—39)% increased Critical Hit Chance for Spells
+Staff: (50—59)% increased Critical Hit Chance for Spells
+Essence of Seeking
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Martial Weapon: (27—36)% increased Critical Hit Chance
+Focus or Wand: (40—46)% increased Critical Hit Chance for Spells
+Staff: (60—69)% increased Critical Hit Chance for Spells
+Greater Essence of Seeking
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Martial Weapon: (37—46)% increased Critical Hit Chance
+Focus or Wand: (47—53)% increased Critical Hit Chance for Spells
+Staff: (70—79)% increased Critical Hit Chance for Spells
+Perfect Essence of Seeking
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Body Armour: Hits against you have (40—50)% reduced Critical Damage Bonus
+Essence of Hysteria
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Helmet: +1 to Level of all Minion Skills
+Body Armour: (64—97) to (98—145) Physical Thorns damage
+Gloves: (25—29)% increased Critical Damage Bonus
+Boots: 30% increased Movement Speed
+Ring: (50—59)% increased Mana Regeneration Rate
+Amulet: (19—21)% of Damage taken Recouped as Life
+Belt: +(254—304) to Stun Threshold
+Shield: (20—24)% increased Block chance
+Quiver: (36—40)% increased Damage with Bow Skills
+Focus: (20—23)% increased Energy Shield Recharge Rate
+Essence of Delirium
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Body Armour: Allocates a random Notable Passive Skill
+Essence of Horror
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Gloves or Boots: 60% increased effect of Socketed Augment Items
+Essence of Insanity
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Belt: On Corruption, Item gains two Enchantments
+Essence of the Abyss
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Equipment: Mark of the Abyssal Lord
+Essence of the Breach
+Removes a random modifier and augments a Rare item with a
+new guaranteed Fractured Crafted modifier
+Jewellery: +20% to Maximum Quality
+Essence of the Sanguar
+Removes a random modifier and augments a Rare Caster Weapon with a
+new guaranteed modifier
+Staff or Wand: Empowered Spells inflict Corrupted Blood on
+Hit equal to (20—30)% of Damage Dealt
+Bloodbound Essence
+Removes a random modifier and augments a Rare Martial Weapon with a
+new guaranteed modifier
+Martial Weapon: Critical Hits with this weapon inflicts Corrupted Blood on
+Hit equal to (21—27)% of Damage Dealt
+Lesser Essence of Insulation
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(11—15)% to Fire Resistance
+Essence of Insulation
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(21—25)% to Fire Resistance
+Greater Essence of Insulation
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(31—35)% to Fire Resistance
+Perfect Essence of Insulation
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Belt: (26—30)% of Fire Damage taken Recouped as Life
+Lesser Essence of Thawing
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(11—15)% to Cold Resistance
+Essence of Thawing
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(21—25)% to Cold Resistance
+Greater Essence of Thawing
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(31—35)% to Cold Resistance
+Perfect Essence of Thawing
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Helmet: (26—30)% of Cold Damage taken Recouped as Life
+Lesser Essence of Grounding
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(11—15)% to Lightning Resistance
+Essence of Grounding
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(21—25)% to Lightning Resistance
+Greater Essence of Grounding
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Armour, Belt or Jewellery: +(31—35)% to Lightning Resistance
+Perfect Essence of Grounding
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Gloves: (26—30)% of Lightning Damage taken Recouped as Life
+Lesser Essence of Alacrity
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Focus or Wand: (13—15)% increased Cast Speed
+Staff: (19—23)% increased Cast Speed
+Essence of Alacrity
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Focus or Wand: (16—18)% increased Cast Speed
+Staff: (24—28)% increased Cast Speed
+Greater Essence of Alacrity
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Focus or Wand: (22—24)% increased Cast Speed
+Staff: (34—37)% increased Cast Speed
+Perfect Essence of Alacrity
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Focus or Wand: (18—20)% increased Mana Cost Efficiency
+Staff: (28—32)% increased Mana Cost Efficiency
+Lesser Essence of Opulence
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Boots, Gloves, Helmet or Jewellery: (6—10)% increased Rarity of Items found
+Essence of Opulence
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Boots, Gloves, Helmet or Jewellery: (11—14)% increased Rarity of Items found
+Greater Essence of Opulence
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Boots, Gloves, Helmet or Jewellery: (15—18)% increased Rarity of Items found
+Perfect Essence of Opulence
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Gloves: (10—15)% increased Quantity of Gold Dropped by Slain Enemies
+Lesser Essence of Command
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Sceptre: Allies in your Presence deal (35—44)% increased Damage
+Essence of Command
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Sceptre: Allies in your Presence deal (55—64)% increased Damage
+Greater Essence of Command
+Upgrades a Magic item to a Rare item, adding a guaranteed modifier
+Sceptre: Allies in your Presence deal (75—89)% increased Damage
+Perfect Essence of Command
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Sceptre: Aura Skills have (15—20)% increased Magnitudes
+Runic Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Ring: +(37—49) to maximum Runic Ward
+Amulet: (6—10)% increased maximum Runic Ward
+Belt: (15—20)% increased Runic Ward Regeneration Rate
+Adaptive Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Staff: Gain (42—52)% of Damage as Extra Fire Damage while you are missing Runic Ward
+Wand: Gain (21—26)% of Damage as Extra Fire Damage while you are missing Runic Ward
+Sceptre: (30—50)% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill
+Gloves: (10—15)% increased Attack Speed while missing Runic Ward
+Protective Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Belt: Recover (32—45) Runic Ward when a Charm is used
+Weapons: +(51—74) to maximum Runic Ward
+Shield: Recover (10—15) Runic Ward when you Block
+Expansive Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Gloves: Remnants can be collected from (35—50)% further away
+Body Armour: (35—50)% increased Presence Area of Effect
+Helmet: (18—29)% increased Mana Cost Efficiency
+Boots: Temporary Minion Skills have +(1—2) to Limit of Minions summoned
+Swift Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Gloves: (9—12)% increased Cast Speed
+Ring: (7—9)% increased Attack Speed
+Shield or Focus: (30—49)% increased Totem Placement speed
+Cyclonic Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Body Armour: (30—15)% reduced Slowing Potency of Debuffs on You
+Boots: (15—19)% increased Skill Effect Duration
+Gloves: (20—25)% increased Duration of Damaging Ailments on Enemies
+Helmet: (35—42)% increased Archon Buff duration
+Prismatic Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Gloves: Damage Penetrates (9—15)% Elemental Resistances
+Martial Weapon: (20—30)% increased Magnitude of Ailments you inflict
+Focus, Staff or Wand: (40—50)% increased Exposure Effect
+Sceptre: Minions have (40—49)% increased Magnitude of Damaging Ailments
+Mystic Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Helmet: Spell Skills have (10—15)% increased Area of Effect
+Gloves: (10—15)% increased Area of Effect for Attacks
+Boots: +(10—15) to Spirit
+Quiver: Projectile Attacks have (25—35)% chance to Chain
+Caster Weapon: +1 to maximum number of Elemental Infusions
+Sovereign Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Weapons: (20—30)% increased effect of Socketed Augment Items
+Armour: (24—30)% increased Runic Ward
+Jewellery or Belt: (20—30)% increased Explicit Resistance Modifier magnitudes
+Celestial Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Staff or Wand: +(142—188) to maximum Mana
++1 to Level of all Spell Skills
+Martial Weapon: +(327—427) to Accuracy Rating
+(5—8)% increased Critical Hit Chance
+Transcendent Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Staff: Gain (11—16)% of Elemental Damage as Extra Cold Damage
+(39—47)% increased Cast Speed
+Focus or Wand: Gain (7—11)% of Elemental Damage as Extra Cold Damage
+(26—31)% increased Cast Speed
+Martial Weapon: (15—20)% increased Physical Damage
++(7—10) to all Attributes
+The Runebinder's Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Staff: (25—50)% chance to gain Nature's Archon when your Plants Overgrow
+Wand: +1 to Limit for Elemental Skills
+Sceptre: +(3—4) maximum stacks of Puppet Master
+Crossbow: +2 to Ballista Totem Limit
+Bow: (40—50)% increased Effect of your Mark Skills
+The Runefather's Alloy
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Mace: (60—75)% chance for Skills to retain 40% of Glory on use
+Quarterstaff: Tempest Bells are destroyed after an additional (4—5) Hits
+Spear: +(8—10) to Weapon Range
+Talisman: Lightning Damage from Hits also Contributes to Flammability and Ignite Magnitudes

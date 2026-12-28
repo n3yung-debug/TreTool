@@ -1,0 +1,715 @@
+# poe2db /us/Body_Armours_int | extracted 2026-12-28T19:56:11.625Z | format: T# affix-name i<min item level>: text [tags]
+
+## Base Prefix
+- [Life]
+  T13 Hale i1: +(10—19) to maximum Life
+  T12 Healthy i6: +(20—29) to maximum Life
+  T11 Sanguine i16: +(30—39) to maximum Life
+  T10 Stalwart i24: +(40—59) to maximum Life
+  T9 Stout i33: +(60—79) to maximum Life
+  T8 Robust i38: +(80—99) to maximum Life
+  T7 Rotund i46: +(100—119) to maximum Life
+  T6 Virile i54: +(120—139) to maximum Life
+  T5 Athlete's i60: +(140—159) to maximum Life
+  T4 Fecund i65: +(160—179) to maximum Life
+  T3 Vigorous i70: +(180—199) to maximum Life
+  T2 Rapturous i75: +(200—224) to maximum Life
+  T1 Prime i80: +(225—250) to maximum Life
+- [Energy Shield]
+  T11 Shining i1: +(10—17) to maximum Energy Shield
+  T10 Glimmering i8: +(18—24) to maximum Energy Shield
+  T9 Glittering i16: +(25—30) to maximum Energy Shield
+  T8 Glowing i25: +(31—35) to maximum Energy Shield
+  T7 Radiating i33: +(36—41) to maximum Energy Shield
+  T6 Pulsing i46: +(42—47) to maximum Energy Shield
+  T5 Blazing i54: +(48—60) to maximum Energy Shield
+  T4 Dazzling i60: +(61—73) to maximum Energy Shield
+  T3 Scintillating i65: +(74—80) to maximum Energy Shield
+  T2 Incandescent i70: +(81—90) to maximum Energy Shield
+  T1 Resplendent i79: +(91—96) to maximum Energy Shield
+- [Energy Shield]
+  T8 Protective i2: (15—26)% increased Energy Shield
+  T7 Strong-Willed i16: (27—42)% increased Energy Shield
+  T6 Resolute i33: (43—55)% increased Energy Shield
+  T5 Fearless i46: (56—67)% increased Energy Shield
+  T4 Dauntless i54: (68—79)% increased Energy Shield
+  T3 Indomitable i60: (80—91)% increased Energy Shield
+  T2 Unassailable i65: (92—100)% increased Energy Shield
+  T1 Unfaltering i75: (101—110)% increased Energy Shield
+- [Life,Energy Shield]
+  T6 Monk's i8: (6—13)% increased Energy Shield+(7—10) to maximum Life
+  T5 Prior's i16: (14—20)% increased Energy Shield+(11—19) to maximum Life
+  T4 Abbot's i33: (21—26)% increased Energy Shield+(20—25) to maximum Life
+  T3 Bishop's i46: (27—32)% increased Energy Shield+(26—32) to maximum Life
+  T2 Exarch's i60: (33—38)% increased Energy Shield+(33—41) to maximum Life
+  T1 Pope's i78: (39—42)% increased Energy Shield+(42—49) to maximum Life
+- [Energy Shield]
+  T6 Deacon's i8: +(4—7) to maximum Energy Shield(6—13)% increased Energy Shield
+  T5 Cardinal's i16: +(8—13) to maximum Energy Shield(14—20)% increased Energy Shield
+  T4 Priest's i33: +(14—16) to maximum Energy Shield(21—26)% increased Energy Shield
+  T3 High Priest's i46: +(17—20) to maximum Energy Shield(27—32)% increased Energy Shield
+  T2 Archon's i60: +(21—25) to maximum Energy Shield(33—38)% increased Energy Shield
+  T1 Divine i78: +(26—30) to maximum Energy Shield(39—42)% increased Energy Shield
+- [Damage,Physical]
+  T7 Thorny i1: (1—2) to (3—4) Physical Thorns damage
+  T6 Spiny i10: (5—7) to (7—10) Physical Thorns damage
+  T5 Barbed i19: (11—16) to (17—23) Physical Thorns damage
+  T4 Pointed i38: (24—35) to (36—53) Physical Thorns damage
+  T3 Spiked i48: (40—60) to (61—92) Physical Thorns damage
+  T2 Edged i63: (64—97) to (98—145) Physical Thorns damage
+  T1 Jagged i74: (101—151) to (152—220) Physical Thorns damage
+- []
+  T8 Lady's i16: +(30—33) to Spirit
+  T7 Baronness' i25: +(34—37) to Spirit
+  T6 Viscountess' i33: +(38—42) to Spirit
+  T5 Marchioness' i46: +(43—46) to Spirit
+  T4 Countess' i54: +(47—50) to Spirit
+  T3 Duchess' i60: +(51—53) to Spirit
+  T2 Princess' i65: +(54—56) to Spirit
+  T1 Queen's i78: +(57—61) to Spirit
+
+## Base Suffix
+- [Attribute]
+  T8 of the Pupil i1: +(5—8) to Intelligence
+  T7 of the Student i11: +(9—12) to Intelligence
+  T6 of the Prodigy i22: +(13—16) to Intelligence
+  T5 of the Augur i33: +(17—20) to Intelligence
+  T4 of the Philosopher i44: +(21—24) to Intelligence
+  T3 of the Sage i55: +(25—27) to Intelligence
+  T2 of the Savant i66: +(28—30) to Intelligence
+  T1 of the Virtuoso i74: +(31—33) to Intelligence
+- [Elemental,Fire,Resistance]
+  T8 of the Whelpling i1: +(6—10)% to Fire Resistance
+  T7 of the Salamander i12: +(11—15)% to Fire Resistance
+  T6 of the Drake i24: +(16—20)% to Fire Resistance
+  T5 of the Kiln i36: +(21—25)% to Fire Resistance
+  T4 of the Furnace i48: +(26—30)% to Fire Resistance
+  T3 of the Volcano i60: +(31—35)% to Fire Resistance
+  T2 of Magma i71: +(36—40)% to Fire Resistance
+  T1 of Tzteosh i82: +(41—45)% to Fire Resistance
+- [Elemental,Cold,Resistance]
+  T8 of the Seal i1: +(6—10)% to Cold Resistance
+  T7 of the Penguin i14: +(11—15)% to Cold Resistance
+  T6 of the Narwhal i26: +(16—20)% to Cold Resistance
+  T5 of the Yeti i38: +(21—25)% to Cold Resistance
+  T4 of the Walrus i50: +(26—30)% to Cold Resistance
+  T3 of the Polar Bear i60: +(31—35)% to Cold Resistance
+  T2 of the Ice i71: +(36—40)% to Cold Resistance
+  T1 of Haast i82: +(41—45)% to Cold Resistance
+- [Elemental,Lightning,Resistance]
+  T8 of the Cloud i1: +(6—10)% to Lightning Resistance
+  T7 of the Squall i13: +(11—15)% to Lightning Resistance
+  T6 of the Storm i25: +(16—20)% to Lightning Resistance
+  T5 of the Thunderhead i37: +(21—25)% to Lightning Resistance
+  T4 of the Tempest i49: +(26—30)% to Lightning Resistance
+  T3 of the Maelstrom i60: +(31—35)% to Lightning Resistance
+  T2 of the Lightning i71: +(36—40)% to Lightning Resistance
+  T1 of Ephij i82: +(41—45)% to Lightning Resistance
+- [Chaos,Resistance]
+  T6 of the Lost i16: +(4—7)% to Chaos Resistance
+  T5 of Banishment i30: +(8—11)% to Chaos Resistance
+  T4 of Eviction i44: +(12—15)% to Chaos Resistance
+  T3 of Expulsion i56: +(16—19)% to Chaos Resistance
+  T2 of Exile i68: +(20—23)% to Chaos Resistance
+  T1 of Bameth i81: +(24—27)% to Chaos Resistance
+- []
+  T5 of the Worthy i24: 15% reduced Attribute Requirements
+  T4 of the Apt i32: 20% reduced Attribute Requirements
+  T3 of the Talented i40: 25% reduced Attribute Requirements
+  T2 of the Skilled i52: 30% reduced Attribute Requirements
+  T1 of the Proficient i60: 35% reduced Attribute Requirements
+- []
+  T10 of Thick Skin i1: +(6—11) to Stun Threshold
+  T9 of Reinforced Skin i8: +(12—29) to Stun Threshold
+  T8 of Stone Skin i15: +(30—49) to Stun Threshold
+  T7 of Iron Skin i22: +(50—72) to Stun Threshold
+  T6 of Steel Skin i29: +(73—97) to Stun Threshold
+  T5 of Granite Skin i36: +(98—124) to Stun Threshold
+  T4 of Platinum Skin i45: +(125—163) to Stun Threshold
+  T3 of Adamantite Skin i54: +(164—206) to Stun Threshold
+  T2 of Corundum Skin i63: +(207—253) to Stun Threshold
+  T1 of Obsidian Skin i72: +(254—304) to Stun Threshold
+- [Life]
+  T11 of the Newt i1: (1—2) Life Regeneration per second
+  T10 of the Lizard i5: (2.1—3) Life Regeneration per second
+  T9 of the Flatworm i11: (3.1—4) Life Regeneration per second
+  T8 of the Starfish i17: (4.1—6) Life Regeneration per second
+  T7 of the Hydra i26: (6.1—9) Life Regeneration per second
+  T6 of the Troll i35: (9.1—13) Life Regeneration per second
+  T5 of Convalescence i47: (13.1—18) Life Regeneration per second
+  T4 of Recuperation i58: (18.1—23) Life Regeneration per second
+  T3 of Resurgence i68: (23.1—29) Life Regeneration per second
+  T2 of Immortality i75: (29.1—33) Life Regeneration per second
+  T1 of the Phoenix i81: (33.1—36) Life Regeneration per second
+- [Physical,Ailment,Chaos,Elemental,Fire]
+  T5 of Sealing i21: (40—36)% reduced Duration of Bleeding on You
+  T4 of Alleviation i37: (45—41)% reduced Duration of Bleeding on You
+  T3 of Allaying i50: (50—46)% reduced Duration of Bleeding on You
+  T2 of Assuaging i64: (55—51)% reduced Duration of Bleeding on You
+  T1 of Staunching i76: (60—56)% reduced Duration of Bleeding on You
+  T5 of the Antitoxin i21: (40—36)% reduced Poison Duration on you
+  T4 of the Remedy i37: (45—41)% reduced Poison Duration on you
+  T3 of the Cure i50: (50—46)% reduced Poison Duration on you
+  T2 of the Panacea i64: (55—51)% reduced Poison Duration on you
+  T1 of the Antidote i76: (60—56)% reduced Poison Duration on you
+  T5 of Damping i21: (36—40)% reduced Ignite Duration on you
+  T4 of Quashing i37: (41—45)% reduced Ignite Duration on you
+  T3 of Quelling i50: (46—50)% reduced Ignite Duration on you
+  T2 of Quenching i64: (51—55)% reduced Ignite Duration on you
+  T1 of Dousing i76: (56—60)% reduced Ignite Duration on you
+- [Energy Shield]
+  T3 of Buffering i48: (16—19)% increased Energy Shield Recharge Rate
+  T2 of Ardour i66: (20—23)% increased Energy Shield Recharge Rate
+  T1 of Suffusion i81: (24—27)% increased Energy Shield Recharge Rate
+
+## Bloodmarks Prefix
+
+## Bloodmarks Suffix
+- []
+  T1 of Blood i65: Grants Skill: Withering Presence
+  T1 of Blood i65: Grants Skill: Heart of Ice
+- [Physical,Ailment]
+  T1 of Blood i65: Corrupted Blood cannot be inflicted on you
+- []
+  T1 of Blood i65: (15—20)% of Elemental Damage taken Recouped as Life
+- [Energy Shield]
+  T1 of Blood i65: Gain (5—10)% of maximum Life as Extra maximum Energy Shield
+
+## Medved's Tending Prefix
+- [Life]
+  T1 Medved's i65: (1—15)% increased maximum Life
+- [Mana]
+  T1 Medved's i65: (1—15)% increased maximum Mana
+- []
+  T1 Medved's i65: (1—15)% increased Spirit
+- [Life,Mana]
+  T1 Medved's i65: +(19—189) to maximum Life+(19—189) to maximum Mana
+- [Armour,Evasion,Energy Shield,Mana]
+  T1 Medved's i65: (6—52)% increased Armour and Evasion+(1—24) to Spirit
+  T1 Medved's i65: (6—52)% increased Armour and Energy Shield+(1—24) to Spirit
+  T1 Medved's i65: (6—52)% increased Evasion and Energy Shield+(1—24) to Spirit
+  T1 Medved's i65: (6—52)% increased Armour+(1—24) to Spirit
+  T1 Medved's i65: (6—52)% increased Evasion Rating+(1—24) to Spirit
+  T1 Medved's i65: (6—52)% increased Energy Shield+(1—24) to Spirit
+  T1 Medved's i65: (6—52)% increased Armour and Evasion+(7—57) to maximum Mana
+  T1 Medved's i65: (6—52)% increased Armour and Energy Shield+(7—57) to maximum Mana
+  T1 Medved's i65: (6—52)% increased Evasion and Energy Shield+(7—57) to maximum Mana
+  T1 Medved's i65: (6—52)% increased Armour+(7—57) to maximum Mana
+  T1 Medved's i65: (6—52)% increased Evasion Rating+(7—57) to maximum Mana
+  T1 Medved's i65: (6—52)% increased Energy Shield+(7—57) to maximum Mana
+
+## Medved's Tending Suffix
+- [Physical,Elemental,Fire,Cold,Lightning,Chaos,Ailment]
+  T1 of the Soul i65: (50—5)% reduced duration of Ailments on you
+- [Damage,Critical]
+  T1 of the Soul i65: Hits against you have (10—99)% reduced Critical Damage Bonus
+- [Elemental,Fire,Chaos,Resistance]
+  T1 of the Soul i65: +(3—31)% to Fire and Chaos Resistances
+- [Elemental,Cold,Chaos,Resistance]
+  T1 of the Soul i65: +(3—31)% to Cold and Chaos Resistances
+- [Elemental,Lightning,Chaos,Resistance]
+  T1 of the Soul i65: +(3—31)% to Lightning and Chaos Resistances
+
+## Desecrated Modifiers Prefix
+
+## Desecrated Modifiers Suffix
+- [amanamu,Elemental,Fire,Chaos,Resistance]
+  T1 of Amanamu i65: +(13—17)% to Fire and Chaos Resistances
+- [amanamu]
+  T1 of Amanamu i65: (6—12)% increased Spirit Reservation Efficiency of Skills
+- [amanamu,Caster,Curse]
+  T1 of Amanamu i65: (35—25)% reduced effect of Curses on you
+- [amanamu,Attribute,ulaman]
+  T1 of Amanamu i65: +(9—15) to Strength and Intelligence
+  T1 of Ulaman i65: +(9—15) to Strength and Dexterity
+- [kurgal,Elemental,Cold,Chaos,Resistance]
+  T1 of Kurgal i65: +(13—17)% to Cold and Chaos Resistances
+- [kurgal,Attribute]
+  T1 of Kurgal i65: +(9—15) to Dexterity and Intelligence
+- [kurgal,Life,Mana]
+  T1 of Kurgal i65: (10—20)% of Damage is taken from Mana before Life
+- [kurgal,Life,Mana]
+  T1 of Kurgal i65: (10—20)% of Damage taken Recouped as Mana
+- [ulaman,Elemental,Lightning,Chaos,Resistance]
+  T1 of Ulaman i65: +(13—17)% to Lightning and Chaos Resistances
+- [ulaman,Critical]
+  T1 of Ulaman i65: Hits have (25—17)% reduced Critical Hit Chance against you
+
+## Essence Prefix
+- [Life]
+  T3 Lesser Essence of the Body i16: +(30—39) to maximum Life
+  T2 Essence of the Body i46: +(100—119) to maximum Life
+  T1 Greater Essence of the Body i54: +(120—139) to maximum Life
+- [Evasion,Energy Shield]
+  T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
+  T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
+  T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
+  T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
+  T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
+  T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
+  T2 Essence of Enhancement i46: (56—67)% increased Armour, Evasion and Energy Shield
+  T2 Essence of Enhancement i46: (56—67)% increased Armour, Evasion and Energy Shield
+  T2 Essence of Enhancement i46: (56—67)% increased Armour, Evasion and Energy Shield
+  T2 Essence of Enhancement i46: (56—67)% increased Armour, Evasion and Energy Shield
+  T2 Essence of Enhancement i46: (56—67)% increased Armour, Evasion and Energy Shield
+  T2 Essence of Enhancement i46: (56—67)% increased Armour, Evasion and Energy Shield
+  T1 Greater Essence of Enhancement i54: (68—79)% increased Armour, Evasion and Energy Shield
+  T1 Greater Essence of Enhancement i54: (68—79)% increased Armour, Evasion and Energy Shield
+  T1 Greater Essence of Enhancement i54: (68—79)% increased Armour, Evasion and Energy Shield
+  T1 Greater Essence of Enhancement i54: (68—79)% increased Armour, Evasion and Energy Shield
+  T1 Greater Essence of Enhancement i54: (68—79)% increased Armour, Evasion and Energy Shield
+  T1 Greater Essence of Enhancement i54: (68—79)% increased Armour, Evasion and Energy Shield
+
+## Essence Suffix
+- [Chaos,Resistance]
+  T3 Lesser Essence of Ruin i16: +(4—7)% to Chaos Resistance
+  T2 Essence of Ruin i30: +(8—11)% to Chaos Resistance
+  T1 Greater Essence of Ruin i56: +(16—19)% to Chaos Resistance
+- [Attribute]
+  T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
+  T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
+  T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
+- [Attribute]
+  T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
+  T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
+  T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
+- [Attribute]
+  T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
+  T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
+  T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
+- [Elemental,Fire,Resistance]
+  T3 Lesser Essence of Insulation i12: +(11—15)% to Fire Resistance
+  T2 Essence of Insulation i36: +(21—25)% to Fire Resistance
+  T1 Greater Essence of Insulation i60: +(31—35)% to Fire Resistance
+- [Elemental,Cold,Resistance]
+  T3 Lesser Essence of Thawing i14: +(11—15)% to Cold Resistance
+  T2 Essence of Thawing i38: +(21—25)% to Cold Resistance
+  T1 Greater Essence of Thawing i60: +(31—35)% to Cold Resistance
+- [Elemental,Lightning,Resistance]
+  T3 Lesser Essence of Grounding i13: +(11—15)% to Lightning Resistance
+  T2 Essence of Grounding i37: +(21—25)% to Lightning Resistance
+  T1 Greater Essence of Grounding i60: +(31—35)% to Lightning Resistance
+
+## Perfect Essence / Alloy Prefix
+- [Life]
+  T1 Perfect Essence of the Body i72: (8—10)% increased maximum Life
+- [Physical,Chaos]
+  T1 Perfect Essence of Ruin i72: (10—15)% of Physical Damage from Hits taken as Chaos Damage
+- [Damage,Physical]
+  T1 Essence of Hysteria i63: (64—97) to (98—145) Physical Thorns damage
+- []
+  T1 Essence of Delirium i1: Allocates a random Notable Passive Skill
+- []
+  T1 Essence of the Abyss i1: Mark of the Abyssal Lord
+- []
+  T1 Sovereign Alloy i25: (24—30)% increased Runic Ward
+
+## Perfect Essence / Alloy Suffix
+- []
+  T1 Perfect Essence of Seeking i72: Hits against you have (40—50)% reduced Critical Damage Bonus
+- []
+  T1 Essence of the Abyss i1: Mark of the Abyssal Lord
+- [Aura]
+  T1 Expansive Alloy i25: (35—50)% increased Presence Area of Effect
+- []
+  T1 Cyclonic Alloy i45: (30—15)% reduced Slowing Potency of Debuffs on You
+
+## Rune
+- []
+  T4 Lesser Desert Rune i1: +10% to Fire Resistance
+  T3 Desert Rune i15: +14% to Fire Resistance
+  T2 Greater Desert Rune i30: +18% to Fire Resistance
+  T1 Perfect Desert Rune i50: +22% to Fire Resistance
+- []
+  T4 Lesser Glacial Rune i1: +10% to Cold Resistance
+  T3 Glacial Rune i15: +14% to Cold Resistance
+  T2 Greater Glacial Rune i30: +18% to Cold Resistance
+  T1 Perfect Glacial Rune i50: +22% to Cold Resistance
+- []
+  T4 Lesser Storm Rune i1: +10% to Lightning Resistance
+  T3 Storm Rune i15: +14% to Lightning Resistance
+  T2 Greater Storm Rune i30: +18% to Lightning Resistance
+  T1 Perfect Storm Rune i50: +22% to Lightning Resistance
+- []
+  T4 Lesser Iron Rune i1: 14% increased Armour, Evasion and Energy Shield
+  T3 Iron Rune i15: 16% increased Armour, Evasion and Energy Shield
+  T2 Greater Iron Rune i30: 18% increased Armour, Evasion and Energy Shield
+  T1 Perfect Iron Rune i50: 20% increased Armour, Evasion and Energy Shield
+- []
+  T4 Lesser Body Rune i1: +30 to maximum Life
+  T3 Body Rune i15: +60 to maximum Life
+  T2 Greater Body Rune i30: +75 to maximum Life
+  T1 Perfect Body Rune i50: +90 to maximum Life
+- []
+  T4 Lesser Mind Rune i1: +20 to maximum Mana
+  T3 Mind Rune i15: +30 to maximum Mana
+  T2 Greater Mind Rune i30: +40 to maximum Mana
+  T1 Perfect Mind Rune i50: +50 to maximum Mana
+- []
+  T4 Lesser Rebirth Rune i1: Regenerate 0.35% of maximum Life per second
+  T3 Rebirth Rune i15: Regenerate 0.4% of maximum Life per second
+  T2 Greater Rebirth Rune i30: Regenerate 0.45% of maximum Life per second
+  T1 Perfect Rebirth Rune i50: Regenerate 0.5% of maximum Life per second
+- []
+  T4 Lesser Inspiration Rune i1: 12% increased Mana Regeneration Rate
+  T3 Inspiration Rune i15: 15% increased Mana Regeneration Rate
+  T2 Greater Inspiration Rune i30: 18% increased Mana Regeneration Rate
+  T1 Perfect Inspiration Rune i50: 21% increased Mana Regeneration Rate
+- []
+  T4 Lesser Stone Rune i1: +50 to Stun and Ailment Threshold
+  T3 Stone Rune i15: +80 to Stun and Ailment Threshold
+  T2 Greater Stone Rune i30: +110 to Stun and Ailment Threshold
+  T1 Perfect Stone Rune i50: +140 to Stun and Ailment Threshold
+- []
+  T4 Lesser Vision Rune i1: 8% increased Life and Mana Recovery from Flasks
+  T3 Vision Rune i15: 12% increased Life and Mana Recovery from Flasks
+  T2 Greater Vision Rune i30: 16% increased Life and Mana Recovery from Flasks
+  T1 Perfect Vision Rune i50: 20% increased Life and Mana Recovery from Flasks
+- []
+  T4 Lesser Robust Rune i1: +6 to Strength
+  T3 Robust Rune i15: +9 to Strength
+  T2 Greater Robust Rune i30: +12 to Strength
+  T1 Perfect Robust Rune i50: +15 to Strength
+- []
+  T4 Lesser Adept Rune i1: +6 to Dexterity
+  T3 Adept Rune i15: +9 to Dexterity
+  T2 Greater Adept Rune i30: +12 to Dexterity
+  T1 Perfect Adept Rune i50: +15 to Dexterity
+- []
+  T4 Lesser Resolve Rune i1: +6 to Intelligence
+  T3 Resolve Rune i15: +9 to Intelligence
+  T2 Greater Resolve Rune i30: +12 to Intelligence
+  T1 Perfect Resolve Rune i50: +15 to Intelligence
+- []
+  T3 Lesser Tempered Rune i1: 6 to 9 Physical Thorns damage
+  T2 Tempered Rune i15: 14 to 21 Physical Thorns damage
+  T1 Greater Tempered Rune i30: 31 to 52 Physical Thorns damage
+- []
+  T1 Masterwork Rune i1: Upgrades a socketed Rune
+- []
+  T4 Lesser Ward Rune i1: +15 to maximum Runic Ward
+  T3 Ward Rune i15: +20 to maximum Runic Ward
+  T2 Greater Ward Rune i30: +25 to maximum Runic Ward
+  T1 Perfect Ward Rune i50: +30 to maximum Runic Ward
+- []
+  T4 Lesser Charging Rune i1: 8% increased Runic Ward Regeneration Rate
+  T3 Charging Rune i15: 12% increased Runic Ward Regeneration Rate
+  T2 Greater Charging Rune i30: 16% increased Runic Ward Regeneration Rate
+  T1 Perfect Charging Rune i50: 20% increased Runic Ward Regeneration Rate
+
+## Unique Rune
+- []
+  T1 Greater Rune of Leadership i1: Minions take 10% of Physical Damage as Lightning Damage
+- []
+  T1 Greater Rune of Tithing i1: 1 to 100 Lightning Thorns damage
+- []
+  T1 Greater Rune of Alacrity i1: Debuffs on you expire 8% faster
+- []
+  T1 Greater Rune of Nobility i1: 10% reduced effect of Shock on you
+- []
+  T1 Craiceann's Rune of Warding i50: 50% reduced effect of Curses on you
+- []
+  T1 Craiceann's Rune of Recovery i50: 30% increased Energy Shield Recharge Rate
+- []
+  T1 The Greatwolf's Rune of Willpower i50: 15% of Damage is taken from Mana before Life
+- []
+  T1 Emergent Vigour i60: Gain Maximum Energy Shield equal to 50% of totalStrength Requirements of Equipped Armour Items
+- []
+  T1 Emergent Possibility i60: 15% of Chaos Damage from Hits taken as Damage of a random Element
+- []
+  T1 Emergent Instinct i60: Thorns Damage is Lucky against targets with Fully Broken Armour
+- []
+  T1 Warding Rune of Reinforcement i15: 20% increased Runic Ward
+- []
+  T1 Warding Rune of Protection i15: Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds
+- []
+  T1 Warding Rune of Glancing i30: +3 to Deflection Rating per 10 maximum Runic Ward
+- []
+  T1 Warding Rune of Heart i30: Gain 5% of maximum Life as Extra maximum Runic Ward
+- []
+  T1 Warding Rune of Nourishment i15: 15% Life Recovery from Flasks also applies to Runic Ward
+- []
+  T1 Rune of Foundations i15: +30 to Armour+30 to Evasion Rating+10 to maximum Energy Shield
+- []
+  T1 Rune of the Prism i15: -10% to all Maximum Elemental Resistances+20% to all Elemental Resistances
+- []
+  T1 Rune of the Blossom i15: +50 to Spirit-1 to Spirit per 2 Levels
+- []
+  T1 Serle's Triumph i1: +1 Suffix Modifier allowedlocal maximum mods allowed + [1]
+- []
+  T1 Astrid's Creativity i1: Can have 1 additional Crafted Modifiers
+- []
+  T1 Medved's Tending i1: Can roll Soul modifiers
+- []
+  T1 Aldur's Legacy i1: When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power
+- []
+  T1 Legacy of Bramblejack i65: 250% of Melee Physical Damage taken reflected to Attacker
+- []
+  T1 Legacy of Blackbraid i65: +50% of Armour also applies to Elemental Damage
+- []
+  T1 Legacy of Edyrn's Tusks i65: 120 to 160 Physical Thorns damage
+- []
+  T1 Legacy of Kingsguard i65: Recover 5% of maximum Life for each Endurance Charge consumed
+- []
+  T1 Legacy of Bristleboar i65: Every Rage also grants 1 Life Regeneration per secondGain 5 Rage when Hit by an Enemy
+- []
+  T1 Legacy of Foxshade i65: 10% increased Movement Speed when on Full Life100% increased Evasion Rating when on Full Life
+- []
+  T1 Legacy of Ashrend i65: Cannot be Ignited-10 Physical Damage taken from Attack Hits
+- []
+  T1 Legacy of Briskwrap i65: Gain Deflection Rating equal to 30% of Evasion Rating
+- []
+  T1 Legacy of The Unleashed i65: 20% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half
+- []
+  T1 Legacy of The Fallen Formation i65: Allies in your Presence Regenerate Life equal to 2% of your maximum Life per secondAllies in your Presence Regenerate Mana equal to 2% of your maximum Mana per second
+
+## Soul Core
+- []
+  T1 Soul Core of Tacati i1: +13% to Chaos Resistance
+- []
+  T1 Soul Core of Jiquani i1: 5% increased maximum Life
+- []
+  T1 Soul Core of Citaqualotl i1: +6% to all Elemental Resistances
+- []
+  T1 Soul Core of Ticaba i1: Hits against you have 50% reduced Critical Damage Bonus
+- []
+  T1 Soul Core of Atmohua i1: Convert 40% of Requirements to Strength
+- []
+  T1 Soul Core of Cholotl i1: Convert 40% of Requirements to Dexterity
+- []
+  T1 Soul Core of Zantipi i1: Convert 40% of Requirements to Intelligence
+- []
+  T1 Atmohua's Soul Core of Retreat i50: 40% increased Energy Shield from Equipped Focus
+- []
+  T1 Atziri's Soul Core of Vitality i50: 1% increased Maximum Life for each Corrupted Item EquippedCorrupting will always result in change
+- []
+  T1 Guatelitzi's Thesis i60: 10% of Physical Damage prevented Recouped as Life
+- []
+  T1 Citaqualotl's Thesis i60: You Recoup 50% of Damage taken by your Offerings as Life
+- []
+  T1 Quipolatl's Thesis i60: +75% of Armour also applies to Chaos Damage while on full Energy Shield
+
+## Idol
+- []
+  T1 Rabbit Idol i1: 12% increased Rarity of Items found
+- []
+  T1 Fox Idol i1: Other Idols socketed in this item gain the benefits of their Bonded modifiersdisplay additional socketable mods for idols [1]
+- []
+  T1 Idol of Maxarius i50: +1 Charm Slots
+- []
+  T1 Idol of Eramir i50: Skills have 10% chance to not remove Charges but still count as consuming them
+- []
+  T1 Panther Idol i50: +10% of Armour also applies to Chaos Damage
+- []
+  T1 Hawk Idol i50: 10% increased Deflection Rating
+- []
+  T1 Stoat Idol i50: 5% of Damage taken bypasses Energy Shield
+- []
+  T1 Carved Cunning i60: Prevent +5% of Damage from Deflected Hits if you'veDeflected no Hits Recently
+- []
+  T1 Carved Majesty i60: +3 to Spirit per Idol socketed in your Equipment
+- []
+  T1 Carved Mischief i60: 200% increased Stun Threshold if you've been Stunned Recently
+
+## Abyssal Eye
+- []
+  T1 Amanamu's Gaze i60: +2 to Armour per 1 Spirit
+- []
+  T1 Tecrod's Gaze i60: Regenerate 1.5% of maximum Life per second
+- []
+  T1 Ulaman's Gaze i60: Prevent +3% of Damage from Deflected Hits
+
+## Bonded Modifiers
+- []
+  T4 Lesser Desert Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Desert Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Desert Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Desert Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Glacial Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Glacial Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Glacial Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Glacial Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Storm Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Storm Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Storm Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Storm Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Iron Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Iron Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Iron Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Iron Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Body Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Body Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Body Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Body Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Mind Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Mind Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Mind Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Mind Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Rebirth Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Rebirth Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Rebirth Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Rebirth Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Inspiration Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Inspiration Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Inspiration Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Inspiration Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Stone Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Stone Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Stone Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Stone Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Vision Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Vision Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Vision Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Vision Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T1 Greater Rune of Leadership i1: Minions have +10% to all Elemental Resistances
+- []
+  T1 Greater Rune of Tithing i1: 15% increased Thorns damage
+- []
+  T1 Greater Rune of Alacrity i1: 15% increased Elemental Ailment Threshold
+- []
+  T1 Greater Rune of Nobility i1: 10% reduced Shock duration on you
+- []
+  T4 Lesser Robust Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Robust Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Robust Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Robust Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Adept Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Adept Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Adept Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Adept Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T4 Lesser Resolve Rune i1: +20 to maximum Life+20 to maximum Mana
+  T3 Resolve Rune i15: +20 to maximum Life+20 to maximum Mana
+  T2 Greater Resolve Rune i30: +20 to maximum Life+20 to maximum Mana
+  T1 Perfect Resolve Rune i50: +20 to maximum Life+20 to maximum Mana
+- []
+  T1 Rabbit Idol i1: 10% increased Quantity of Gold Dropped by Slain Enemies
+- []
+  T1 Fox Idol i1: +5% to Quality of all Skills
+- []
+  T1 Craiceann's Rune of Warding i50: 8% increased Curse Magnitudes
+- []
+  T1 Craiceann's Rune of Recovery i50: Add 50% of maximum Energy Shield to your Stun ThresholdAdd 50% of maximum Energy Shield to your Ailment Threshold
+- []
+  T1 The Greatwolf's Rune of Willpower i50: 8% of Maximum Life Converted to Energy Shield
+- []
+  T1 Idol of Maxarius i50: Storm Skills have +1 to Limit
+- []
+  T1 Idol of Eramir i50: 15% chance for Charms you use to not consume Charges
+- []
+  T1 Panther Idol i50: +8% to Chaos Resistance
+- []
+  T1 Hawk Idol i50: +12% to Cold Resistance
+- []
+  T1 Stoat Idol i50: +12% to Lightning Resistance
+- []
+  T1 Emergent Vigour i60: +20 to Strength
+- []
+  T1 Emergent Possibility i60: +13% to Chaos Resistance
+- []
+  T1 Emergent Instinct i60: 30% increased Thorns damage
+- []
+  T1 Carved Cunning i60: 8% increased Deflection Rating
+- []
+  T1 Carved Majesty i60: 5% increased Spirit
+- []
+  T1 Carved Mischief i60: 25% increased Stun Threshold
+- []
+  T4 Lesser Ward Rune i1: 15% increased Global Armour, Evasion and Energy Shield
+  T3 Ward Rune i15: 15% increased Global Armour, Evasion and Energy Shield
+  T2 Greater Ward Rune i30: 15% increased Global Armour, Evasion and Energy Shield
+  T1 Perfect Ward Rune i50: 15% increased Global Armour, Evasion and Energy Shield
+- []
+  T4 Lesser Charging Rune i1: Regenerate 10 Runic Ward per second
+  T3 Charging Rune i15: Regenerate 15 Runic Ward per second
+  T2 Greater Charging Rune i30: Regenerate 20 Runic Ward per second
+  T1 Perfect Charging Rune i50: Regenerate 25 Runic Ward per second
+- []
+  T1 Warding Rune of Reinforcement i15: Gain 2% of maximum Life as Extra maximum Runic Ward
+- []
+  T1 Warding Rune of Protection i15: 8% increased Guard gained
+- []
+  T1 Warding Rune of Glancing i30: Prevent +1% of Damage from Deflected Hits
+- []
+  T1 Warding Rune of Heart i30: 1% more Runic Ward Regeneration rate per 2% of maximum Runic Ward lost from Hits Recently, up to 100% more
+- []
+  T1 Warding Rune of Nourishment i15: 15% increased Life Recovery from Flasks
+- []
+  T1 Rune of Foundations i15: +20 to maximum Life+20 to maximum Mana
+- []
+  T1 Rune of the Prism i15: 20% of Damage is taken from Mana before Life
+- []
+  T1 Rune of the Blossom i15: 5% increased Spirit Reservation Efficiency of Skills
+- []
+  T1 Medved's Tending i1: 3% increased maximum Life3% increased maximum Mana
+- []
+  T1 Legacy of Bramblejack i65: Regenerate 3% of maximum Life per second while Surrounded
+- []
+  T1 Legacy of Blackbraid i65: +15% to all Elemental Resistances
+- []
+  T1 Legacy of Edyrn's Tusks i65: 35% increased Thorns damage
+- []
+  T1 Legacy of Kingsguard i65: +30 to maximum Life
+- []
+  T1 Legacy of Bristleboar i65: +3 to Maximum Rage
+- []
+  T1 Legacy of Foxshade i65: 20% increased Evasion Rating
+- []
+  T1 Legacy of Ashrend i65: +35% to Fire Resistance
+- []
+  T1 Legacy of Briskwrap i65: 35% increased Flask Mana Recovery rate
+- []
+  T1 Legacy of The Unleashed i65: 20% increased Armour while Shapeshifted
+- []
+  T1 Legacy of The Fallen Formation i65: Banner Skills have 12% increased Aura Magnitudes
+
+## Corrupted
+- [Energy Shield]
+  T1 CorruptionLocalIncreasedEnergyShieldPercent1 i1: (15—25)% increased Energy Shield
+- []
+  T1 CorruptionReducedLocalAttributeRequirements1 i1: (20—10)% reduced Attribute Requirements
+- [Physical]
+  T1 CorruptionAdditionalPhysicalDamageReduction1 i1: (3—5)% additional Physical Damage Reduction
+- [Life]
+  T1 CorruptionDamageTakenGainedAsLife1 i1: (10—20)% of Damage taken Recouped as Life
+- [Life,Mana]
+  T1 CorruptionDamageTakenGainedAsMana1 i1: (10—20)% of Damage taken Recouped as Mana
+- [Elemental,Fire,Cold,Lightning,Resistance]
+  T1 CorruptionMaximumElementalResistance1 i1: +1% to all Maximum Elemental Resistances
+- [Life]
+  T1 CorruptionIncreasedLife1 i1: +(30—40) to maximum Life
+- [Damage]
+  T1 CorruptionThornsDamageIncrease1 i1: (40—50)% increased Thorns damage
+- [Chaos,Resistance]
+  T1 CorruptionChaosResistance1 i1: +(13—19)% to Chaos Resistance
+
+## Kopec's Orb of Sacrifice
+- [Physical]
+  T1 CorruptionUpgradeAdditionalPhysicalDamageReduction1 i1: (6—9)% additional Physical Damage Reduction
+- [Chaos,Resistance]
+  T1 CorruptionUpgradeChaosResistance1 i1: +(31—47)% to Chaos Resistance
+- [Life]
+  T1 CorruptionUpgradeDamageTakenGainedAsLife1 i1: (25—35)% of Damage taken Recouped as Life
+- [Life,Mana]
+  T1 CorruptionUpgradeDamageTakenGainedAsMana1 i1: (25—35)% of Damage taken Recouped as Mana
+- [Life]
+  T1 CorruptionUpgradeIncreasedLife1 i1: +(120—160) to maximum Life
+- [Energy Shield]
+  T1 CorruptionUpgradeLocalIncreasedEnergyShieldPercent1 i1: (40—60)% increased Energy Shield
+- [Elemental,Fire,Cold,Lightning,Resistance]
+  T1 CorruptionUpgradeMaximumElementalResistance1 i1: +2% to all Maximum Elemental Resistances
+- []
+  T1 CorruptionUpgradeReducedLocalAttributeRequirements1 i1: (50—30)% reduced Attribute Requirements
+- [Damage]
+  T1 CorruptionUpgradeThornsDamageIncrease1 i1: (100—150)% increased Thorns damage

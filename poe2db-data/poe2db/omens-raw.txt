@@ -1,0 +1,162 @@
+# poe2db /us/Omen | extracted 2026-12-28T19:53:14.325Z
+Omen Item /50
+Omens
+Omens are Currency items that enable exclusive meta-crafting effects, allowing for more specialised crafting.
+Aldur's Saga
+While this item is active in your inventory your next Logbook
+adds special modifiers to revealed Grand Expedition areas
+Medved's Saga
+While this item is active in your inventory your next Logbook
+guarantees a Medved encounter in the revealed Biome
+Vorana's Saga
+While this item is active in your inventory your next Logbook
+guarantees a Vorana encounter in the revealed Biome
+Uhtred's Saga
+While this item is active in your inventory your next Logbook
+guarantees an Uhtred encounter in the revealed Biome
+Olroth's Saga
+While this item is active in your inventory your next Logbook
+guarantees an Olroth encounter in the revealed Biome
+Omen of Refreshment
+While this item is active in your inventory
+fully recover your flask and charm charges when you reach Low Life
+Omen of Resurgence
+While this item is active in your inventory
+fully recover your Life, Mana and Energy Shield when you reach Low Life
+Omen of Amelioration
+While this item is active in your inventory
+prevent 75% of Experience loss when you die
+Omen of Whittling
+While this item is active in your inventory your next
+Chaos Orb will remove the lowest level modifier
+Omen of Sinistral Erasure
+While this item is active in your inventory your next
+Chaos Orb will remove only prefix modifiers
+Omen of Dextral Erasure
+While this item is active in your inventory your next
+Chaos Orb will remove only suffix modifiers
+Omen of Sinistral Alchemy
+While this item is active in your inventory your next
+Orb of Alchemy will result in the maximum number of prefix modifiers
+Omen of Dextral Alchemy
+While this item is active in your inventory your next
+Orb of Alchemy will result in the maximum number of suffix modifiers
+Omen of Sinistral Coronation
+While this item is active in your inventory your next
+Regal Orb will add only prefix modifiers
+Omen of Dextral Coronation
+While this item is active in your inventory your next
+Regal Orb will add only suffix modifiers
+Omen of Corruption
+While this item is active in your inventory your next
+Vaal Orb will always result in change
+Omen of Greater Exaltation
+While this item is active in your inventory your next
+Exalted Orb will add two random modifiers
+Omen of Sinistral Exaltation
+While this item is active in your inventory your next
+Exalted Orb will add only prefix modifiers
+Omen of Dextral Exaltation
+While this item is active in your inventory your next
+Exalted Orb will add only suffix modifiers
+Omen of Greater Annulment
+While this item is active in your inventory your next
+Orb of Annulment will remove two modifiers
+Omen of Sinistral Annulment
+While this item is active in your inventory your next
+Orb of Annulment will remove only prefix modifiers
+Omen of Dextral Annulment
+While this item is active in your inventory your next
+Orb of Annulment will remove only suffix modifiers
+Omen of Answered Prayers
+While this item is active in your inventory the next
+Shrine you click on will grant an additional Effect
+Omen of Secret Compartments
+While this item is active in your inventory the next
+Strongbox you click on will be reopenable
+Omen of the Hunt
+While this item is active in your inventory the next
+Possessed monster you kill will Release and manifest all Azmeri Spirits
+Omen of Reinforcements
+While this item is active in your inventory the next
+Rogue Exile you encounter will summon an ally
+Omen of Homogenising Exaltation
+While this item is active in your inventory your next
+Exalted Orb will add a Modifier of the same
+type as an existing Modifier on the Item
+Omen of Homogenising Coronation
+While this item is active in your inventory your next
+Regal Orb will add a Modifier of the same
+type as an existing Modifier on the Item
+Omen of Gambling
+While this item is active in your inventory your next
+Gamble purchase will have a 50% chance of costing no Gold
+and not consuming this Omen
+Omen of Bartering
+While this item is active in your inventory your next
+sold item's Gold value will be incorrectly assessed by the Vendor
+Omen of Recombination
+Omen of the Blessed
+While this item is active in your inventory your next
+Divine Orb will only reroll Implicit Modifiers
+Omen of Chaotic Rarity
+While this item is active in your inventory your next
+Chaos Orb will replace all Modifiers on a Waystone
+with Modifiers that do not grant Item Rarity
+Omen of Chaotic Quantity
+While this item is active in your inventory your next
+Chaos Orb will replace all Modifiers on a Waystone
+with Modifiers that do not grant Pack Size
+Omen of Chaotic Monsters
+While this item is active in your inventory your next
+Chaos Orb will replace all Modifiers on a Waystone
+with Modifiers that do not grant Monster Rarity
+Omen of Chaotic Effectiveness
+While this item is active in your inventory your next
+Chaos Orb will replace all Modifiers on a Waystone
+with Modifiers that do not grant Monster Effectiveness
+Omen of Chance
+While this item is active in your inventory your next
+Orb of Chance will not destroy the Item
+Omen of the Ancients
+While this item is active in your inventory your next
+Orb of Chance will upgrade the Item to a random
+Unique of the same Item Class
+Omen of Sanctification
+While this item is active in your inventory your next
+Divine Orb used on a Rare item will Sanctify it
+Omen of Dextral Crystallisation
+While this item is active in your inventory your next
+Alloy, Perfect or Corrupted Essence will remove only Suffix modifiers
+Omen of Sinistral Crystallisation
+While this item is active in your inventory your next
+Alloy, Perfect or Corrupted Essence will remove only Prefix modifiers
+Omen of Catalysing Exaltation
+While this item is active in your inventory your next
+Exalted Orb will consume all Catalyst Quality to increase
+the chance of the corresponding type of Modifier
+Omen of Abyssal Echoes
+While this item is active in your inventory the next time you
+reveal Desecrated modifiers you can reroll the options once
+Omen of the Sovereign
+While this item is active in your inventory your next
+Weapon or Jewellery Desecration attempt will guarantee a random Ulaman modifier
+Omen of the Liege
+While this item is active in your inventory your next
+Weapon or Jewellery Desecration attempt will guarantee a random Amanamu modifier
+Omen of the Blackblooded
+While this item is active in your inventory your next
+Weapon or Jewellery Desecration attempt will guarantee a random Kurgal modifier
+Omen of Putrefaction
+While this item is active in your inventory your next
+Desecration attempt will replace all modifiers on the item
+creating an item with up to 6 Unrevealed modifiers and Corrupting the item
+Omen of Light
+While this item is active in your inventory your next
+Orb of Annulment will remove only Desecrated modifiers
+Omen of Sinistral Necromancy
+While this item is active in your inventory your next
+Desecration attempt will add only prefix modifiers
+Omen of Dextral Necromancy
+While this item is active in your inventory your next
+Desecration attempt will add only suffix modifiers
