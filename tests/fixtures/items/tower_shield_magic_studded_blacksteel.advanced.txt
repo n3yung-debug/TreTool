@@ -1,0 +1,17 @@
+Item Class: Tower Shields
+Rarity: Magic
+Studded Blacksteel Tower Shield of the Yeti
+--------
+Block chance: 26%
+Armour: 245 (augmented)
+--------
+Requires: Level 61, 86 Str
+--------
+Item Level: 65
+--------
+Grants Skill: Raise Shield
+--------
+{ Prefix Modifier "Studded" (Tier: 9) — Armour }
++53(28-56) to Armour
+{ Suffix Modifier "of the Yeti" (Tier: 5) — Elemental, Cold, Resistance }
++25(21-25)% to Cold Resistance
