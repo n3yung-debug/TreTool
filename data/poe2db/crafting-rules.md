@@ -11,6 +11,14 @@ line. The mod tables in `mods/` are the source for tiers; this file is for mecha
   (secondary) (allthings.how 1.0 guide; augments-raw.txt, 2026-12-28).
 - Affix-count bases: Gloam −1 prefix / +1 suffix; Tenebrous −2 / +2; Dusk +1 / −1.
   WEB-RESEARCHED (secondary) (2026-12-21).
+- **Rare jewels: up to 2 prefixes + 2 suffixes**, not 3 + 3. WEB-RESEARCHED (secondary)
+  (poe2wiki, ConquestCapped, 2026-12-28); fits the Vivid Desire fixture.
+- **Potent Liquid Contempt** (Rare basic jewels) and **Ancient Potent Liquid Contempt** (Rare
+  Time-Lost jewels): remove a random modifier, then add a guaranteed CRAFTED FRACTURED one,
+  either "+1 Suffix Modifier allowed" or "+1 Prefix Modifier allowed". NICK-VALIDATED (in-game
+  tooltips, 2026-12-28). The jewel files list "+1 Suffix" as a PREFIX and "+1 Prefix" as a
+  SUFFIX, so the mod fills a slot itself: 2+3 or 3+2 in total, of which 1+3 or 3+1 are other
+  mods. INFERENCE from the jewel files. How the game picks between the two is UNVERIFIED.
 - Magic → rare: an Essence, or a Regal / Greater Regal / Perfect Regal Orb. WEB-RESEARCHED
   (secondary).
 
