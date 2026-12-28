@@ -1,0 +1,26 @@
+Item Class: One Hand Swords
+Rarity: Rare
+Phoenix Stinger
+Dark Blade
+--------
+Physical Damage: 33-69
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.45
+--------
+Requires: Level 64, 51 Str, 72 Dex
+--------
+Item Level: 83
+--------
+{ Implicit Modifier }
+Grants 3(2-3) Rage on Hit
+{ Implicit Modifier }
+Gains 1 to 2 Added Chaos damage per Rage
+--------
+{ Prefix Modifier "Overpowering" (Tier: 2) — Damage, Elemental, Fire, Cold, Lightning }
+83(73-86)% increased Elemental Damage with Attacks
+{ Suffix Modifier "of the Vampire" (Tier: 1) — Life, Physical, Attack }
+Leeches 9.32(9-9.9)% of Physical Damage as Life
+{ Suffix Modifier "of Valour" (Tier: 3) — Life }
+Gain 47(41-53) Life per enemy killed
+{ Suffix Modifier "of War" (Tier: 1) — Attack }
++4 to Level of all Melee Skills
