@@ -1,3 +1,4 @@
+import json
 from datetime import timedelta
 
 import pytest
@@ -6,6 +7,7 @@ from PySide6.QtCore import Qt
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication
 
+from craftplanner.app import self_test
 from craftplanner.clipboard_watch import ClipboardWatcher
 from craftplanner.prices import MANUAL_ITEMS, ManualPrices
 from craftplanner.settings import Settings
@@ -145,3 +147,9 @@ def test_corrupted_item_explains_itself(window):
     window.load_text(item_text("body_armour_dex_int_rare_onslaught_skin_desecrated_corrupted"))
     QTest.qWait(80)
     assert "corrupted" in window.planner.message.text() and window.planner.mod_list.count() == 0
+
+
+def test_self_test_report(window, tmp_path):
+    report = tmp_path / "report.json"
+    assert self_test(window.watcher_app, report) == 0
+    assert json.loads(report.read_text(encoding="utf-8"))["classes"] == 22

@@ -1,0 +1,50 @@
+name: Windows exe
+
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["src/**", "data/**", "tests/**", "packaging/**", "pyproject.toml", ".github/workflows/windows-exe.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev]" "pyinstaller>=6.10"
+      - run: python -m pytest -q
+      - run: pyinstaller --noconfirm packaging/craftplanner.spec
+      - name: Run the exe without Python on the PATH
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory clean | Out-Null
+          Copy-Item dist/PoE2CraftPlanner.exe clean
+          $env:PATH = "$env:SystemRoot\System32;$env:SystemRoot"
+          Remove-Item Env:pythonLocation, Env:PYTHONHOME, Env:PYTHONPATH -ErrorAction SilentlyContinue
+          Set-Location clean
+          $run = Start-Process .\PoE2CraftPlanner.exe -ArgumentList "--self-test", "report.json" -PassThru
+          if (-not $run.WaitForExit(120000)) { $run.Kill(); throw "The exe didn't finish" }
+          Get-Content report.json
+          if ($run.ExitCode -ne 0) { throw "Self-test failed" }
+          # Then start it normally and make sure it stays up.
+          $app = Start-Process .\PoE2CraftPlanner.exe -PassThru
+          Start-Sleep 20
+          if ($app.HasExited) { throw "The app closed by itself" }
+          taskkill /F /T /PID $app.Id
+          $files = Get-ChildItem "$env:APPDATA\PoE2CraftPlanner" -Recurse -File
+          $files | ForEach-Object { "$($_.FullName) $($_.Length)" }
+          if ($files.Name -contains "error.log") { Get-Content "$env:APPDATA\PoE2CraftPlanner\error.log"; throw "The app logged an error" }
+          if (-not ($files.FullName -match "\\prices\\")) { throw "No prices were fetched and cached" }
+          if ((Get-ChildItem).Count -ne 2) { throw "The app wrote files next to the exe" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PoE2CraftPlanner
+          path: dist/PoE2CraftPlanner.exe
+          if-no-files-found: error
