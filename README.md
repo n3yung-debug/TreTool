@@ -3,7 +3,14 @@
 A Windows desktop app for planning Path of Exile 2 crafts. Copy an item in game with Ctrl+Alt+C
 and the app reads it from the clipboard. The full plan is in `CRAFT_PLANNER_SPEC.md`.
 
-**Status:** Phase 3. The app reads items, shows live exchange prices and lists crafting routes. There's no installer yet, so run it from source.
+**Status:** Phase 4. The app reads items, shows live exchange prices and lists crafting routes. It builds into a single Windows `.exe`.
+
+## Get the exe
+
+Every push that changes the app builds `PoE2CraftPlanner.exe` on GitHub. Open the newest green
+"Windows exe" run under Actions, download the `PoE2CraftPlanner` artifact (you need to be signed in
+to GitHub) and unzip it. No Python or install needed. The exe isn't signed, so Windows may warn
+about an unknown publisher.
 
 ## Run from source
 

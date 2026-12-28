@@ -105,3 +105,14 @@ Build in the spec's phases, and update the phase notes below after each one.
 - Tested: every Section 6 rule, the spec's amulet example, Breach blocking an essence, the side rule,
   fluxes, forgemark lockout, and a random sweep over all plannable fixtures.
 - Uncertain: the assumptions listed under Planner. No route has been carried out in game yet.
+
+### Phase 4: packaging (2026-12-28)
+
+- Built: `packaging/craftplanner.spec` (one-file, windowed) and `.github/workflows/windows-exe.yml`.
+  PyInstaller can't build for Windows from Linux, so the exe only comes from that workflow.
+- Tested on GitHub's Windows machine: the whole test suite, `--self-test` on the exe with Python off
+  the PATH, then a normal start that stayed up, fetched prices, cached them in `%APPDATA%` and wrote
+  nothing next to the exe.
+- Crashes go to `%APPDATA%\PoE2CraftPlanner\error.log`.
+- Uncertain: not run on Nick's PC or beside the game. The exe is unsigned. Artifacts expire after
+  90 days.
