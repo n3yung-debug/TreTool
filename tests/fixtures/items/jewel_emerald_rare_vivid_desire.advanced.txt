@@ -1,0 +1,17 @@
+Item Class: Jewels
+Rarity: Rare
+Vivid Desire
+Emerald
+--------
+Item Level: 71
+--------
+{ Prefix Modifier "Evasive" (Tier: 1) — Evasion }
+18(12-18)% increased Evasion Rating
+{ Prefix Modifier "Perforating" (Tier: 1) — Damage, Attack }
+12(9-12)% increased Damage with Bows
+{ Suffix Modifier "of Potency" (Tier: 1) — Damage, Critical }
+17(12-18)% increased Critical Damage Bonus
+{ Suffix Modifier "of Tracking" (Tier: 1) }
+Mark Skills have 20(20-30)% increased Skill Effect Duration
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

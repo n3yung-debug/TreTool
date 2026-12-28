@@ -1,0 +1,12 @@
+Item Class: Jewels
+Rarity: Magic
+Haemorrhaging Ruby of Confidence
+--------
+Item Level: 81
+--------
+{ Prefix Modifier "Haemorrhaging" (Tier: 1) — Damage, Physical, Attack, Ailment }
+11(8-12)% increased Magnitude of Bleeding you inflict
+{ Suffix Modifier "of Confidence" (Tier: 1) — Physical, Minion }
+Minions have 11(9-12)% additional Physical Damage Reduction
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
