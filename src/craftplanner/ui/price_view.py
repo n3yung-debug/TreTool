@@ -74,6 +74,7 @@ class _Number(QTableWidgetItem):
 
 class PriceView(QWidget):
     status_changed = Signal(str)
+    prices_changed = Signal()
 
     def __init__(self, settings: Settings, folder, client: NinjaClient):
         super().__init__()
@@ -227,6 +228,7 @@ class PriceView(QWidget):
         self.table.setSortingEnabled(True)
         self._filter()
         self._show_status()
+        self.prices_changed.emit()
 
     def _filter(self) -> None:
         needle = self.search.text().strip().lower()

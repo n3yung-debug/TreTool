@@ -49,7 +49,33 @@ Build in the spec's phases, and update the phase notes below after each one.
   included 17 of the omens, e.g. both Coronation omens and Omen of Greater Annulment).
 - Tests never use the network. `tests/fixtures/prices/` holds two real responses.
 
+## Planner (`rules.py`, `planner.py`)
+
+- `rules.py` holds small pure checks, one test or more per Section 6 rule. `planner.py` combines them.
+- Cheapest-first search over (item state, missing targets). The path assumes every gamble works.
+- A step is guaranteed only if every possible outcome leads to the same place. A wanted mod in the
+  removal pool makes it a gamble with a risk marker.
+- Routes sort: guaranteed first, then fully priced, then cost. Never add odds or expected cost.
+- `tests/test_planner.py::test_no_step_ever_breaks_a_rule` checks every state from random targets.
+  Extend it when adding a new kind of step.
+- Assumptions, none confirmed in game:
+  - Mods under one `- [tags]` heading exclude each other. Whether an essence mod clashes with a
+    *different* mod from the normal pool isn't known, e.g. "+2 all Attack Skills" with "+4 Melee".
+  - An essence or alloy isn't offered while a weaker version of the same mod is on the item.
+  - A Necromancy omen isn't offered when only one side is open or removable (Nick's side rule).
+  - Liquid Emotions add a crafted mod like Potent Liquid Contempt does. Crystallisation omens don't
+    name them, so they aren't combined.
+  - Perfect Essences and Alloys ignore item level, as regular essences do.
+- Not planned: Bloodvials and unlocked pools (Genesis Tree, Otherworldly, socket-bound unlockers),
+  Vaal/corruption, Fracturing Orb, catalysts, Recombinators, Alchemy, marking several mods in one
+  reforge, "+ Strength, Dexterity or Intelligence" essences as a source for one attribute.
+
 ## Corrections to the spec
+
+- If the essence's side is full, the game removes from that side, so a Crystallisation omen is
+  wasted there. The spec's Section 7 example only needs the omen when that side has room.
+  Source: guides found 2026-12-28 (mobalytics, pathofexile.com forum).
+- One desecrated mod per item (conquestcapped). Collarbones also cover belts; Craniums are for jewels.
 
 - Rare jewels cap at 2 prefixes + 2 suffixes, not 3 + 3.
 - Regular essences also add a crafted mod and ignore item level.
@@ -72,3 +98,10 @@ Build in the spec's phases, and update the phase notes below after each one.
   start from cache, failures and retries, manual price editing.
 - Uncertain: not run on Windows. With the default threshold of 10, 395 of 520 items count as thin in
   Hardcore: Nick to decide on a better number. Bloodvial names aren't in the data, so he adds them.
+
+### Phase 3: rules and planner (2026-12-28)
+
+- Built: Section 6 checks, route search, target picker, keep list, routes table, Settings tab.
+- Tested: every Section 6 rule, the spec's amulet example, Breach blocking an essence, the side rule,
+  fluxes, forgemark lockout, and a random sweep over all plannable fixtures.
+- Uncertain: the assumptions listed under Planner. No route has been carried out in game yet.

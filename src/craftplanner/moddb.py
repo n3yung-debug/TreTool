@@ -83,6 +83,8 @@ class ModLadder(BaseModel):
     side: Side | None
     tags: list[str]
     tiers: list[ModTier]
+    # Mods listed under one "- [tags]" heading share a group. Treated as mutually exclusive.
+    group: int = 0
 
     def ref(self, tier: ModTier) -> TierRef:
         return TierRef(
@@ -145,6 +147,7 @@ def parse_mod_file(path: Path) -> ClassMods:
     section, side = "", None
     tags: list[str] = []
     current: ModLadder | None = None
+    group = 0
     for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if line.startswith("## "):
             section, side, current = line[3:].strip(), None, None
@@ -155,17 +158,19 @@ def parse_mod_file(path: Path) -> ClassMods:
         elif line.startswith("- ["):
             tags = [t for t in line[3:].rstrip().rstrip("]").split(",") if t]
             current = None
+            group += 1
         elif m := _TIER.match(line):
             tier = ModTier(tier=int(m[1]), name=m[2], item_level=int(m[3]), text=m[4])
             if current is not None and tier in current.tiers:
                 continue  # poe2db repeats some essence rows
             if current is None or tier.tier >= current.tiers[-1].tier:
-                current = ModLadder(section=section, side=side, tags=tags, tiers=[])
+                current = ModLadder(section=section, side=side, tags=tags, tiers=[], group=group)
                 ladders.append(current)
             current.tiers.append(tier)
         elif m := _SINGLE.match(line):
             tier = ModTier(tier=1, name="", item_level=int(m[1] or 0), text=m[2])
-            ladders.append(ModLadder(section=section, side=side, tags=[], tiers=[tier]))
+            group += 1
+            ladders.append(ModLadder(section=section, side=side, tags=[], tiers=[tier], group=group))
             current = None
         elif line.strip() and not line.startswith("# "):
             raise ValueError(f"{path.name}:{number}: unrecognised line: {line!r}")

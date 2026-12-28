@@ -13,6 +13,8 @@ class Settings(BaseModel):
     league: str = DEFAULT_LEAGUE
     thin_market_units: float = Field(default=10, ge=0)
     always_on_top: bool = False
+    include_bonded: bool = False
+    owns_greater_annulment: bool = False
 
     @classmethod
     def load(cls, folder: Path) -> "Settings":

@@ -136,3 +136,13 @@ line. The mod tables in `mods/` are the source for tiers; this file is for mecha
   "CorruptionUpgrade" lines (e.g. amulet all-res +(15–35)%). Which currency or condition
   produces the Upgrade lines isn't stated in the extract: UNVERIFIED. Omen of Corruption makes
   the next Vaal Orb always change the item. WEB-RESEARCHED (secondary) (poe2db, 2026-12-28).
+
+## Added while building the planner (2026-12-28)
+
+- A Perfect Essence whose mod goes on a full side has to remove a mod from that side.
+  WEB-RESEARCHED (secondary) (mobalytics, pathofexile.com forum).
+- An item with a desecrated mod can't be desecrated again until it's removed. WEB-RESEARCHED
+  (secondary) (conquestcapped).
+- Greater / Perfect Exalted Orbs: minimum mod level 35 / 50 (poe2wiki). The same for Chaos and
+  Regal Orbs comes from one guide. WEB-RESEARCHED (secondary).
+- Collarbones also work on belts; Preserved Cranium is the jewel bone. WEB-RESEARCHED (secondary).
