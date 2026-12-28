@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "craftplanner"
+version = "0.1.0"
+description = "Path of Exile 2 craft planner (reads copied items from the clipboard)"
+requires-python = ">=3.12"
+dependencies = ["PySide6>=6.7", "pydantic>=2.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
