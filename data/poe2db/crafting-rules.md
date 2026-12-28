@@ -31,8 +31,16 @@ line. The mod tables in `mods/` are the source for tiers; this file is for mecha
 - **Essence of the Breach:** jewellery only; "+20% to Maximum Quality" as a FRACTURED
   crafted mod. NICK-STATED (on his amulet, 2026-12-22); WEB-RESEARCHED (secondary) (poe2db).
   Quality cap is 50%.
-- Required level after an essence: roughly 80% of the mod's level. INFERENCE (2026-12-23),
-  not tooltip-confirmed.
+- **Regular essences also add a crafted mod, and ignore item level.** Nick used a Greater
+  Essence of Grounding on item level 28 boots (Grim Tread fixture): the item copy labels the
+  mod "Crafted Suffix Modifier", T3 +35% Lightning Resistance, a tier that needs item level
+  60 to roll normally. NICK-VALIDATED (item copy + Nick's confirmation, 2026-12-28).
+  That it therefore uses the one crafted slot and blocks a later Perfect Essence, Alloy or
+  Breach is INFERENCE, not tested.
+- Required level from mods: 80% of the highest mod level, rounded down. Fits five item
+  copies in tests/fixtures/items/ (mod level -> required level): 60 -> 48 (Grim Tread),
+  71 -> 56 (Brood Finger, Agony Leash), 75 -> 60 (Rift Pendant), 81 -> 64 (Phoenix Stinger).
+  A higher base requirement wins. INFERENCE from item copies (2026-12-28).
 
 ## Omens (exact text: omens-raw.txt)
 
