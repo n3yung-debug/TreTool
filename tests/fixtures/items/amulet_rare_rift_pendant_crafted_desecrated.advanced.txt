@@ -1,0 +1,24 @@
+Item Class: Amulets
+Rarity: Rare
+Rift Pendant
+Crimson Amulet
+--------
+Requires: Level 60
+--------
+Item Level: 80
+--------
+{ Implicit Modifier — Life }
+2.5(2-4) Life Regeneration per second
+--------
+{ Desecrated Prefix Modifier "Strong-Willed" (Tier: 6) — Energy Shield }
+18(15-20)% increased maximum Energy Shield
+{ Prefix Modifier "Buttressed" (Tier: 4) — Armour }
+28(27-32)% increased Armour
+{ Crafted Prefix Modifier "Essences" (Tier: 1) }
+24(20-30)% increased Global Armour, Evasion and Energy Shield
+{ Suffix Modifier "of the Falcon" (Tier: 5) — Attribute }
++20(17-20) to Dexterity
+{ Suffix Modifier "of the Lion" (Tier: 5) — Attribute }
++20(17-20) to Strength
+{ Suffix Modifier "of Battle" (Tier: 1) — Attack }
++3 to Level of all Melee Skills

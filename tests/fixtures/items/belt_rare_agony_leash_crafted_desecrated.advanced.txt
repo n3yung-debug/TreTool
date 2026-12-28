@@ -1,0 +1,26 @@
+Item Class: Belts
+Rarity: Rare
+Agony Leash
+Linen Belt
+--------
+Requires: Level 56
+--------
+Item Level: 82
+--------
+{ Implicit Modifier — Mana }
+33(30-40)% increased Mana Recovery from Flasks
+{ Implicit Modifier — Charm }
+Has 2(1-2) Charm Slots
+--------
+{ Prefix Modifier "Fecund" (Tier: 3) }
+Flasks gain 0.48(0.43-0.48) charges per Second
+{ Prefix Modifier "Studded" (Tier: 9) — Armour }
++40(23-51) to Armour
+{ Crafted Prefix Modifier "Verisium" (Tier: 1) }
+28(20-30)% increased Explicit Resistance Modifier magnitudes — Unscalable Value
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance — 28% Increased }
++30(26-30)% to Fire Resistance
+{ Suffix Modifier "of the Ice" (Tier: 2) — Elemental, Cold, Resistance — 28% Increased }
++37(36-40)% to Cold Resistance
+{ Desecrated Suffix Modifier "of the Storm" (Tier: 6) — Elemental, Lightning, Resistance — 28% Increased }
++19(16-20)% to Lightning Resistance
