@@ -6,7 +6,7 @@ Build in the spec's phases, and update the phase notes below after each one.
 ## Commands
 
 - `pip install -e ".[dev]"`, then `python -m pytest` and `python -m craftplanner.app`
-- Python 3.12, PySide6, pydantic. Qt tests run offscreen (`tests/conftest.py`). On a bare Linux
+- Python 3.12, PySide6, pydantic, httpx. Qt tests run offscreen (`tests/conftest.py`). On a bare Linux
   container Qt also needs `libegl1 libgl1 libxkbcommon0 libdbus-1-3 libfontconfig1`.
 
 ## Hard rules
@@ -38,6 +38,17 @@ Build in the spec's phases, and update the phase notes below after each one.
 - Desecrated mods on items can come from the Base sections as well as Desecrated Modifiers.
 - Armour files are picked by required attributes, then by defences. Jewels by base name.
 
+## Prices (`prices.py`)
+
+- Held in Divine. The reference currency and the Exalted rate come from the `core` block.
+- poe.ninja gives traded value, not trade counts. "Units traded" = `volumePrimaryValue / primaryValue`;
+  the time window it covers isn't documented. The spec's "10 trades" threshold is applied to units.
+- `PriceBook.get()` returning None means "price needed". Never treat it as zero.
+- A type that fails keeps its older prices with their older time. Without Currency nothing is usable.
+- Fluxes are under `Expedition`. Items nobody has traded are simply missing (on 2026-12-28 that
+  included 17 of the omens, e.g. both Coronation omens and Omen of Greater Annulment).
+- Tests never use the network. `tests/fixtures/prices/` holds two real responses.
+
 ## Corrections to the spec
 
 - Rare jewels cap at 2 prefixes + 2 suffixes, not 3 + 3.
@@ -53,3 +64,11 @@ Build in the spec's phases, and update the phase notes below after each one.
 - Uncertain: not yet run on Windows or beside the game. Plain copies are only tested with text made
   by stripping headers. No fixture for mirrored, unidentified or Time-Lost items.
 - Open question: does a regular essence block a later Perfect Essence, Alloy or Breach? Assume yes.
+
+### Phase 2: prices (2026-12-28)
+
+- Built: poe.ninja client, per-league cache, manual prices, settings, Prices tab, always-on-top.
+- Tested: live fetch of all 13 types for Nick's league (520 prices, 1 Divine = 161 Exalted), offline
+  start from cache, failures and retries, manual price editing.
+- Uncertain: not run on Windows. With the default threshold of 10, 395 of 520 items count as thin in
+  Hardcore: Nick to decide on a better number. Bloodvial names aren't in the data, so he adds them.

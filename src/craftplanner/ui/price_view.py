@@ -251,7 +251,14 @@ class PriceView(QWidget):
         if self._job:
             text += " · updating…"
         self.status.setText(text)
-        self.status_changed.emit(f"{self.settings.league} · {text}")
+        self.status_changed.emit(self.summary())
+
+    def summary(self) -> str:
+        """Short version for the status bar."""
+        if not self.snapshot:
+            return f"{self.settings.league}: no prices yet"
+        old = self.error or datetime.now(UTC) - self.snapshot.checked_at > 2 * MAX_AGE
+        return f"{'⚠ ' if old else ''}{self.settings.league}: prices {local_time(self.snapshot.checked_at)}"
 
     # --- manual prices ---
 

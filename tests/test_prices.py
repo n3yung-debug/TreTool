@@ -1,4 +1,6 @@
+import json
 from datetime import UTC, date, datetime, timedelta
+from pathlib import Path
 
 import pytest
 from conftest import fake_client, overview
@@ -9,6 +11,7 @@ from craftplanner.prices import (
     PriceCache,
     PriceError,
     TYPES,
+    exalted_rate,
     format_amount,
     parse_overview,
     refresh_due,
@@ -108,3 +111,16 @@ def test_damaged_manual_file_is_kept(tmp_path):
 )
 def test_format_amount(value, text):
     assert format_amount(value) == text
+
+
+def test_real_poe_ninja_responses():
+    """Verbatim responses for HC Conquerors of Wraeclast, fetched 2026-12-28."""
+    folder = Path(__file__).parent / "fixtures" / "prices"
+    currency, ritual = (json.loads((folder / f"{t}.json").read_text(encoding="utf-8")) for t in ("Currency", "Ritual"))
+    assert exalted_rate(currency) == (1, 161)
+    prices = {p.name: p for p in parse_overview(currency, "Currency", NOW) + parse_overview(ritual, "Ritual", NOW)}
+    assert len(prices) == 80
+    assert prices["Divine Orb"].divine == 1
+    assert prices["Exalted Orb"].divine == pytest.approx(1 / 161, rel=1e-3)
+    echoes = prices["Omen of Abyssal Echoes"]
+    assert echoes.divine == 3.56 and echoes.units == pytest.approx(275.5 / 3.56)

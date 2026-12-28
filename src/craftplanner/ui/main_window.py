@@ -70,8 +70,11 @@ class MainWindow(QMainWindow):
         version = db.version
         self.statusBar().addWidget(self.listen)
         self.statusBar().addWidget(self.on_top)
+        self.price_status = QLabel(self.prices.summary())
+        self.prices.status_changed.connect(self.price_status.setText)
+        self.statusBar().addPermanentWidget(self.price_status)
         self.statusBar().addPermanentWidget(
-            QLabel(f"Mod data: poe2db.tw, game {version['game_version']}, {version['extracted']}")
+            QLabel(f"poe2db.tw data: game {version['game_version']}, {version['extracted']}")
         )
         watcher.item_copied.connect(self.load_text)
 

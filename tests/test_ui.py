@@ -65,6 +65,7 @@ def test_price_list_loads_and_filters(window):
     assert view.table.rowCount() == 3
     assert view.table.item(1, 0).text() == "Divine Orb" and view.table.item(1, 2).text() == "165"
     assert "1 Divine = 165 Exalted" in view.status.text()
+    assert window.price_status.text().startswith("HC Conquerors of Wraeclast: prices ")
     assert "HC Conquerors of Wraeclast" in [view.league_box.itemText(i) for i in range(view.league_box.count())]
     view.search.setText("omen")
     assert [view.table.isRowHidden(r) for r in range(3)].count(False) == 1
