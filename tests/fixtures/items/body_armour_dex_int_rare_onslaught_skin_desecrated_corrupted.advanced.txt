@@ -1,0 +1,34 @@
+Item Class: Body Armours
+Rarity: Rare
+Onslaught Skin
+Assassin Garb
+--------
+Quality: +20% (augmented)
+Evasion Rating: 1334 (augmented)
+Energy Shield: 416 (augmented)
+--------
+Requires: Level 73, 67 Dex, 67 Int
+--------
+Sockets: S S 
+--------
+Item Level: 82
+--------
+36% increased Armour, Evasion and Energy Shield (rune)
+--------
+{ Desecrated Prefix Modifier "Stalker's" (Tier: 1) — Evasion, Energy Shield }
++47(40-50) to Evasion Rating
++15(13-15) to maximum Energy Shield
+40(39-42)% increased Evasion and Energy Shield
+{ Desecrated Prefix Modifier "Ephemeral" (Tier: 5) — Evasion, Energy Shield }
+58(56-67)% increased Evasion and Energy Shield
+{ Desecrated Prefix Modifier "Banshee's" (Tier: 1) — Evasion, Energy Shield }
++143(142-161) to Evasion Rating
++46(43-48) to maximum Energy Shield
+{ Desecrated Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++28(26-30)% to Fire Resistance
+{ Desecrated Suffix Modifier "of the Ice" (Tier: 2) — Elemental, Cold, Resistance }
++40(36-40)% to Cold Resistance
+{ Desecrated Suffix Modifier "of the Thunderhead" (Tier: 5) — Elemental, Lightning, Resistance }
++24(21-25)% to Lightning Resistance
+--------
+Corrupted
