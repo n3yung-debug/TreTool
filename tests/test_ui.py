@@ -1,17 +1,21 @@
+from datetime import timedelta
+
 import pytest
-from conftest import ITEMS, item_text
+from conftest import ITEMS, fake_client, item_text
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication
 
 from craftplanner.clipboard_watch import ClipboardWatcher
+from craftplanner.prices import MANUAL_ITEMS, ManualPrices
+from craftplanner.settings import Settings
 from craftplanner.ui.main_window import MainWindow
 
 
 @pytest.fixture
-def window(db):
+def window(db, tmp_path):
     app = QApplication.instance() or QApplication([])
     app.clipboard().clear()
-    window = MainWindow(db, ClipboardWatcher(app.clipboard()))
+    window = MainWindow(db, ClipboardWatcher(app.clipboard()), tmp_path, fake_client())
     window.watcher_app = app
     yield window
     window.close()
@@ -44,3 +48,51 @@ def test_every_fixture_renders(window):
 def test_bad_paste_shows_a_message(window):
     window.load_text("nonsense")
     assert "Couldn't read that item" in window.item_box.toPlainText()
+
+
+def wait_for_prices(window):
+    window.prices.refresh(manual=True)
+    for _ in range(100):
+        QTest.qWait(20)
+        if window.prices._job is None:
+            return
+    raise AssertionError("price fetch never finished")
+
+
+def test_price_list_loads_and_filters(window):
+    wait_for_prices(window)
+    view = window.prices
+    assert view.table.rowCount() == 3
+    assert view.table.item(1, 0).text() == "Divine Orb" and view.table.item(1, 2).text() == "165"
+    assert "1 Divine = 165 Exalted" in view.status.text()
+    assert "HC Conquerors of Wraeclast" in [view.league_box.itemText(i) for i in range(view.league_box.count())]
+    view.search.setText("omen")
+    assert [view.table.isRowHidden(r) for r in range(3)].count(False) == 1
+
+
+def test_works_offline_from_cache(window, db, tmp_path):
+    wait_for_prices(window)
+    offline = MainWindow(db, ClipboardWatcher(window.watcher_app.clipboard()), tmp_path, fake_client(status=404))
+    assert offline.prices.table.rowCount() == 3
+    offline.prices.snapshot.checked_at -= timedelta(hours=3)
+    wait_for_prices(offline)
+    assert offline.prices.table.rowCount() == 3
+    assert "Using saved prices from" in offline.prices.status.text()
+
+
+def test_manual_price_is_saved_and_shown(window, tmp_path):
+    wait_for_prices(window)
+    view = window.prices
+    row = MANUAL_ITEMS.index("Sovereign Alloy")
+    view.manual_table.item(row, 1).setText("330")
+    assert view.book.get("sovereign alloy").divine == 2
+    assert ManualPrices.load(tmp_path).get("Sovereign Alloy").amount == 330
+    view.manual_table.item(row, 1).setText("lots")
+    assert view.manual_table.item(row, 1).text() == "330"
+    view.manual_table.item(row, 1).setText("")
+    assert view.book.get("Sovereign Alloy") is None
+
+
+def test_settings_survive_a_restart(window, tmp_path):
+    window.prices.thin_box.setValue(25)
+    assert Settings.load(tmp_path).thin_market_units == 25

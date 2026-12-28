@@ -7,7 +7,7 @@ name = "craftplanner"
 version = "0.1.0"
 description = "Path of Exile 2 craft planner (reads copied items from the clipboard)"
 requires-python = ">=3.12"
-dependencies = ["PySide6>=6.7", "pydantic>=2.7"]
+dependencies = ["PySide6>=6.7", "pydantic>=2.7", "httpx>=0.27"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
