@@ -35,6 +35,8 @@ Build in the spec's phases, and update the phase notes below after each one.
 - One `- [tags]` group can hold several mods. A tier number that doesn't go down starts a new one.
   Tier numbers can have gaps.
 - Multi-line mods are run together with no separator. Some essence rows are repeated.
+- The page JSON has `ModFamilyList` (mods sharing a family exclude each other) and `DropChance`. poe2db
+  says weights can't be got from the game files, so never use `DropChance` as odds.
 - Desecrated mods on items can come from the Base sections as well as Desecrated Modifiers.
 - Armour files are picked by required attributes, then by defences. Jewels by base name.
 
@@ -116,3 +118,17 @@ Build in the spec's phases, and update the phase notes below after each one.
 - Crashes go to `%APPDATA%\PoE2CraftPlanner\error.log`.
 - Uncertain: not run on Nick's PC or beside the game. The exe is unsigned. Artifacts expire after
   90 days.
+
+### Phase 5: screenshots and data refresh (2026-12-29)
+
+- Built: `ocr.py` (Windows OCR through the winrt packages, wording corrected against known mods, numbers
+  never "corrected" to fit a range), `ui/screenshot_dialog.py` (nothing is used until confirmed),
+  `(prefix)`/`(suffix)` hints in the parser, and `tools/refresh_poe2db.py`.
+- The refresh tool uses plain HTTP, not Playwright as the spec says: the mods are JSON in the raw page.
+- Tested: OCR in the built exe on GitHub's Windows machine with a made-up picture. The refresh tool
+  reproduced all 8,797 mods of the 1.0.1 files. Its only differences are extra tags in 13 headings, which
+  the app doesn't use, so the files weren't rewritten.
+- Uncertain: no real game screenshot has been tried (game font, transparent background, advanced text).
+- Known planner mistake: headings are families *within* a section only, so it doesn't see that an essence,
+  alloy or desecrated mod shares a family with a different normal mod, e.g. "+2 all Attack Skills" and
+  "+4 Melee". Such a pair can get an impossible route. The fix needs `ModFamilyList` in the data files.
