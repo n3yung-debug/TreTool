@@ -66,7 +66,7 @@ def group_key(mod: dict) -> str:
 
 def render(name: str, data: dict, when: str) -> str:
     out = [
-        f"# poe2db /us/{name} | extracted {when} | format: T# affix-name i<min item level>: text [tags]",
+        f"# poe2db /us/{name} | extracted {when} | format: T# affix-name i<min item level>: text [tags] {{families}}",
         "",
     ]
     for key, config in data["config"].items():
@@ -79,30 +79,42 @@ def render(name: str, data: dict, when: str) -> str:
             out.append(f"## {title} {side}".rstrip())
             chosen = [m for m in mods if not sided or str(m["ModGenerationTypeID"]) == code]
             for tags, members in groups(chosen):
-                out.append(f"- [{','.join(tags)}]")
-                out += tier_lines(members)
+                families = family_text(members[0])
+                out.append(f"- [{','.join(tags)}] {families}")
+                out += tier_lines(members, families)
             out.append("")
     return "\n".join(out).rstrip("\n")
 
 
-def tier_lines(members: list[dict]) -> list[str]:
-    """poe2db numbers tiers by item level within the group, highest level first."""
+def family_text(mod: dict) -> str:
+    """An item can only have one mod of a family, so the planner needs these."""
+    return "{" + ",".join(mod["ModFamilyList"]) + "}"
+
+
+def tier_lines(members: list[dict], families: str) -> list[str]:
+    """poe2db numbers tiers by item level within the group, highest level first.
+
+    A mod whose families differ from its heading's gets its own at the end of the line.
+    """
     levels = sorted({int(mod["Level"]) for mod in members}, reverse=True)
     return [
         f"  T{levels.index(int(mod['Level'])) + 1} {plain(mod['Name'])} i{mod['Level']}: "
-        f"{plain(_BADGE.sub('', mod['str']))}"
+        f"{plain(_BADGE.sub('', mod['str']))}" + (f" {own}" if (own := family_text(mod)) != families else "")
         for mod in members
     ]
 
 
 def mod_lines(text: str) -> Counter:
-    """Every mod with its section, ignoring the date in the header."""
-    lines, section = Counter(), ""
+    """Every mod with its section and families, ignoring the date in the header."""
+    lines, section, families = Counter(), "", ""
     for line in text.splitlines():
         if line.startswith("## "):
             section = line[3:]
+        elif line.startswith("- ["):
+            families = line.partition("] ")[2]
         elif line.startswith("  "):
-            lines[f"{section}: {line.strip()}"] += 1
+            own = "" if line.endswith("}") else f" {families}"
+            lines[f"{section}: {line.strip()}{own}"] += 1
     return lines
 
 

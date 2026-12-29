@@ -1,4 +1,5 @@
 import random
+from collections import Counter
 from datetime import UTC, datetime
 
 import pytest
@@ -85,8 +86,8 @@ def test_side_omen_only_when_both_sides_are_open(db, book):
 
 def test_guaranteed_essence_when_only_one_mod_can_go(db, book):
     """Suffixes: one fractured, one unwanted. The omen from the spec's example isn't needed."""
-    text = without(item_text("one_hand_sword_rare_phoenix_stinger"), "Elemental Damage", "Leeches")
-    text = text.replace('{ Suffix Modifier "of War"', '{ Fractured Suffix Modifier "of War"')
+    text = without(item_text("one_hand_sword_rare_phoenix_stinger"), "Elemental Damage", "Melee Skills")
+    text = text.replace("{ Suffix Modifier", "{ Fractured Suffix Modifier", 1)
     item = parse_item(text, db)
     result = plan(db, book, item, [want(db, item, "+2 to Level of all Attack Skills")], lose=["Life per enemy"])
     best = result.routes[0]
@@ -107,8 +108,8 @@ def test_crystallisation_omen_protects_the_other_side(db, book):
 
 def test_no_crystallisation_omen_when_the_side_is_full(db, book):
     item = parse_item(item_text("one_hand_sword_rare_phoenix_stinger"), db)
-    result = plan(db, book, item, [want(db, item, "+2 to Level of all Attack Skills")], lose=["Life per enemy"])
-    assert titles(result)[0] == ["Perfect Essence of Battle"] and result.routes[0].risky
+    result = plan(db, book, item, [want(db, item, "chance to gain Onslaught")], lose=["Life per enemy"])
+    assert titles(result)[0] == ["Perfect Essence of Haste"] and result.routes[0].risky
     assert not any("Dextral Crystallisation" in t for route in titles(result) for t in route)
 
 
@@ -195,6 +196,44 @@ def test_two_mods_of_one_type_are_refused(db, book):
     assert "same type of mod" in plan(db, book, item, targets).message
 
 
+def test_an_essence_mod_clashes_with_a_different_mod_of_its_family(db, book):
+    """+4 Melee Skills and the essence's +2 Attack Skills can't be on one sword."""
+    item = parse_item(item_text("one_hand_sword_rare_phoenix_stinger"), db)
+    attack = want(db, item, "+2 to Level of all Attack Skills")
+    kept = plan(db, book, item, [attack], lose=["Life per enemy"])
+    assert kept.routes == [] and "Melee Skills is marked keep" in kept.message
+    # Willing to lose it: every route takes it off before the essence.
+    routes = titles(plan(db, book, item, [attack], lose=["Melee Skills"]))
+    assert routes and all("Annulment" in route[0] and "Perfect Essence" in route[-1] for route in routes)
+    both = plan(db, book, item, [attack, want(db, item, "to Level of all Melee Skills")])
+    assert "same type of mod" in both.message
+
+
+def test_families_cross_from_prefix_to_suffix(db):
+    belt = parse_item(item_text("belt_rare_agony_leash_crafted_desecrated"), db)
+    prefix = want(db, belt, "Physical Thorns damage", Side.PREFIX)
+    suffix = want(db, belt, "Thorns Critical Hit Chance", Side.SUFFIX)
+    assert "same type of mod" in make_plan(belt, [prefix, suffix], [], db.get, None).message
+
+
+def test_rarity_can_be_both_prefix_and_suffix(db, book):
+    ring = parse_item(item_text("ring_rare_brood_finger"), db)
+    planner = Planner(ring, [], [], db.get(ring.data_class), book)
+    template = "#% increased Rarity of Items found"
+    assert not planner._families(Side.PREFIX, template) & planner._families(Side.SUFFIX, template)
+
+
+def test_real_items_never_hold_two_mods_of_one_family(db, book):
+    """The rule has to agree with every item copied from the game."""
+    for path in sorted(ITEMS.glob("*.txt")):
+        item = parse_item(path.read_text(encoding="utf-8"), db)
+        if item.data_class:
+            planner = Planner(item, [], [], db.get(item.data_class), book)
+            families = [planner._from_item(m, True).families for m in item.mods if m.side and not m.unrevealed]
+            assert all(families) or item.rarity is Rarity.UNIQUE, path.stem
+            assert sum(map(len, families)) == len(frozenset().union(*families)), path.stem
+
+
 def test_rune_target_and_socket_limit(db, book):
     boots = parse_item(item_text("boots_str_rare_oblivion_sole_fractured"), db)
     sockets = [f for f in target_families(db.get("Boots_str"), 80) if f.side is None]
@@ -226,6 +265,11 @@ def test_no_step_ever_breaks_a_rule(db, book, monkeypatch):
     checked = 0
     original = Planner._moves
 
+    def shared(state):
+        """Families held by two mods. Random targets may leave none, whatever the route."""
+        count = Counter(family for mod in state.mods for family in mod.families)
+        return {family for family, times in count.items() if times > 1}
+
     def watched(self, state):
         nonlocal checked
         for step, after in original(self, state):
@@ -234,6 +278,7 @@ def test_no_step_ever_breaks_a_rule(db, book, monkeypatch):
                 assert len(after.on(side)) <= self._cap(after, side), step
             assert sum(m.crafted for m in after.mods) <= max(after.crafted_cap, sum(m.crafted for m in state.mods))
             assert sum(m.desecrated for m in after.mods) <= 1
+            assert shared(after) <= shared(state), step
             locked = [m for m in state.mods if m.fractured]
             assert all(m in after.mods for m in locked), step
             assert after.sockets >= 0 and after.missing <= state.missing
@@ -256,7 +301,7 @@ def test_no_step_ever_breaks_a_rule(db, book, monkeypatch):
         if rules.blocked_reason(item):
             continue
         families = target_families(db.get(item.data_class), item.item_level)
-        for _ in range(12):
+        for _ in range(16):
             targets = [Target(f, rng.choice(f.options())[1]) for f in rng.sample(families, rng.randint(1, 3))]
             keep = [i for i in range(len(item.mods)) if rng.random() < 0.5]
             result = make_plan(item, targets, keep, db.get, book)

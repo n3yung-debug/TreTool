@@ -2,6 +2,7 @@ import re
 
 import pytest
 
+from craftplanner.moddb import CRAFTED_SECTIONS
 from craftplanner.models import Side
 
 
@@ -75,3 +76,12 @@ def test_version(db):
 )
 def test_socket_sources(db, data_class, line, sockets, expected):
     assert sorted(db.get(data_class).socket_sources(line, sockets)) == sorted(expected)
+
+
+def test_every_plannable_mod_has_a_family(db):
+    """Without one the planner can't tell which mods exclude each other."""
+    sections = CRAFTED_SECTIONS | {"Base", "Desecrated Modifiers"}
+    for name in db.classes:
+        for ladder in db.get(name).ladders:
+            if ladder.section in sections:
+                assert ladder.families, (name, ladder.section, ladder.tiers[0].text)

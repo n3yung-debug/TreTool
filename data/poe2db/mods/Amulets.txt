@@ -1,7 +1,7 @@
-# poe2db /us/Amulets | extracted 2026-12-28T19:54:11.734Z | format: T# affix-name i<min item level>: text [tags]
+# poe2db /us/Amulets | extracted 2026-12-29T00:12:01.000Z | format: T# affix-name i<min item level>: text [tags] {families}
 
 ## Base Prefix
-- [Life]
+- [Life] {IncreasedLife}
   T9 Hale i1: +(10—19) to maximum Life
   T8 Healthy i6: +(20—29) to maximum Life
   T7 Sanguine i16: +(30—39) to maximum Life
@@ -11,11 +11,11 @@
   T3 Rotund i46: +(100—119) to maximum Life
   T2 Virile i54: +(120—139) to maximum Life
   T1 Athlete's i60: +(140—159) to maximum Life
-- [Life]
+- [Life] {MaximumLifeIncreasePercent}
   T3 Hopeful i33: (3—4)% increased maximum Life
   T2 Optimistic i60: (5—6)% increased maximum Life
   T1 Confident i75: (7—8)% increased maximum Life
-- [Mana]
+- [Mana] {IncreasedMana}
   T13 Beryl i1: +(10—14) to maximum Mana
   T12 Cobalt i6: +(15—24) to maximum Mana
   T11 Azure i16: +(25—34) to maximum Mana
@@ -29,11 +29,11 @@
   T3 Blue i70: +(150—164) to maximum Mana
   T2 Zaffre i75: +(165—179) to maximum Mana
   T1 Ultramarine i82: +(180—189) to maximum Mana
-- [Mana]
+- [Mana] {MaximumManaIncreasePercent}
   T3 Cognizant i33: (3—4)% increased maximum Mana
   T2 Perceptive i60: (5—6)% increased maximum Mana
   T1 Mnemonic i75: (7—8)% increased maximum Mana
-- [Energy Shield]
+- [Energy Shield] {IncreasedEnergyShield}
   T10 Shining i1: +(8—14) to maximum Energy Shield
   T9 Glimmering i11: +(15—20) to maximum Energy Shield
   T8 Glittering i16: +(21—24) to maximum Energy Shield
@@ -44,7 +44,7 @@
   T3 Dazzling i65: +(62—70) to maximum Energy Shield
   T2 Scintillating i70: +(71—79) to maximum Energy Shield
   T1 Incandescent i80: +(80—89) to maximum Energy Shield
-- [Armour]
+- [Armour] {IncreasedPhysicalDamageReductionRatingPercent}
   T7 Reinforced i2: (10—14)% increased Armour
   T6 Layered i16: (15—20)% increased Armour
   T5 Lobstered i33: (21—26)% increased Armour
@@ -52,7 +52,7 @@
   T3 Thickened i54: (33—38)% increased Armour
   T2 Girded i65: (39—44)% increased Armour
   T1 Impregnable i75: (45—50)% increased Armour
-- [Evasion]
+- [Evasion] {EvasionRatingPercent}
   T7 Shade's i2: (10—14)% increased Evasion Rating
   T6 Ghost's i16: (15—20)% increased Evasion Rating
   T5 Spectre's i33: (21—26)% increased Evasion Rating
@@ -60,7 +60,7 @@
   T3 Phantasm's i54: (33—38)% increased Evasion Rating
   T2 Nightmare's i70: (39—44)% increased Evasion Rating
   T1 Mirage's i77: (45—50)% increased Evasion Rating
-- [Energy Shield]
+- [Energy Shield] {EnergyShieldPercent}
   T7 Protective i2: (10—14)% increased maximum Energy Shield
   T6 Strong-Willed i16: (15—20)% increased maximum Energy Shield
   T5 Resolute i33: (21—26)% increased maximum Energy Shield
@@ -68,7 +68,7 @@
   T3 Dauntless i54: (33—38)% increased maximum Energy Shield
   T2 Indomitable i65: (39—44)% increased maximum Energy Shield
   T1 Unassailable i75: (45—50)% increased maximum Energy Shield
-- [Attack]
+- [Attack] {IncreasedAccuracy}
   T8 Precise i1: +(11—32) to Accuracy Rating
   T7 Reliable i11: +(33—60) to Accuracy Rating
   T6 Focused i18: +(61—84) to Accuracy Rating
@@ -77,17 +77,17 @@
   T3 Steady i48: +(168—236) to Accuracy Rating
   T2 Hunter's i58: +(237—346) to Accuracy Rating
   T1 Ranger's i67: +(347—450) to Accuracy Rating
-- []
+- [] {ItemFoundRarityIncreasePrefix}
   T3 Magpie's i10: (8—11)% increased Rarity of Items found
   T2 Collector's i29: (12—15)% increased Rarity of Items found
   T1 Hoarder's i47: (16—19)% increased Rarity of Items found
-- []
+- [] {BaseSpirit}
   T5 Lady's i16: +(30—33) to Spirit
   T4 Baronness' i25: +(34—37) to Spirit
   T3 Viscountess' i33: +(38—42) to Spirit
   T2 Marchioness' i46: +(43—46) to Spirit
   T1 Countess' i54: +(47—50) to Spirit
-- [Damage,Caster]
+- [Damage,Caster] {SpellDamage}
   T6 Apprentice's i1: (14—18)% increased Spell Damage
   T5 Adept's i16: (19—23)% increased Spell Damage
   T4 Scholar's i33: (24—28)% increased Spell Damage
@@ -96,7 +96,7 @@
   T1 Incanter's i75: (42—48)% increased Spell Damage
 
 ## Base Suffix
-- [Attribute]
+- [Attribute] {Strength}
   T8 of the Brute i1: +(5—8) to Strength
   T7 of the Wrestler i11: +(9—12) to Strength
   T6 of the Bear i22: +(13—16) to Strength
@@ -105,7 +105,7 @@
   T3 of the Goliath i55: +(25—27) to Strength
   T2 of the Leviathan i66: +(28—30) to Strength
   T1 of the Titan i74: +(31—33) to Strength
-- [Attribute]
+- [Attribute] {Dexterity}
   T8 of the Mongoose i1: +(5—8) to Dexterity
   T7 of the Lynx i11: +(9—12) to Dexterity
   T6 of the Fox i22: +(13—16) to Dexterity
@@ -114,7 +114,7 @@
   T3 of the Leopard i55: +(25—27) to Dexterity
   T2 of the Jaguar i66: +(28—30) to Dexterity
   T1 of the Phantom i74: +(31—33) to Dexterity
-- [Attribute]
+- [Attribute] {Intelligence}
   T8 of the Pupil i1: +(5—8) to Intelligence
   T7 of the Student i11: +(9—12) to Intelligence
   T6 of the Prodigy i22: +(13—16) to Intelligence
@@ -123,7 +123,7 @@
   T3 of the Sage i55: +(25—27) to Intelligence
   T2 of the Savant i66: +(28—30) to Intelligence
   T1 of the Virtuoso i74: +(31—33) to Intelligence
-- [Attribute]
+- [Attribute] {AllAttributes}
   T9 of the Clouds i1: +(2—4) to all Attributes
   T8 of the Sky i11: +(5—7) to all Attributes
   T7 of the Meteor i22: +(8—10) to all Attributes
@@ -133,7 +133,7 @@
   T3 of the Universe i66: +(19—20) to all Attributes
   T2 of the Multiverse i75: +(21—22) to all Attributes
   T1 of the Infinite i82: +(23—24) to all Attributes
-- [Elemental,Fire,Resistance]
+- [Elemental,Fire,Resistance] {FireResistance}
   T8 of the Whelpling i1: +(6—10)% to Fire Resistance
   T7 of the Salamander i12: +(11—15)% to Fire Resistance
   T6 of the Drake i24: +(16—20)% to Fire Resistance
@@ -142,7 +142,7 @@
   T3 of the Volcano i60: +(31—35)% to Fire Resistance
   T2 of Magma i71: +(36—40)% to Fire Resistance
   T1 of Tzteosh i82: +(41—45)% to Fire Resistance
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {ColdResistance}
   T8 of the Seal i1: +(6—10)% to Cold Resistance
   T7 of the Penguin i14: +(11—15)% to Cold Resistance
   T6 of the Narwhal i26: +(16—20)% to Cold Resistance
@@ -151,7 +151,7 @@
   T3 of the Polar Bear i60: +(31—35)% to Cold Resistance
   T2 of the Ice i71: +(36—40)% to Cold Resistance
   T1 of Haast i82: +(41—45)% to Cold Resistance
-- [Elemental,Lightning,Resistance]
+- [Elemental,Lightning,Resistance] {LightningResistance}
   T8 of the Cloud i1: +(6—10)% to Lightning Resistance
   T7 of the Squall i13: +(11—15)% to Lightning Resistance
   T6 of the Storm i25: +(16—20)% to Lightning Resistance
@@ -160,21 +160,21 @@
   T3 of the Maelstrom i60: +(31—35)% to Lightning Resistance
   T2 of the Lightning i71: +(36—40)% to Lightning Resistance
   T1 of Ephij i82: +(41—45)% to Lightning Resistance
-- [Elemental,Fire,Cold,Lightning,Resistance]
+- [Elemental,Fire,Cold,Lightning,Resistance] {AllResistances}
   T6 of the Crystal i12: +(3—5)% to all Elemental Resistances
   T5 of the Prism i26: +(6—8)% to all Elemental Resistances
   T4 of the Kaleidoscope i40: +(9—11)% to all Elemental Resistances
   T3 of Variegation i54: +(12—14)% to all Elemental Resistances
   T2 of the Rainbow i68: +(15—16)% to all Elemental Resistances
   T1 of the Span i80: +(17—18)% to all Elemental Resistances
-- [Chaos,Resistance]
+- [Chaos,Resistance] {ChaosResistance}
   T6 of the Lost i16: +(4—7)% to Chaos Resistance
   T5 of Banishment i30: +(8—11)% to Chaos Resistance
   T4 of Eviction i44: +(12—15)% to Chaos Resistance
   T3 of Expulsion i56: +(16—19)% to Chaos Resistance
   T2 of Exile i68: +(20—23)% to Chaos Resistance
   T1 of Bameth i81: +(24—27)% to Chaos Resistance
-- [Caster,Gem,Minion,Attack]
+- [Caster,Gem,Minion,Attack] {IncreaseSocketedGemLevel}
   T3 of the Mage i10: +1 to Level of all Spell Skills
   T2 of the Enchanter i41: +2 to Level of all Spell Skills
   T1 of the Sorcerer i75: +3 to Level of all Spell Skills
@@ -190,7 +190,7 @@
   T4 of the Archer i5: +1 to Level of all Projectile Skills
   T2 of the Fletcher i41: +2 to Level of all Projectile Skills
   T1 of the Sharpshooter i75: +3 to Level of all Projectile Skills
-- [Life]
+- [Life] {LifeRegeneration}
   T10 of the Newt i1: (1—2) Life Regeneration per second
   T9 of the Lizard i5: (2.1—3) Life Regeneration per second
   T8 of the Flatworm i11: (3.1—4) Life Regeneration per second
@@ -201,44 +201,44 @@
   T3 of Recuperation i58: (18.1—23) Life Regeneration per second
   T2 of Resurgence i68: (23.1—29) Life Regeneration per second
   T1 of Immortality i75: (29.1—33) Life Regeneration per second
-- [Mana]
+- [Mana] {ManaRegeneration}
   T6 of Excitement i1: (10—19)% increased Mana Regeneration Rate
   T5 of Joy i18: (20—29)% increased Mana Regeneration Rate
   T4 of Elation i29: (30—39)% increased Mana Regeneration Rate
   T3 of Bliss i42: (40—49)% increased Mana Regeneration Rate
   T2 of Euphoria i55: (50—59)% increased Mana Regeneration Rate
   T1 of Nirvana i79: (60—69)% increased Mana Regeneration Rate
-- [Critical]
+- [Critical] {CriticalStrikeChanceIncrease}
   T6 of Menace i5: (10—14)% increased Critical Hit Chance
   T5 of Havoc i20: (15—19)% increased Critical Hit Chance
   T4 of Disaster i30: (20—24)% increased Critical Hit Chance
   T3 of Calamity i44: (25—29)% increased Critical Hit Chance
   T2 of Ruin i58: (30—34)% increased Critical Hit Chance
   T1 of Unmaking i72: (35—40)% increased Critical Hit Chance
-- [Damage,Critical]
+- [Damage,Critical] {CriticalStrikeMultiplier}
   T6 of Ire i8: (10—14)% increased Critical Damage Bonus
   T5 of Anger i21: (15—19)% increased Critical Damage Bonus
   T4 of Rage i31: (20—24)% increased Critical Damage Bonus
   T3 of Fury i45: (25—29)% increased Critical Damage Bonus
   T2 of Ferocity i59: (30—34)% increased Critical Damage Bonus
   T1 of Destruction i74: (35—39)% increased Critical Damage Bonus
-- []
+- [] {ItemFoundRarityIncrease}
   T3 of Plunder i3: (6—10)% increased Rarity of Items found
   T2 of Raiding i24: (11—14)% increased Rarity of Items found
   T1 of Archaeology i40: (15—18)% increased Rarity of Items found
-- [Life]
+- [Life] {DamageTakenGainedAsLife}
   T5 of Mending i30: (10—12)% of Damage taken Recouped as Life
   T4 of Bandaging i44: (13—15)% of Damage taken Recouped as Life
   T3 of Stitching i56: (16—18)% of Damage taken Recouped as Life
   T2 of Suturing i68: (19—21)% of Damage taken Recouped as Life
   T1 of Fleshbinding i79: (22—24)% of Damage taken Recouped as Life
-- [Life,Mana]
+- [Life,Mana] {PercentDamageGoesToMana}
   T5 of Reprieve i31: (10—12)% of Damage taken Recouped as Mana
   T4 of Solace i45: (13—15)% of Damage taken Recouped as Mana
   T3 of Tranquility i57: (16—18)% of Damage taken Recouped as Mana
   T2 of Serenity i69: (19—21)% of Damage taken Recouped as Mana
   T1 of Zen i80: (22—24)% of Damage taken Recouped as Mana
-- [Caster,Speed]
+- [Caster,Speed] {IncreasedCastSpeed}
   T6 of Talent i1: (9—12)% increased Cast Speed
   T5 of Nimbleness i18: (13—14)% increased Cast Speed
   T4 of Expertise i35: (15—16)% increased Cast Speed
@@ -249,211 +249,211 @@
 ## Bloodmarks Prefix
 
 ## Bloodmarks Suffix
-- [Rithva,Sevira]
+- [Rithva,Sevira] {GrantedSkill}
   T1 of Blood i65: Grants Skill: Unleash
   T1 of Blood i65: Grants Skill: Impurity
   T1 of Blood i65: Grants Skill: Spellslinger
   T1 of Blood i65: Grants Skill: Sigil of Power
-- [Sevira]
+- [Sevira] {BloodGround}
   T1 of Blood i65: Skills which can be boosted by Elemental Ground Surfaces canalso be Boosted by Blood Ground
-- [Sevira]
+- [Sevira] {LifeLeech}
   T1 of Blood i65: Opening Blows Leech 30% of Physical Attack Damage as Life
-- [Rithva]
+- [Rithva] {Blind}
   T1 of Blood i65: Warcries inflict Blind
-- [Sevira]
+- [Sevira] {GainDarkness}
   T1 of Blood i65: Gain 1 Darkness on Hit with Chaos Skills
-- [Rithva,Gem]
+- [Rithva,Gem] {IncreaseSocketedGemLevel}
   T1 of Blood i65: +(2—3) to Level of all Warcry Skill Gems
 
 ## Otherworldly Prefix
-- [Damage,Physical,Elemental,Cold]
+- [Damage,Physical,Elemental,Cold] {ColdDamageAsPortionOfDamage}
   T1 Tul's i1: Gain (10—20)% of Physical Damage as Extra Cold Damage
-- [Physical]
+- [Physical] {AnaemiaOnHit}
   T1 Uul-Netol's i1: Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by (2—3)%
 
 ## Otherworldly Suffix
-- [Elemental,Fire,Caster,Critical]
+- [Elemental,Fire,Caster,Critical] {FireSpellBaseCriticalChance}
   T1 of Xoph i1: +(4—5)% to Fire Spell Critical Hit Chance
-- []
+- [] {AdditionalMaximumSeals}
   T1 of Esh i1: Sealed Skills have +1 to maximum Seals
 
 ## Desecrated Modifiers Prefix
-- [amanamu]
+- [amanamu] {AllDefences}
   T1 Amanamu's i65: (15—25)% increased Global Armour, Evasion and Energy Shield
-- [amanamu,Armour]
+- [amanamu,Armour] {BodyArmourFromBodyArmour}
   T1 Amanamu's i65: (35—50)% increased Armour from Equipped Body Armour
-- [amanamu]
+- [amanamu] {RemnantEffect}
   T1 Amanamu's i65: Remnants you create have (8—15)% increased effect
-- [amanamu,Damage,Minion]
+- [amanamu,Damage,Minion] {IncreasedMinionDamageIfYouHitEnemy}
   T1 Amanamu's i65: Minions deal (15—25)% increased Damage if you've Hit Recently
-- [kurgal,Caster]
+- [kurgal,Caster] {InvocatedSpellHalfEnergyChance}
   T1 Kurgal's i65: Invocated Spells have (10—20)% chance to consume half as much Energy
-- [kurgal,Energy Shield]
+- [kurgal,Energy Shield] {MaximumEnergyShieldFromBodyArmour}
   T1 Kurgal's i65: (35—50)% increased Energy Shield from Equipped Body Armour
-- [kurgal,Damage,Caster]
+- [kurgal,Damage,Caster] {IncreasedSpellDamageOnFullEnergyShield}
   T1 Kurgal's i65: (15—25)% increased Spell Damage while on Full Energy Shield
-- [ulaman,Evasion]
+- [ulaman,Evasion] {EvasionRatingFromBodyArmour}
   T1 Ulaman's i65: (35—50)% increased Evasion Rating from Equipped Body Armour
-- [ulaman]
+- [ulaman] {GloryChanceToNotConsume}
   T1 Ulaman's i65: (20—30)% chance for Skills to retain 40% of Glory on use
-- [ulaman,Damage,Attack]
+- [ulaman,Damage,Attack] {AttackDamage}
   T1 Ulaman's i65: (15—25)% increased Attack Damage while on Low Life
-- [ulaman,Evasion]
+- [ulaman,Evasion] {GlobalDeflectionRating}
   T1 Ulaman's i65: (10—20)% increased Deflection Rating
 
 ## Desecrated Modifiers Suffix
-- [amanamu]
+- [amanamu] {RemnantPickupRadius}
   T1 of Amanamu i65: Remnants can be collected from (20—30)% further away
-- [amanamu]
+- [amanamu] {GlobalItemAttributeRequirements}
   T1 of Amanamu i65: Equipment and Skill Gems have (15—10)% reduced Attribute Requirements
-- [amanamu,Aura]
+- [amanamu,Aura] {AuraEffect}
   T1 of Amanamu i65: Aura Skills have (8—16)% increased Magnitudes
-- [amanamu,Elemental,Fire,Chaos,Resistance]
+- [amanamu,Elemental,Fire,Chaos,Resistance] {FireAndChaosDamageResistance}
   T1 of Amanamu i65: +(13—17)% to Fire and Chaos Resistances
-- [amanamu,Attribute,ulaman]
+- [amanamu,Attribute,ulaman] {Strength,Intelligence}
   T1 of Amanamu i65: +(9—15) to Strength and Intelligence
-  T1 of Ulaman i65: +(9—15) to Strength and Dexterity
-- [amanamu]
+  T1 of Ulaman i65: +(9—15) to Strength and Dexterity {Strength,Dexterity}
+- [amanamu] {SkillEffectDuration}
   T1 of Amanamu i65: (8—12)% increased Skill Effect Duration
-- [kurgal,Elemental,Cold,Chaos,Resistance]
+- [kurgal,Elemental,Cold,Chaos,Resistance] {ColdAndChaosDamageResistance}
   T1 of Kurgal i65: +(13—17)% to Cold and Chaos Resistances
-- [kurgal,Attribute]
+- [kurgal,Attribute] {Dexterity,Intelligence}
   T1 of Kurgal i65: +(9—15) to Dexterity and Intelligence
-- [kurgal]
+- [kurgal] {CooldownRecovery}
   T1 of Kurgal i65: (8—12)% increased Cooldown Recovery Rate
-- [kurgal,Elemental,Fire,Cold,Lightning]
+- [kurgal,Elemental,Fire,Cold,Lightning] {ExposureEffect}
   T1 of Kurgal i65: (10—15)% increased Exposure Effect
-- [kurgal,Mana]
+- [kurgal,Mana] {ManaGainedOnKillPercentage}
   T1 of Kurgal i65: Recover (2—3)% of maximum Mana on Kill
-- [kurgal,Minion]
+- [kurgal,Minion] {MinionCooldown}
   T1 of Kurgal i65: Minions have (12—20)% increased Cooldown Recovery Rate
-- [kurgal,Life,Mana]
+- [kurgal,Life,Mana] {DamageRemovedFromManaBeforeLife}
   T1 of Kurgal i65: (8—16)% of Damage is taken from Mana before Life
-- [kurgal,Gem]
+- [kurgal,Gem] {GlobalSkillGemQuality}
   T1 of Kurgal i65: +(3—5)% to Quality of all Skills
-- [ulaman,Elemental,Lightning,Chaos,Resistance]
+- [ulaman,Elemental,Lightning,Chaos,Resistance] {LightningAndChaosDamageResistance}
   T1 of Ulaman i65: +(13—17)% to Lightning and Chaos Resistances
-- [ulaman,Life]
+- [ulaman,Life] {RecoverPercentMaxLifeOnKill}
   T1 of Ulaman i65: Recover (2—3)% of maximum Life on Kill
-- [ulaman,Speed]
+- [ulaman,Speed] {IncreasedSpeed}
   T1 of Ulaman i65: (3—6)% increased Skill Speed
-- [ulaman]
+- [ulaman] {HeraldReservationEfficiency}
   T1 of Ulaman i65: (10—20)% increased Reservation Efficiency of Herald Skills
-- [ulaman,Gem]
+- [ulaman,Gem] {IncreaseSocketedGemLevel}
   T1 of Ulaman i65: +1 to Level of all Skills
 
 ## Essence Prefix
-- [Life]
+- [Life] {IncreasedLife}
   T3 Lesser Essence of the Body i6: +(20—29) to maximum Life
   T2 Essence of the Body i38: +(80—99) to maximum Life
   T1 Greater Essence of the Body i46: +(100—119) to maximum Life
-- [Mana]
+- [Mana] {IncreasedMana}
   T3 Lesser Essence of the Mind i16: +(25—34) to maximum Mana
   T2 Essence of the Mind i46: +(80—89) to maximum Mana
   T1 Greater Essence of the Mind i54: +(90—104) to maximum Mana
 
 ## Essence Suffix
-- [Chaos,Resistance]
+- [Chaos,Resistance] {ChaosResistance}
   T3 Lesser Essence of Ruin i16: +(4—7)% to Chaos Resistance
   T2 Essence of Ruin i30: +(8—11)% to Chaos Resistance
   T1 Greater Essence of Ruin i56: +(16—19)% to Chaos Resistance
-- [Attribute]
+- [Attribute] {Strength}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Attribute]
+- [Attribute] {Dexterity}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Attribute]
+- [Attribute] {Intelligence}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Elemental,Fire,Resistance]
+- [Elemental,Fire,Resistance] {FireResistance}
   T3 Lesser Essence of Insulation i12: +(11—15)% to Fire Resistance
   T2 Essence of Insulation i36: +(21—25)% to Fire Resistance
   T1 Greater Essence of Insulation i60: +(31—35)% to Fire Resistance
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {ColdResistance}
   T3 Lesser Essence of Thawing i14: +(11—15)% to Cold Resistance
   T2 Essence of Thawing i38: +(21—25)% to Cold Resistance
   T1 Greater Essence of Thawing i60: +(31—35)% to Cold Resistance
-- [Elemental,Lightning,Resistance]
+- [Elemental,Lightning,Resistance] {LightningResistance}
   T3 Lesser Essence of Grounding i13: +(11—15)% to Lightning Resistance
   T2 Essence of Grounding i37: +(21—25)% to Lightning Resistance
   T1 Greater Essence of Grounding i60: +(31—35)% to Lightning Resistance
-- []
+- [] {ItemFoundRarityIncrease}
   T3 Lesser Essence of Opulence i3: (6—10)% increased Rarity of Items found
   T2 Essence of Opulence i24: (11—14)% increased Rarity of Items found
   T1 Greater Essence of Opulence i40: (15—18)% increased Rarity of Items found
 
 ## Perfect Essence / Alloy Prefix
-- []
+- [] {AllDefences}
   T1 Perfect Essence of Enhancement i72: (20—30)% increased Global Armour, Evasion and Energy Shield
-- []
+- [] {EssenceAbyss}
   T1 Essence of the Abyss i1: Mark of the Abyssal Lord
-- []
+- [] {LocalMaximumQuality}
   T1 Essence of the Breach i72: +20% to Maximum Quality
-- []
+- [] {RunicWardPercent}
   T1 Runic Alloy i13: (6—10)% increased maximum Runic Ward
-- []
+- [] {EnchantmentHeistArmour}
   T1 Sovereign Alloy i65: (20—30)% increased Explicit Resistance Modifier magnitudes
 
 ## Perfect Essence / Alloy Suffix
-- [Attribute]
+- [Attribute] {PercentageStrength}
   T1 Perfect Essence of the Infinite i72: (7—10)% increased Strength, Dexterity or Intelligence
-- [Attribute]
+- [Attribute] {PercentageDexterity}
   T1 Perfect Essence of the Infinite i72: (7—10)% increased Strength, Dexterity or Intelligence
-- [Attribute]
+- [Attribute] {PercentageIntelligence}
   T1 Perfect Essence of the Infinite i72: (7—10)% increased Strength, Dexterity or Intelligence
-- [Life]
+- [Life] {DamageTakenGainedAsLife}
   T1 Essence of Hysteria i68: (19—21)% of Damage taken Recouped as Life
-- []
+- [] {EssenceAbyss}
   T1 Essence of the Abyss i1: Mark of the Abyssal Lord
 
 ## Corrupted
-- [Life,Physical,Attack]
+- [Life,Physical,Attack] {LifeLeech}
   T1 CorruptionLifeLeech1 i1: Leech 3% of Physical Attack Damage as Life
-- [Mana,Physical,Attack]
+- [Mana,Physical,Attack] {ManaLeech}
   T1 CorruptionManaLeech1 i1: Leech 2% of Physical Attack Damage as Mana
-- [Elemental,Fire,Cold,Lightning,Resistance]
+- [Elemental,Fire,Cold,Lightning,Resistance] {MaximumResistances}
   T1 CorruptionMaximumElementalResistance1 i1: +1% to all Maximum Elemental Resistances
-- [Elemental,Fire,Cold,Lightning,Resistance]
+- [Elemental,Fire,Cold,Lightning,Resistance] {AllResistances}
   T1 CorruptionAllResistances1 i1: +(5—10)% to all Elemental Resistances
-- []
+- [] {ItemFoundRarityIncrease}
   T1 CorruptionItemFoundRarityIncrease1 i1: (10—15)% increased Rarity of Items found
-- [Gem]
+- [Gem] {IncreaseSocketedGemLevel}
   T1 CorruptionGlobalSkillGemLevel1 i1: +1 to Level of all Skills
-- [Attribute]
+- [Attribute] {Strength}
   T1 CorruptionStrength1 i1: +(10—15) to Strength
-- [Attribute]
+- [Attribute] {Dexterity}
   T1 CorruptionDexterity1 i1: +(10—15) to Dexterity
-- [Attribute]
+- [Attribute] {Intelligence}
   T1 CorruptionIntelligence1 i1: +(10—15) to Intelligence
-- [Charm]
+- [Charm] {FlaskChargeGeneration}
   T1 CorruptionLifeFlaskChargeGeneration1 i1: Life Flasks gain (0.08—0.17) charges per Second
   T1 CorruptionManaFlaskChargeGeneration1 i1: Mana Flasks gain (0.08—0.17) charges per Second
   T1 CorruptionCharmChargeGeneration1 i1: Charms gain (0.08—0.17) charges per Second
 
 ## Kamasa's Orb of Sacrifice
-- [Elemental,Fire,Cold,Lightning,Resistance]
+- [Elemental,Fire,Cold,Lightning,Resistance] {AllResistances}
   T1 CorruptionUpgradeAllResistances1 i1: +(15—35)% to all Elemental Resistances
-- [Charm]
+- [Charm] {FlaskChargeGeneration}
   T1 CorruptionUpgradeCharmChargeGeneration1 i1: Charms gain (0.33—0.58) charges per Second
   T1 CorruptionUpgradeLifeFlaskChargeGeneration1 i1: Life Flasks gain (0.33—0.58) charges per Second
   T1 CorruptionUpgradeManaFlaskChargeGeneration1 i1: Mana Flasks gain (0.33—0.58) charges per Second
-- [Attribute]
+- [Attribute] {Dexterity}
   T1 CorruptionUpgradeDexterity1 i1: +(35—50) to Dexterity
-- [Gem]
+- [Gem] {IncreaseSocketedGemLevel}
   T1 CorruptionUpgradeGlobalSkillGemLevel1 i1: +2 to Level of all Skills
-- [Attribute]
+- [Attribute] {Intelligence}
   T1 CorruptionUpgradeIntelligence1 i1: +(35—50) to Intelligence
-- []
+- [] {ItemFoundRarityIncrease}
   T1 CorruptionUpgradeItemFoundRarityIncrease1 i1: (25—35)% increased Rarity of Items found
-- [Life,Physical,Attack]
+- [Life,Physical,Attack] {LifeLeech}
   T1 CorruptionUpgradeLifeLeech1 i1: Leech 9% of Physical Attack Damage as Life
-- [Mana,Physical,Attack]
+- [Mana,Physical,Attack] {ManaLeech}
   T1 CorruptionUpgradeManaLeech1 i1: Leech 6% of Physical Attack Damage as Mana
-- [Elemental,Fire,Cold,Lightning,Resistance]
+- [Elemental,Fire,Cold,Lightning,Resistance] {MaximumResistances}
   T1 CorruptionUpgradeMaximumElementalResistance1 i1: +2% to all Maximum Elemental Resistances
-- [Attribute]
+- [Attribute] {Strength}
   T1 CorruptionUpgradeStrength1 i1: +(35—50) to Strength

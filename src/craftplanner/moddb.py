@@ -4,6 +4,7 @@ File format: see Section 4 of CRAFT_PLANNER_SPEC.md. Two quirks matter here:
 * one "- [tags]" group can hold several different mods. Tiers count down to T1 within a
   mod, so a tier number that doesn't go down starts a new mod. Tier numbers can have gaps.
 * multi-line mods are run together with no separator.
+A heading ends with its mods' "{families}". A mod with different ones has its own after the text.
 """
 
 import re
@@ -19,6 +20,7 @@ from .paths import data_dir
 
 _TIER = re.compile(r"^\s+T(\d+)\s+(.*?)\s+i(\d+):\s+(.*)$")
 _SINGLE = re.compile(r"^- i(\d*):\s+(.*)$")
+_FAMILIES = re.compile(r"^(.*?)(?: \{([^{}]*)\})?$")
 _NUM = r"-?\d+(?:\.\d+)?"
 _DB_NUMBER = re.compile(rf"\(({_NUM})—({_NUM})\)|(?<![\d.])({_NUM})")
 _COPY_NUMBER = re.compile(rf"({_NUM})\(({_NUM})-({_NUM})\)|(?<![\d.])({_NUM})")
@@ -83,8 +85,8 @@ class ModLadder(BaseModel):
     side: Side | None
     tags: list[str]
     tiers: list[ModTier]
-    # Mods listed under one "- [tags]" heading share a group. Treated as mutually exclusive.
-    group: int = 0
+    # The game's mod families. An item can only have one mod of each, prefix or suffix.
+    families: frozenset[str] = frozenset()
 
     def ref(self, tier: ModTier) -> TierRef:
         return TierRef(
@@ -142,12 +144,16 @@ class ClassMods(BaseModel):
         return single + combos
 
 
+def _split(families: str | None) -> frozenset[str]:
+    return frozenset(f for f in (families or "").split(",") if f)
+
+
 def parse_mod_file(path: Path) -> ClassMods:
     ladders: list[ModLadder] = []
     section, side = "", None
     tags: list[str] = []
+    families = own = frozenset()
     current: ModLadder | None = None
-    group = 0
     for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if line.startswith("## "):
             section, side, current = line[3:].strip(), None, None
@@ -156,21 +162,25 @@ def parse_mod_file(path: Path) -> ClassMods:
                 if section.endswith(suffix):
                     section, side = section.removesuffix(suffix), candidate
         elif line.startswith("- ["):
-            tags = [t for t in line[3:].rstrip().rstrip("]").split(",") if t]
+            heading, listed = _FAMILIES.match(line).groups()
+            tags = [t for t in heading[3:].rstrip().rstrip("]").split(",") if t]
+            families = _split(listed)
             current = None
-            group += 1
         elif m := _TIER.match(line):
-            tier = ModTier(tier=int(m[1]), name=m[2], item_level=int(m[3]), text=m[4])
+            text, listed = _FAMILIES.match(m[4]).groups()
+            own = families if listed is None else _split(listed)
+            tier = ModTier(tier=int(m[1]), name=m[2], item_level=int(m[3]), text=text)
+            if current is not None and own != current.families:
+                current = None
             if current is not None and tier in current.tiers:
                 continue  # poe2db repeats some essence rows
             if current is None or tier.tier >= current.tiers[-1].tier:
-                current = ModLadder(section=section, side=side, tags=tags, tiers=[], group=group)
+                current = ModLadder(section=section, side=side, tags=tags, tiers=[], families=own)
                 ladders.append(current)
             current.tiers.append(tier)
         elif m := _SINGLE.match(line):
             tier = ModTier(tier=1, name="", item_level=int(m[1] or 0), text=m[2])
-            group += 1
-            ladders.append(ModLadder(section=section, side=side, tags=[], tiers=[tier], group=group))
+            ladders.append(ModLadder(section=section, side=side, tags=[], tiers=[tier]))
             current = None
         elif line.strip() and not line.startswith("# "):
             raise ValueError(f"{path.name}:{number}: unrecognised line: {line!r}")

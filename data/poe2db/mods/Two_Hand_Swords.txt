@@ -1,7 +1,7 @@
-# poe2db /us/Two_Hand_Swords | extracted 2026-12-28T19:44:52.720Z | format: T# affix-name i<min item level>: text [tags]
+# poe2db /us/Two_Hand_Swords | extracted 2026-12-29T00:12:01.000Z | format: T# affix-name i<min item level>: text [tags] {families}
 
 ## Base Prefix
-- [Damage,Physical,Attack]
+- [Damage,Physical,Attack] {PhysicalDamage}
   T9 Glinting i1: Adds (2—3) to (5—7) Physical Damage
   T8 Burnished i8: Adds (5—8) to (9—14) Physical Damage
   T7 Polished i16: Adds (7—11) to (14—21) Physical Damage
@@ -11,7 +11,7 @@
   T3 Razor-sharp i60: Adds (21—32) to (36—54) Physical Damage
   T2 Tempered i65: Adds (27—41) to (46—69) Physical Damage
   T1 Flaring i75: Adds (34—51) to (58—86) Physical Damage
-- [Damage,Elemental,Fire,Attack]
+- [Damage,Elemental,Fire,Attack] {FireDamage}
   T10 Heated i1: Adds (2—4) to (5—7) Fire Damage
   T9 Smouldering i8: Adds (5—9) to (9—15) Fire Damage
   T8 Smoking i16: Adds (10—16) to (17—26) Fire Damage
@@ -22,7 +22,7 @@
   T3 Blasting i65: Adds (67—89) to (102—137) Fire Damage
   T2 Cremating i75: Adds (93—119) to (142—182) Fire Damage
   T1 Carbonising i81: Adds (123—143) to (187—216) Fire Damage
-- [Damage,Elemental,Cold,Attack]
+- [Damage,Elemental,Cold,Attack] {ColdDamage}
   T10 Frosted i1: Adds (2—3) to (4—6) Cold Damage
   T9 Chilled i8: Adds (5—8) to (8—13) Cold Damage
   T8 Icy i16: Adds (9—13) to (14—22) Cold Damage
@@ -33,7 +33,7 @@
   T3 Polar i65: Adds (55—74) to (84—111) Cold Damage
   T2 Entombing i75: Adds (77—98) to (115—148) Cold Damage
   T1 Crystalising i81: Adds (102—114) to (154—173) Cold Damage
-- [Damage,Elemental,Lightning,Attack]
+- [Damage,Elemental,Lightning,Attack] {LightningDamage}
   T10 Humming i1: Adds 1 to (6—10) Lightning Damage
   T9 Buzzing i8: Adds (1—2) to (17—25) Lightning Damage
   T8 Snapping i16: Adds (1—3) to (28—40) Lightning Damage
@@ -44,7 +44,7 @@
   T3 Discharging i65: Adds (1—12) to (154—212) Lightning Damage
   T2 Electrocuting i75: Adds (1—15) to (219—275) Lightning Damage
   T1 Vapourising i81: Adds (1—18) to (283—328) Lightning Damage
-- [Damage,Physical,Attack]
+- [Damage,Physical,Attack] {LocalPhysicalDamagePercent}
   T8 Heavy i1: (40—49)% increased Physical Damage
   T7 Serrated i8: (50—64)% increased Physical Damage
   T6 Wicked i16: (65—84)% increased Physical Damage
@@ -53,7 +53,7 @@
   T3 Cruel i60: (135—154)% increased Physical Damage
   T2 Tyrannical i75: (155—169)% increased Physical Damage
   T1 Merciless i82: (170—179)% increased Physical Damage
-- [Damage,Physical,Attack]
+- [Damage,Physical,Attack] {LocalIncreasedPhysicalDamagePercentAndAccuracyRating}
   T8 Squire's i8: (15—19)% increased Physical Damage+(16—20) to Accuracy Rating
   T7 Journeyman's i14: (20—24)% increased Physical Damage+(21—46) to Accuracy Rating
   T6 Reaver's i23: (25—34)% increased Physical Damage+(47—72) to Accuracy Rating
@@ -62,7 +62,7 @@
   T3 Conqueror's i65: (55—64)% increased Physical Damage+(124—149) to Accuracy Rating
   T2 Emperor's i70: (65—74)% increased Physical Damage+(150—174) to Accuracy Rating
   T1 Dictator's i81: (75—79)% increased Physical Damage+(175—200) to Accuracy Rating
-- [Attack]
+- [Attack] {IncreasedAccuracy}
   T9 Precise i8: +(11—32) to Accuracy Rating
   T8 Reliable i13: +(33—60) to Accuracy Rating
   T7 Focused i18: +(61—84) to Accuracy Rating
@@ -72,7 +72,7 @@
   T3 Hunter's i58: +(237—346) to Accuracy Rating
   T2 Ranger's i67: +(347—450) to Accuracy Rating
   T1 Amazon's i76: +(451—550) to Accuracy Rating
-- [Damage,Elemental,Fire,Cold,Lightning]
+- [Damage,Elemental,Fire,Cold,Lightning] {IncreasedWeaponElementalDamagePercent}
   T6 Catalysing i4: (34—47)% increased Elemental Damage with Attacks
   T5 Infusing i16: (48—71)% increased Elemental Damage with Attacks
   T4 Empowering i33: (72—85)% increased Elemental Damage with Attacks
@@ -81,7 +81,7 @@
   T1 Devastating i81: (120—139)% increased Elemental Damage with Attacks
 
 ## Base Suffix
-- [Attribute]
+- [Attribute] {Strength}
   T8 of the Brute i1: +(5—8) to Strength
   T7 of the Wrestler i11: +(9—12) to Strength
   T6 of the Bear i22: +(13—16) to Strength
@@ -90,7 +90,7 @@
   T3 of the Goliath i55: +(25—27) to Strength
   T2 of the Leviathan i66: +(28—30) to Strength
   T1 of the Titan i74: +(31—33) to Strength
-- [Attribute]
+- [Attribute] {Dexterity}
   T8 of the Mongoose i1: +(5—8) to Dexterity
   T7 of the Lynx i11: +(9—12) to Dexterity
   T6 of the Fox i22: +(13—16) to Dexterity
@@ -99,28 +99,28 @@
   T3 of the Leopard i55: +(25—27) to Dexterity
   T2 of the Jaguar i66: +(28—30) to Dexterity
   T1 of the Phantom i74: +(31—33) to Dexterity
-- []
+- [] {LocalAttributeRequirements}
   T5 of the Worthy i24: 15% reduced Attribute Requirements
   T4 of the Apt i32: 20% reduced Attribute Requirements
   T3 of the Talented i40: 25% reduced Attribute Requirements
   T2 of the Skilled i52: 30% reduced Attribute Requirements
   T1 of the Proficient i60: 35% reduced Attribute Requirements
-- [Attack]
+- [Attack] {IncreaseSocketedGemLevel}
   T4 of Dueling i18: +2 to Level of all Melee Skills
   T3 of Conflict i36: +3 to Level of all Melee Skills
   T2 of Battle i55: +4 to Level of all Melee Skills
   T1 of War i81: +5 to Level of all Melee Skills
-- [Life,Physical,Attack]
+- [Life,Physical,Attack] {LifeLeech}
   T4 of the Locust i21: Leeches (6—6.9)% of Physical Damage as Life
   T3 of the Remora i38: Leeches (7—7.9)% of Physical Damage as Life
   T2 of the Lamprey i54: Leeches (8—8.9)% of Physical Damage as Life
   T1 of the Vampire i65: Leeches (9—9.9)% of Physical Damage as Life
-- [Mana,Physical,Attack]
+- [Mana,Physical,Attack] {ManaLeech}
   T4 of the Parched i21: Leeches (5—5.9)% of Physical Damage as Mana
   T3 of the Arid i38: Leeches (6—6.9)% of Physical Damage as Mana
   T2 of the Drought i54: Leeches (7—7.9)% of Physical Damage as Mana
   T1 of the Desperate i65: Leeches (8—8.9)% of Physical Damage as Mana
-- [Life]
+- [Life] {LifeGainedFromEnemyDeath}
   T8 of Success i1: Gain (4—6) Life per enemy killed
   T7 of Victory i11: Gain (7—9) Life per enemy killed
   T6 of Triumph i22: Gain (10—18) Life per enemy killed
@@ -129,7 +129,7 @@
   T3 of Valour i55: Gain (41—53) Life per enemy killed
   T2 of Glory i66: Gain (54—68) Life per enemy killed
   T1 of Legend i77: Gain (69—84) Life per enemy killed
-- [Mana]
+- [Mana] {ManaGainedFromEnemyDeath}
   T8 of Absorption i1: Gain (2—3) Mana per enemy killed
   T7 of Osmosis i12: Gain (4—5) Mana per enemy killed
   T6 of Infusion i23: Gain (6—9) Mana per enemy killed
@@ -138,12 +138,12 @@
   T3 of Siphoning i56: Gain (21—27) Mana per enemy killed
   T2 of Devouring i67: Gain (28—35) Mana per enemy killed
   T1 of Assimilation i78: Gain (36—45) Mana per enemy killed
-- [Life,Attack]
+- [Life,Attack] {LifeGainPerTarget}
   T4 of Rejuvenation i8: Grants 2 Life per Enemy Hit
   T3 of Restoration i20: Grants 3 Life per Enemy Hit
   T2 of Regrowth i30: Grants 4 Life per Enemy Hit
   T1 of Nourishment i40: Grants 5 Life per Enemy Hit
-- [Attack,Speed]
+- [Attack,Speed] {IncreasedAttackSpeed}
   T8 of Skill i1: (5—7)% increased Attack Speed
   T7 of Ease i11: (8—10)% increased Attack Speed
   T6 of Mastery i22: (11—13)% increased Attack Speed
@@ -152,559 +152,559 @@
   T3 of Fame i45: (20—22)% increased Attack Speed
   T2 of Infamy i60: (23—25)% increased Attack Speed
   T1 of Celebration i77: (26—28)% increased Attack Speed
-- [Attack,Critical]
+- [Attack,Critical] {CriticalStrikeChanceIncrease}
   T6 of Menace i1: (10—16)% increased Critical Hit Chance
   T5 of Havoc i20: (17—26)% increased Critical Hit Chance
   T4 of Disaster i30: (27—36)% increased Critical Hit Chance
   T3 of Calamity i44: (37—46)% increased Critical Hit Chance
   T2 of Ruin i59: (47—56)% increased Critical Hit Chance
   T1 of Unmaking i73: (57—66)% increased Critical Hit Chance
-- [Damage,Attack,Critical]
+- [Damage,Attack,Critical] {CriticalStrikeMultiplier}
   T6 of Ire i8: +(10—11)% to Critical Damage Bonus
   T5 of Anger i21: +(12—13)% to Critical Damage Bonus
   T4 of Rage i30: +(14—16)% to Critical Damage Bonus
   T3 of Fury i44: +(17—19)% to Critical Damage Bonus
   T2 of Ferocity i59: +(20—22)% to Critical Damage Bonus
   T1 of Destruction i73: +(23—25)% to Critical Damage Bonus
-- [Attack]
+- [Attack] {LightRadiusAndAccuracy}
   T3 of Shining i8: +(10—20) to Accuracy Rating5% increased Light Radius
   T2 of Light i15: +(21—40) to Accuracy Rating10% increased Light Radius
   T1 of Radiance i30: +(41—60) to Accuracy Rating15% increased Light Radius
-- []
+- [] {StunDamageIncrease}
   T6 of the Pugilist i5: Causes (21—30)% increased Stun Buildup
   T5 of the Brawler i20: Causes (31—40)% increased Stun Buildup
   T4 of the Boxer i30: Causes (41—50)% increased Stun Buildup
   T3 of the Combatant i44: Causes (51—60)% increased Stun Buildup
   T2 of the Gladiator i58: Causes (61—70)% increased Stun Buildup
   T1 of the Champion i74: Causes (71—80)% increased Stun Buildup
-- []
+- [] {MaximumRage}
   T2 of Raging i55: +(8—12) to Maximum Rage
   T1 of Berserking i75: +(13—18) to Maximum Rage
-- []
+- [] {GloryGeneration}
   T2 of the Arena i45: Generate 1 Glory when you kill an enemy
   T1 of the Champion i75: Generate 2 Glory when you kill an enemy
-- []
+- [] {ArmourBreak}
   T2 of Cracking i55: Break (50—75)% increased Armour
   T1 of Shattering i70: Break (76—100)% increased Armour
-- []
+- [] {AdditionalChargeChance}
   T1 of Frenzy i50: (30—50)% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge
-- [Ailment]
+- [Ailment] {AilmentEffect}
   T2 of Slow Demise i55: (20—30)% increased Magnitude of Damaging Ailments you inflict
   T1 of Degeneration i70: (31—45)% increased Magnitude of Damaging Ailments you inflict
 
 ## Bloodmarks Prefix
 
 ## Bloodmarks Suffix
-- []
+- [] {VampiricSandDisks}
   T1 of Blood i65: Your Sand Disks are VampiricTrigger Blood Pool when your Sand Disks expire
-- [Attack]
+- [Attack] {MeleeSplash}
   T1 of Blood i65: Strikes deal Splash Damage
-- []
+- [] {GrantedSkill}
   T1 of Blood i65: Trigger Flesh Chunks on kill
   T1 of Blood i65: Trigger Impaling Blade when you Heavy Stun an enemy
 
 ## Thrud's Might Prefix
-- [Speed]
+- [Speed] {SpeedModifierEffect}
   T1 Thrud's i65: (25—30)% increased Explicit Speed Modifier magnitudes
-- [Critical]
+- [Critical] {CriticalModifierEffect}
   T1 Thrud's i65: (20—30)% increased Explicit Critical Modifier magnitudes
 
 ## Thrud's Might Suffix
-- [Physical]
+- [Physical] {PhysicalModifierEffect}
   T1 of Destruction i65: (10—15)% increased Explicit Physical Modifier magnitudes
-- [Elemental,Fire,Lightning,Cold]
+- [Elemental,Fire,Lightning,Cold] {ElementalModifierEffect}
   T1 of Destruction i65: (15—20)% increased Explicit Fire Modifier magnitudes
   T1 of Destruction i65: (15—20)% increased Explicit Lightning Modifier magnitudes
   T1 of Destruction i65: (15—20)% increased Explicit Cold Modifier magnitudes
   T1 of Destruction i65: (15—20)% increased Explicit Elemental Damage Modifier magnitudes
-- [Chaos]
+- [Chaos] {ChaosModifierEffect}
   T1 of Destruction i65: (15—20)% increased Explicit Chaos Modifier magnitudes
-- [Mana]
+- [Mana] {ManaModifierEffect}
   T1 of Destruction i65: (25—30)% increased Explicit Mana Modifier magnitudes
 
 ## Desecrated Modifiers Prefix
-- [amanamu,Damage,Attack]
+- [amanamu,Damage,Attack] {AttackDamageWhileSurrounded}
   T1 Amanamu's i65: (86—99)% increased Attack Damage while Surrounded
-- [amanamu]
+- [amanamu] {AreaOfEffect}
   T1 Amanamu's i65: Skills used while Readied have (10—20)% increased Area of Effect
-- [amanamu,Damage,Elemental,Fire,Attack]
+- [amanamu,Damage,Elemental,Fire,Attack] {FireResistancePenetration}
   T1 Amanamu's i65: Hits with this Weapon Penetrate (15—25)% Fire Resistance
-- [kurgal,Damage]
+- [kurgal,Damage] {ChannelledSkillDamage}
   T1 Kurgal's i65: Channelling Skills deal (86—99)% increased Damage
-- [kurgal,Damage]
+- [kurgal,Damage] {DamageWhileActiveBuriedBlades}
   T1 Kurgal's i65: (86—99)% increased Damage while at least 5 Buried Blades are in your Presence
-- [kurgal,Damage,Elemental,Cold,Attack]
+- [kurgal,Damage,Elemental,Cold,Attack] {ColdResistancePenetration}
   T1 Kurgal's i65: Hits with this Weapon Penetrate (15—25)% Cold Resistance
-- [ulaman,Damage,Elemental,Lightning,Attack]
+- [ulaman,Damage,Elemental,Lightning,Attack] {LightningResistancePenetration}
   T1 Ulaman's i65: Hits with this Weapon Penetrate (15—25)% Lightning Resistance
-- [ulaman,Damage,Attack]
+- [ulaman,Damage,Attack] {ReadyStanceDamage}
   T1 Ulaman's i65: (86—99)% increased Damage if you have used a skill from Ready Stance Recently
-- [ulaman,Ailment]
+- [ulaman,Ailment] {AilmentEffect}
   T1 Ulaman's i65: (40—64)% increased Magnitude of Damaging Ailments you inflict
 
 ## Desecrated Modifiers Suffix
-- [amanamu]
+- [amanamu] {SpiritReservationEfficiency}
   T1 of Amanamu i65: (5—10)% increased Spirit Reservation Efficiency of Skills
-- [amanamu]
+- [amanamu] {SurroundedAreaOfEffect}
   T1 of Amanamu i65: (15—25)% increased Surrounded Area of Effect
-- [amanamu,Attack]
+- [amanamu,Attack] {ReadiedSkillEchoChance}
   T1 of Amanamu i65: Sword Skills used from Ready Stance have (12—20)% chance to be Echoed
-- [kurgal]
+- [kurgal] {BuriedBladeLimit}
   T1 of Kurgal i65: +(2—4) to Buried Blade Limit
-- [kurgal,Attack,Mana]
+- [kurgal,Attack,Mana] {ManaCostEfficiency}
   T1 of Kurgal i65: (8—15)% increased Cost Efficiency of Attacks
   T1 of Kurgal i65: (10—20)% increased Mana Cost Efficiency of Channelling Skills
-- [ulaman,Ailment]
+- [ulaman,Ailment] {DamagingAilmentDuration}
   T1 of Ulaman i65: (20—30)% increased Duration of Damaging Ailments on Enemies
-- [ulaman,Speed]
+- [ulaman,Speed] {ReadyStanceMovementPenalty}
   T1 of Ulaman i65: (30—20)% reduced Movement Speed Penalty while Readied
-- [ulaman,Life]
+- [ulaman,Life] {LifeCost}
   T1 of Ulaman i65: (15—20)% of Skill Mana Costs Converted to Life Costs
 
 ## Essence Prefix
-- [Damage,Physical,Attack]
+- [Damage,Physical,Attack] {PhysicalDamage}
   T3 Lesser Essence of Abrasion i8: Adds (5—8) to (9—14) Physical Damage
   T2 Essence of Abrasion i46: Adds (13—20) to (23—34) Physical Damage
   T1 Greater Essence of Abrasion i60: Adds (21—32) to (36—54) Physical Damage
-- [Damage,Elemental,Fire,Attack]
+- [Damage,Elemental,Fire,Attack] {FireDamage}
   T3 Lesser Essence of Flames i8: Adds (5—9) to (9—15) Fire Damage
   T2 Essence of Flames i46: Adds (27—34) to (41—52) Fire Damage
   T1 Greater Essence of Flames i60: Adds (51—64) to (77—98) Fire Damage
-- [Damage,Elemental,Cold,Attack]
+- [Damage,Elemental,Cold,Attack] {ColdDamage}
   T3 Lesser Essence of Ice i8: Adds (5—8) to (8—13) Cold Damage
   T2 Essence of Ice i46: Adds (23—28) to (35—43) Cold Damage
   T1 Greater Essence of Ice i60: Adds (42—53) to (64—81) Cold Damage
-- [Damage,Elemental,Lightning,Attack]
+- [Damage,Elemental,Lightning,Attack] {LightningDamage}
   T3 Lesser Essence of Electricity i8: Adds (1—2) to (17—25) Lightning Damage
   T2 Essence of Electricity i46: Adds (1—4) to (73—81) Lightning Damage
   T1 Greater Essence of Electricity i60: Adds (1—8) to (117—149) Lightning Damage
-- [Attack]
+- [Attack] {IncreasedAccuracy}
   T3 Lesser Essence of Battle i18: +(61—84) to Accuracy Rating
   T2 Essence of Battle i36: +(124—167) to Accuracy Rating
   T1 Greater Essence of Battle i58: +(237—346) to Accuracy Rating
   T1 Greater Essence of Battle i58: +(237—346) to Accuracy Rating
 
 ## Essence Suffix
-- [Attack,Speed]
+- [Attack,Speed] {IncreasedAttackSpeed}
   T3 Lesser Essence of Haste i22: (11—13)% increased Attack Speed
   T2 Essence of Haste i37: (17—19)% increased Attack Speed
   T1 Greater Essence of Haste i60: (23—25)% increased Attack Speed
-- [Attribute]
+- [Attribute] {Strength}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Attribute]
+- [Attribute] {Dexterity}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Attribute]
+- [Attribute] {Intelligence}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Attack,Critical]
+- [Attack,Critical] {CriticalStrikeChanceIncrease}
   T3 Lesser Essence of Seeking i20: (17—26)% increased Critical Hit Chance
   T2 Essence of Seeking i30: (27—36)% increased Critical Hit Chance
   T1 Greater Essence of Seeking i44: (37—46)% increased Critical Hit Chance
 
 ## Perfect Essence / Alloy Prefix
-- [Damage,Physical,Elemental,Fire,Cold,Lightning]
+- [Damage,Physical,Elemental,Fire,Cold,Lightning] {MartialWeaponGainedDamage}
   T1 Perfect Essence of Abrasion i72: Gain (25—33)% of Damage as Extra Physical Damage
   T1 Perfect Essence of Flames i72: Gain (25—33)% of Damage as Extra Fire Damage
   T1 Perfect Essence of Ice i72: Gain (25—33)% of Damage as Extra Cold Damage
   T1 Perfect Essence of Electricity i72: Gain (25—33)% of Damage as Extra Lightning Damage
-- []
+- [] {EssenceAbyss}
   T1 Essence of the Abyss i1: Mark of the Abyssal Lord
-- []
+- [] {IncreasedAccuracy}
   T1 Celestial Alloy i65: +(327—427) to Accuracy Rating(5—8)% increased Critical Hit Chance
 
 ## Perfect Essence / Alloy Suffix
-- [Attack]
+- [Attack] {IncreaseSocketedGemLevel}
   T1 Perfect Essence of Battle i72: +3 to Level of all Attack Skills
-- [Speed]
+- [Speed] {Onslaught}
   T1 Perfect Essence of Haste i72: (20—25)% chance to gain Onslaught on Killing Hits with this Weapon
-- []
+- [] {EssenceAbyss}
   T1 Essence of the Abyss i1: Mark of the Abyssal Lord
-- []
+- [] {CorruptedBloodFromAmbush}
   T1 Bloodbound Essence i63: Critical Hits with this weapon inflicts Corrupted Blood onHit equal to (21—27)% of Damage Dealt
-- []
+- [] {BaseRunicWard}
   T1 Protective Alloy i25: +(51—74) to maximum Runic Ward
-- [Damage,Ailment]
+- [Damage,Ailment] {AilmentEffect}
   T1 Prismatic Alloy i45: (20—30)% increased Magnitude of Ailments you inflict
-- []
+- [] {SoulCore}
   T1 Sovereign Alloy i65: (20—30)% increased effect of Socketed Augment Items
-- []
+- [] {Strength,Dexterity,Intelligence}
   T1 Transcendent Alloy i65: (15—20)% increased Physical Damage+(7—10) to all Attributes
 
 ## Rune
-- []
+- [] {DesertRune}
   T4 Lesser Desert Rune i1: Adds 4 to 6 Fire Damage
   T3 Desert Rune i15: Adds 7 to 11 Fire Damage
   T2 Greater Desert Rune i30: Adds 13 to 16 Fire Damage
   T1 Perfect Desert Rune i50: Adds 17 to 20 Fire Damage
-- []
+- [] {GlacialRune}
   T4 Lesser Glacial Rune i1: Adds 3 to 5 Cold Damage
   T3 Glacial Rune i15: Adds 6 to 10 Cold Damage
   T2 Greater Glacial Rune i30: Adds 9 to 15 Cold Damage
   T1 Perfect Glacial Rune i50: Adds 16 to 20 Cold Damage
-- []
+- [] {StormRune}
   T4 Lesser Storm Rune i1: Adds 1 to 10 Lightning Damage
   T3 Storm Rune i15: Adds 1 to 20 Lightning Damage
   T2 Greater Storm Rune i30: Adds 1 to 30 Lightning Damage
   T1 Perfect Storm Rune i50: Adds 1 to 40 Lightning Damage
-- []
+- [] {IronRune}
   T4 Lesser Iron Rune i1: 14% increased Physical Damage
   T3 Iron Rune i15: 16% increased Physical Damage
   T2 Greater Iron Rune i30: 18% increased Physical Damage
   T1 Perfect Iron Rune i50: 20% increased Physical Damage
-- []
+- [] {BodyRune}
   T4 Lesser Body Rune i1: Leeches 5% of Physical Damage as Life
   T3 Body Rune i15: Leeches 6% of Physical Damage as Life
   T2 Greater Body Rune i30: Leeches 7% of Physical Damage as Life
   T1 Perfect Body Rune i50: Leeches 8% of Physical Damage as Life
-- []
+- [] {MindRune}
   T4 Lesser Mind Rune i1: Leeches 5% of Physical Damage as Mana
   T3 Mind Rune i15: Leeches 6% of Physical Damage as Mana
   T2 Greater Mind Rune i30: Leeches 7% of Physical Damage as Mana
   T1 Perfect Mind Rune i50: Leeches 8% of Physical Damage as Mana
-- []
+- [] {RebirthRune}
   T4 Lesser Rebirth Rune i1: Gain 15 Life per enemy killed
   T3 Rebirth Rune i15: Gain 25 Life per enemy killed
   T2 Greater Rebirth Rune i30: Gain 35 Life per enemy killed
   T1 Perfect Rebirth Rune i50: Gain 45 Life per enemy killed
-- []
+- [] {InspirationRune}
   T4 Lesser Inspiration Rune i1: Gain 10 Mana per enemy killed
   T3 Inspiration Rune i15: Gain 20 Mana per enemy killed
   T2 Greater Inspiration Rune i30: Gain 30 Mana per enemy killed
   T1 Perfect Inspiration Rune i50: Gain 40 Mana per enemy killed
-- []
+- [] {StoneRune}
   T4 Lesser Stone Rune i1: Causes 20% increased Stun Buildup
   T3 Stone Rune i15: Causes 30% increased Stun Buildup
   T2 Greater Stone Rune i30: Causes 40% increased Stun Buildup
   T1 Perfect Stone Rune i50: Causes 50% increased Stun Buildup
-- []
+- [] {VisionRune}
   T4 Lesser Vision Rune i1: +60 to Accuracy Rating
   T3 Vision Rune i15: +90 to Accuracy Rating
   T2 Greater Vision Rune i30: +120 to Accuracy Rating
   T1 Perfect Vision Rune i50: +150 to Accuracy Rating
-- []
+- [] {RobustRune}
   T4 Lesser Robust Rune i1: +6 to Strength
   T3 Robust Rune i15: +9 to Strength
   T2 Greater Robust Rune i30: +12 to Strength
   T1 Perfect Robust Rune i50: +15 to Strength
-- []
+- [] {AdeptRune}
   T4 Lesser Adept Rune i1: +6 to Dexterity
   T3 Adept Rune i15: +9 to Dexterity
   T2 Greater Adept Rune i30: +12 to Dexterity
   T1 Perfect Adept Rune i50: +15 to Dexterity
-- []
+- [] {ResolveRune}
   T4 Lesser Resolve Rune i1: +6 to Intelligence
   T3 Resolve Rune i15: +9 to Intelligence
   T2 Greater Resolve Rune i30: +12 to Intelligence
   T1 Perfect Resolve Rune i50: +15 to Intelligence
-- []
+- [] {TemperedRune}
   T3 Lesser Tempered Rune i1: Adds 3 to 4 Physical Damage
   T2 Tempered Rune i15: Adds 6 to 9 Physical Damage
   T1 Greater Tempered Rune i30: Adds 9 to 12 Physical Damage
-- []
+- [] {MasterworkRune}
   T1 Masterwork Rune i1: Upgrades a socketed Rune
 
 ## Unique Rune
-- []
+- [] {RuneofLeadership}
   T1 Greater Rune of Leadership i1: Minions Gain 10% of their Physical Damage as Extra Lightning Damage
-- []
+- [] {RuneofTithing}
   T1 Greater Rune of Tithing i1: Meta Skills gain 10% increased Energy
-- []
+- [] {RuneofAlacrity}
   T1 Greater Rune of Alacrity i1: 8% increased Skill Speed
-- []
+- [] {RuneofNobility}
   T1 Greater Rune of Nobility i1: Attacks with this Weapon have 10% chance to inflict Exposure
-- []
+- [] {SaqawalsRuneoftheSky}
   T1 Saqawal's Rune of the Sky i50: Gain 5% of Damage as Extra Damage of all Elements
-- []
+- [] {FenumusRuneofAgony}
   T1 Fenumus' Rune of Agony i50: Gain 13% of Damage as Extra Chaos Damage
-- []
+- [] {FarrulsRuneoftheHunt}
   T1 Farrul's Rune of the Hunt i50: 50% increased Attack Damage against Rare or Unique Enemies
-- []
+- [] {ThaneMyrksRuneofSummer}
   T1 Thane Myrk's Rune of Summer i50: Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies
-- []
+- [] {LadyHestrasRuneofWinter}
   T1 Lady Hestra's Rune of Winter i50: Adds 19 to 28 Cold Damage against Chilled Enemies
-- []
+- [] {ThaneLeldsRuneofSpring}
   T1 Thane Leld's Rune of Spring i50: Adds 1 to 60 Lightning Damage against Shocked Enemies
-- []
+- [] {WardingRuneofDisintegration}
   T1 Warding Rune of Disintegration i15: Attacks Break Armour equal to 15% of maximum Runic Ward
-- []
+- [] {WardingRuneofAnnihilation}
   T1 Warding Rune of Annihilation i30: Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage
-- []
+- [] {WardingRuneofArmature}
   T1 Warding Rune of Armature i45: Gain maximum Runic Ward equal to 15% of this Weapon's maximum damage
-- []
+- [] {PassionofAldur}
   T1 Passion of Aldur i1: Transforms all Cold and Lightning modifiers on the item into equivalent Fire modifiers
-- []
+- [] {BreathofAldur}
   T1 Breath of Aldur i1: When socketed, transforms all Fire and Lightning modifiers to equivalent Cold modifiers
-- []
+- [] {IreofAldur}
   T1 Ire of Aldur i1: Transforms all Fire and Cold modifiers on the item into equivalent Lightning modifiers
-- []
+- [] {BetrayalofAldur}
   T1 Betrayal of Aldur i1: Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers
-- []
+- [] {RuneofVitality}
   T1 Rune of Vitality i15: +80 to maximum Life
-- []
+- [] {RuneofLiberation}
   T1 Rune of Liberation i15: +1 Charm Slots
-- []
+- [] {AncientRuneofBlades}
   T1 Ancient Rune of Blades i30: 20% reduced Movement Speed Penalty while Readied
-- []
+- [] {SerlesTriumph}
   T1 Serle's Triumph i1: +1 Suffix Modifier allowedlocal maximum mods allowed + [1]
-- []
+- [] {AstridsCreativity}
   T1 Astrid's Creativity i1: Can have 1 additional Crafted Modifiers
-- []
+- [] {ThrudsMight}
   T1 Thrud's Might i1: Can roll Destruction modifiers
-- []
+- [] {AldursLegacy}
   T1 Aldur's Legacy i1: When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power
-- []
+- [] {LegacyofShiversting}
   T1 Legacy of Shiversting i65: Cannot be Frozen
 
 ## Soul Core
-- []
+- [] {SoulCoreofVizoma}
   T1 Soul Core of Vizoma i1: +150 to Accuracy Rating
-- []
+- [] {SoulCoreofTacati}
   T1 Soul Core of Tacati i1: 25% increased Magnitude of Poison you inflict
-- []
+- [] {SoulCoreofOpiloti}
   T1 Soul Core of Opiloti i1: 40% increased Magnitude of Bleeding you inflict
-- []
+- [] {SoulCoreofJiquani}
   T1 Soul Core of Jiquani i1: Recover 5% of maximum Life on Kill
-- []
+- [] {SoulCoreofZalatl}
   T1 Soul Core of Zalatl i1: Recover 4% of maximum Mana on Kill
-- []
+- [] {SoulCoreofCitaqualotl}
   T1 Soul Core of Citaqualotl i1: 40% increased Elemental Damage with Attacks
-- []
+- [] {SoulCoreofPuhuarte}
   T1 Soul Core of Puhuarte i1: 40% increased Ignite Magnitude
-- []
+- [] {SoulCoreofTzamoto}
   T1 Soul Core of Tzamoto i1: 60% increased Freeze Buildup
-- []
+- [] {SoulCoreofXopec}
   T1 Soul Core of Xopec i1: 25% increased Magnitude of Shock you inflict
-- []
+- [] {SoulCoreofAzcapa}
   T1 Soul Core of Azcapa i1: +15 to Spirit
-- []
+- [] {SoulCoreofTopotante}
   T1 Soul Core of Topotante i1: Attacks with this Weapon Penetrate 25% Elemental Resistances
-- []
+- [] {SoulCoreofQuipolatl}
   T1 Soul Core of Quipolatl i1: 5% increased Attack Speed
-- []
+- [] {SoulCoreofTicaba}
   T1 Soul Core of Ticaba i1: +5% to Critical Damage Bonus
-- []
+- [] {SoulCoreofAtmohua}
   T1 Soul Core of Atmohua i1: Convert 40% of Requirements to Strength
-- []
+- [] {SoulCoreofCholotl}
   T1 Soul Core of Cholotl i1: Convert 40% of Requirements to Dexterity
-- []
+- [] {SoulCoreofZantipi}
   T1 Soul Core of Zantipi i1: Convert 40% of Requirements to Intelligence
-- []
+- [] {OpilotisSoulCoreofAssault}
   T1 Opiloti's Soul Core of Assault i50: 50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge
-- []
+- [] {GuatelitzisSoulCoreofEndurance}
   T1 Guatelitzi's Soul Core of Endurance i50: 50% chance when you gain an Endurance Charge to gain an additional Endurance Charge
-- []
+- [] {XopecsSoulCoreofPower}
   T1 Xopec's Soul Core of Power i50: 50% chance when you gain a Power Charge to gain an additional Power Charge
-- []
+- [] {CitaqualotlsSoulCoreofFoulness}
   T1 Citaqualotl's Soul Core of Foulness i50: Adds 19 to 29 Chaos damage
-- []
+- [] {JiquanisSoulCoreofAutomation}
   T1 Jiquani's Soul Core of Automation i50: +1 to Level of all Totem Skill Gems
-- []
+- [] {JiquanisSoulCoreofMalediction}
   T1 Jiquani's Soul Core of Malediction i50: +1 to Level of all Curse Skills
-- []
+- [] {JiquanisSoulCoreofTargeting}
   T1 Jiquani's Soul Core of Targeting i50: +1 to Level of all Mark Skills
-- []
+- [] {JiquanisSoulCoreofRallying}
   T1 Jiquani's Soul Core of Rallying i50: +1 to Level of all Warcry Skill Gems
-- []
+- [] {JiquanisSoulCoreofRadiance}
   T1 Jiquani's Soul Core of Radiance i50: +1 to Level of all Herald Skill Gems
-- []
+- [] {JiquanisSoulCoreofSevering}
   T1 Jiquani's Soul Core of Severing i50: +1 to Level of all Strike Skill Gems
-- []
+- [] {JiquanisSoulCoreofRippling}
   T1 Jiquani's Soul Core of Rippling i50: +1 to Level of all Nova Skill Gems
-- []
+- [] {JiquanisSoulCoreofQuaking}
   T1 Jiquani's Soul Core of Quaking i50: +1 to Level of all Slam Skill Gems
-- []
+- [] {JiquanisSoulCoreofMunitions}
   T1 Jiquani's Soul Core of Munitions i50: +1 to Level of all Grenade Skill Gems
-- []
+- [] {JiquanisSoulCoreofSnares}
   T1 Jiquani's Soul Core of Snares i50: +1 to Level of all Hazard Skill Gems
-- []
+- [] {JiquanisSoulCoreofAbundance}
   T1 Jiquani's Soul Core of Abundance i50: +1 to Level of all Plant Skill Gems
-- []
+- [] {JiquanisSoulCoreofSqualls}
   T1 Jiquani's Soul Core of Squalls i50: +1 to Level of all Wind Skill Gems
-- []
+- [] {JiquanisSoulCoreofThundering}
   T1 Jiquani's Soul Core of Thundering i50: +1 to Level of all Storm Skill Gems
 
 ## Idol
-- []
+- [] {IdolofThruldana}
   T1 Idol of Thruldana i50: Poisons you inflict deal Damage 10% slowerTargets can be affected by +1 of your Poisons at the same time
-- []
+- [] {IdoloftheSycophant}
   T1 Idol of the Sycophant i50: Gain 20% of Damage as Extra Damage of a random Element-20% to all Elemental Resistances
-- []
+- [] {IdoloftheMartyr}
   T1 Idol of the Martyr i50: 25% reduced SpiritMeta Skills gain 40% increased Energy
-- []
+- [] {IdolofthePharisee}
   T1 Idol of the Pharisee i50: Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana30% reduced maximum Mana
 
 ## Bonded Modifiers
-- []
+- [] {DesertRune}
   T4 Lesser Desert Rune i1: 30% increased Ignite Magnitude
   T3 Desert Rune i15: 30% increased Ignite Magnitude
   T2 Greater Desert Rune i30: 30% increased Ignite Magnitude
   T1 Perfect Desert Rune i50: 30% increased Ignite Magnitude
-- []
+- [] {GlacialRune}
   T4 Lesser Glacial Rune i1: 30% increased Freeze Buildup
   T3 Glacial Rune i15: 30% increased Freeze Buildup
   T2 Greater Glacial Rune i30: 30% increased Freeze Buildup
   T1 Perfect Glacial Rune i50: 30% increased Freeze Buildup
-- []
+- [] {StormRune}
   T4 Lesser Storm Rune i1: 30% increased Magnitude of Shock you inflict
   T3 Storm Rune i15: 30% increased Magnitude of Shock you inflict
   T2 Greater Storm Rune i30: 30% increased Magnitude of Shock you inflict
   T1 Perfect Storm Rune i50: 30% increased Magnitude of Shock you inflict
-- []
+- [] {IronRune}
   T4 Lesser Iron Rune i1: 20% increased effect of Fully Broken Armour
   T3 Iron Rune i15: 20% increased effect of Fully Broken Armour
   T2 Greater Iron Rune i30: 20% increased effect of Fully Broken Armour
   T1 Perfect Iron Rune i50: 20% increased effect of Fully Broken Armour
-- []
+- [] {BodyRune}
   T4 Lesser Body Rune i1: 5% increased maximum Life
   T3 Body Rune i15: 5% increased maximum Life
   T2 Greater Body Rune i30: 5% increased maximum Life
   T1 Perfect Body Rune i50: 5% increased maximum Life
-- []
+- [] {MindRune}
   T4 Lesser Mind Rune i1: 5% increased maximum Mana
   T3 Mind Rune i15: 5% increased maximum Mana
   T2 Greater Mind Rune i30: 5% increased maximum Mana
   T1 Perfect Mind Rune i50: 5% increased maximum Mana
-- []
+- [] {RebirthRune}
   T4 Lesser Rebirth Rune i1: Regenerate 0.4% of maximum Life per second
   T3 Rebirth Rune i15: Regenerate 0.4% of maximum Life per second
   T2 Greater Rebirth Rune i30: Regenerate 0.4% of maximum Life per second
   T1 Perfect Rebirth Rune i50: Regenerate 0.4% of maximum Life per second
-- []
+- [] {InspirationRune}
   T4 Lesser Inspiration Rune i1: 12% of Skill Mana Costs Converted to Life Costs
   T3 Inspiration Rune i15: 12% of Skill Mana Costs Converted to Life Costs
   T2 Greater Inspiration Rune i30: 12% of Skill Mana Costs Converted to Life Costs
   T1 Perfect Inspiration Rune i50: 12% of Skill Mana Costs Converted to Life Costs
-- []
+- [] {StoneRune}
   T4 Lesser Stone Rune i1: 40% increased Damage against Immobilised Enemies
   T3 Stone Rune i15: 40% increased Damage against Immobilised Enemies
   T2 Greater Stone Rune i30: 40% increased Damage against Immobilised Enemies
   T1 Perfect Stone Rune i50: 40% increased Damage against Immobilised Enemies
-- []
+- [] {VisionRune}
   T4 Lesser Vision Rune i1: Attacks have +1% to Critical Hit Chance
   T3 Vision Rune i15: Attacks have +1% to Critical Hit Chance
   T2 Greater Vision Rune i30: Attacks have +1% to Critical Hit Chance
   T1 Perfect Vision Rune i50: Attacks have +1% to Critical Hit Chance
-- []
+- [] {RuneofLeadership}
   T1 Greater Rune of Leadership i1: Minions deal 20% increased Damage
-- []
+- [] {RuneofTithing}
   T1 Greater Rune of Tithing i1: Invocated Spells have 25% chance to consume half as much Energy
-- []
+- [] {RuneofAlacrity}
   T1 Greater Rune of Alacrity i1: 15% increased Reservation Efficiency of Herald Skills
-- []
+- [] {RuneofNobility}
   T1 Greater Rune of Nobility i1: 20% increased Exposure Effect
-- []
+- [] {RobustRune}
   T4 Lesser Robust Rune i1: Adds 6 to 10 Physical Damage to AttacksAdds 6 to 10 Fire damage to Attacks
   T3 Robust Rune i15: Adds 6 to 10 Physical Damage to AttacksAdds 6 to 10 Fire damage to Attacks
   T2 Greater Robust Rune i30: Adds 6 to 10 Physical Damage to AttacksAdds 6 to 10 Fire damage to Attacks
   T1 Perfect Robust Rune i50: Adds 6 to 10 Physical Damage to AttacksAdds 6 to 10 Fire damage to Attacks
-- []
+- [] {AdeptRune}
   T4 Lesser Adept Rune i1: Adds 6 to 10 Physical Damage to AttacksAdds 1 to 16 Lightning damage to Attacks
   T3 Adept Rune i15: Adds 6 to 10 Physical Damage to AttacksAdds 1 to 16 Lightning damage to Attacks
   T2 Greater Adept Rune i30: Adds 6 to 10 Physical Damage to AttacksAdds 1 to 16 Lightning damage to Attacks
   T1 Perfect Adept Rune i50: Adds 6 to 10 Physical Damage to AttacksAdds 1 to 16 Lightning damage to Attacks
-- []
+- [] {ResolveRune}
   T4 Lesser Resolve Rune i1: Adds 6 to 10 Physical Damage to AttacksAdds 5 to 8 Cold damage to Attacks
   T3 Resolve Rune i15: Adds 6 to 10 Physical Damage to AttacksAdds 5 to 8 Cold damage to Attacks
   T2 Greater Resolve Rune i30: Adds 6 to 10 Physical Damage to AttacksAdds 5 to 8 Cold damage to Attacks
   T1 Perfect Resolve Rune i50: Adds 6 to 10 Physical Damage to AttacksAdds 5 to 8 Cold damage to Attacks
-- []
+- [] {SaqawalsRuneoftheSky}
   T1 Saqawal's Rune of the Sky i50: 8% chance to gain an additional random Charge when you gain a Charge
-- []
+- [] {FenumusRuneofAgony}
   T1 Fenumus' Rune of Agony i50: Gain 8% of Damage as Extra Physical Damage
-- []
+- [] {FarrulsRuneoftheHunt}
   T1 Farrul's Rune of the Hunt i50: +1 to Level of all Attack Skills
-- []
+- [] {ThaneMyrksRuneofSummer}
   T1 Thane Myrk's Rune of Summer i50: +2% to Maximum Fire Resistance
-- []
+- [] {LadyHestrasRuneofWinter}
   T1 Lady Hestra's Rune of Winter i50: +2% to Maximum Cold Resistance
-- []
+- [] {ThaneLeldsRuneofSpring}
   T1 Thane Leld's Rune of Spring i50: +2% to Maximum Lightning Resistance
-- []
+- [] {IdolofThruldana}
   T1 Idol of Thruldana i50: Gain 13% of Physical Damage as extra Chaos Damage
-- []
+- [] {IdoloftheSycophant}
   T1 Idol of the Sycophant i50: Gain 20% of Damage as Extra Chaos Damage-20% to Chaos Resistance
-- []
+- [] {IdoloftheMartyr}
   T1 Idol of the Martyr i50: Invocated skills have 25% increased Maximum EnergyMeta Skills have 25% reduced Reservation Efficiency
-- []
+- [] {IdolofthePharisee}
   T1 Idol of the Pharisee i50: 30% reduced Mana Cost Efficiency12% increased Skill Speed while on Low Mana
-- []
+- [] {WardingRuneofDisintegration}
   T1 Warding Rune of Disintegration i15: Break 10% increased Armour
-- []
+- [] {WardingRuneofAnnihilation}
   T1 Warding Rune of Annihilation i30: 10% reduced Runic Ward Cost Efficiency
-- []
+- [] {WardingRuneofArmature}
   T1 Warding Rune of Armature i45: 5% increased Attack Speed while missing Runic Ward
-- []
+- [] {PassionofAldur}
   T1 Passion of Aldur i1: 25% increased Fire Damage
-- []
+- [] {BreathofAldur}
   T1 Breath of Aldur i1: 25% increased Cold Damage
-- []
+- [] {IreofAldur}
   T1 Ire of Aldur i1: 25% increased Lightning Damage
-- []
+- [] {BetrayalofAldur}
   T1 Betrayal of Aldur i1: 25% increased Chaos Damage
-- []
+- [] {RuneofVitality}
   T1 Rune of Vitality i15: 15% increased amount of Life Leeched
-- []
+- [] {RuneofLiberation}
   T1 Rune of Liberation i15: Charms gain 0.25 charges per Second
-- []
+- [] {AncientRuneofBlades}
   T1 Ancient Rune of Blades i30: Sword Skills used from Ready Stance have 10% chance to be Echoed
-- []
+- [] {ThrudsMight}
   T1 Thrud's Might i1: +5% to all Elemental Resistances
-- []
+- [] {LegacyofShiversting}
   T1 Legacy of Shiversting i65: Gain 20% of Damage as Extra Cold Damage
 
 ## Corrupted
-- []
+- [] {LocalAttributeRequirements}
   T1 CorruptionReducedLocalAttributeRequirements1 i1: (20—10)% reduced Attribute Requirements
-- [Damage,Physical,Attack]
+- [Damage,Physical,Attack] {LocalPhysicalDamagePercent}
   T1 CorruptionLocalIncreasedPhysicalDamagePercent1 i1: (15—25)% increased Physical Damage
-- [Damage,Elemental,Fire,Attack]
+- [Damage,Elemental,Fire,Attack] {FireDamage}
   T1 CorruptionLocalAddedFireDamageTwoHand1 i1: Adds (13—20) to (21—31) Fire Damage
-- [Damage,Elemental,Cold,Attack]
+- [Damage,Elemental,Cold,Attack] {ColdDamage}
   T1 CorruptionLocalAddedColdDamageTwoHand1 i1: Adds (11—17) to (18—26) Cold Damage
-- [Damage,Elemental,Lightning,Attack]
+- [Damage,Elemental,Lightning,Attack] {LightningDamage}
   T1 CorruptionLocalAddedLightningDamageTwoHand1 i1: Adds (1—3) to (41—61) Lightning Damage
-- [Damage,Chaos,Attack]
+- [Damage,Chaos,Attack] {LocalChaosDamage}
   T1 CorruptionLocalAddedChaosDamageTwoHand1 i1: Adds (10—16) to (17—25) Chaos damage
-- [Attack,Speed]
+- [Attack,Speed] {IncreasedAttackSpeed}
   T1 CorruptionLocalIncreasedAttackSpeed1 i1: (6—8)% increased Attack Speed
-- [Damage,Attack,Critical]
+- [Damage,Attack,Critical] {CriticalStrikeMultiplier}
   T1 CorruptionLocalCriticalStrikeMultiplier1 i1: +(5—10)% to Critical Damage Bonus
-- []
+- [] {StunDamageIncrease}
   T1 CorruptionLocalStunDamageIncrease1 i1: Causes (20—30)% increased Stun Buildup
-- [Attack]
+- [Attack] {MeleeWeaponAndUnarmedRange}
   T1 CorruptionLocalWeaponRangeIncrease1 i1: (10—20)% increased Melee Strike Range with this weapon
-- []
+- [] {RageOnHit}
   T1 CorruptionLocalRageOnHit1 i1: Grants 1 Rage on Hit
-- [Damage,Elemental,Fire,Cold,Lightning]
+- [Damage,Elemental,Fire,Cold,Lightning] {IncreasedWeaponElementalDamagePercent}
   T1 CorruptionWeaponElementalDamageTwoHand1 i1: (40—50)% increased Elemental Damage with Attacks
 
 ## Yaomac's Orb of Sacrifice
-- [Damage,Chaos,Attack]
+- [Damage,Chaos,Attack] {LocalChaosDamage}
   T1 CorruptionUpgradeLocalAddedChaosDamageTwoHand1 i1: Adds (40—46) to (67—75) Chaos damage
-- [Damage,Elemental,Cold,Attack]
+- [Damage,Elemental,Cold,Attack] {ColdDamage}
   T1 CorruptionUpgradeLocalAddedColdDamageTwoHand1 i1: Adds (51—57) to (88—96) Cold Damage
-- [Damage,Elemental,Fire,Attack]
+- [Damage,Elemental,Fire,Attack] {FireDamage}
   T1 CorruptionUpgradeLocalAddedFireDamageTwoHand1 i1: Adds (73—80) to (91—101) Fire Damage
-- [Damage,Elemental,Lightning,Attack]
+- [Damage,Elemental,Lightning,Attack] {LightningDamage}
   T1 CorruptionUpgradeLocalAddedLightningDamageTwoHand1 i1: Adds (1—3) to (131—141) Lightning Damage
-- [Damage,Attack,Critical]
+- [Damage,Attack,Critical] {CriticalStrikeMultiplier}
   T1 CorruptionUpgradeLocalCriticalStrikeMultiplier1 i1: +(15—25)% to Critical Damage Bonus
-- [Attack,Speed]
+- [Attack,Speed] {IncreasedAttackSpeed}
   T1 CorruptionUpgradeLocalIncreasedAttackSpeed1 i1: (12—16)% increased Attack Speed
-- [Damage,Physical,Attack]
+- [Damage,Physical,Attack] {LocalPhysicalDamagePercent}
   T1 CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1 i1: (40—60)% increased Physical Damage
-- []
+- [] {RageOnHit}
   T1 CorruptionUpgradeLocalRageOnHit1 i1: Grants (4—6) Rage on Hit
-- []
+- [] {StunDamageIncrease}
   T1 CorruptionUpgradeLocalStunDamageIncrease1 i1: Causes (50—75)% increased Stun Buildup
-- [Attack]
+- [Attack] {MeleeWeaponAndUnarmedRange}
   T1 CorruptionUpgradeLocalWeaponRangeIncrease1 i1: (20—40)% increased Melee Strike Range with this weapon
-- []
+- [] {LocalAttributeRequirements}
   T1 CorruptionUpgradeReducedLocalAttributeRequirements1 i1: (50—30)% reduced Attribute Requirements
-- [Damage,Elemental,Fire,Cold,Lightning]
+- [Damage,Elemental,Fire,Cold,Lightning] {IncreasedWeaponElementalDamagePercent}
   T1 CorruptionUpgradeWeaponElementalDamageTwoHand1 i1: (120—150)% increased Elemental Damage with Attacks

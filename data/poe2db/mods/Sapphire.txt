@@ -1,164 +1,164 @@
-# poe2db /us/Sapphire | extracted 2026-12-28T19:55:07.185Z | format: T# affix-name i<min item level>: text [tags]
+# poe2db /us/Sapphire | extracted 2026-12-29T00:12:01.000Z | format: T# affix-name i<min item level>: text [tags] {families}
 
 ## Base Prefix
-- [Damage,Ailment]
+- [Damage,Ailment] {AilmentEffect}
   T1 Acrimonious i1: (8—12)% increased Magnitude of Ailments you inflict
-- []
+- [] {AreaOfEffect}
   T1 Blasting i1: (4—6)% increased Area of Effect
-- [Damage,Chaos]
+- [Damage,Chaos] {IncreasedChaosDamage}
   T1 Chaotic i1: (8—12)% increased Chaos Damage
-- [Damage,Elemental,Cold]
+- [Damage,Elemental,Cold] {ColdDamagePercentage}
   T1 Chilling i1: (8—12)% increased Cold Damage
-- [Damage,Elemental,Cold]
+- [Damage,Elemental,Cold] {ColdResistancePenetration}
   T1 Numbing i1: Damage Penetrates (6—9)% Cold Resistance
-- [Damage]
+- [Damage] {AllDamage}
   T1 Necromantic i1: (12—18)% increased Damage if you have Consumed a Corpse Recently
-- [Damage,Critical,Ailment]
+- [Damage,Critical,Ailment] {CriticalAilmentEffect}
   T1 Rancorous i1: (12—18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits
-- [Caster,Curse]
+- [Caster,Curse] {CurseAreaOfEffect}
   T1 Expanding i1: (8—12)% increased Area of Effect of Curses
-- [Caster,Curse]
+- [Caster,Curse] {CurseEffectiveness}
   T1 Hexing i1: (2—4)% increased Curse Magnitudes
-- [Damage,Attack]
+- [Damage,Attack] {SpecificWeaponDamage}
   T1 Lethal i1: (9—12)% increased Damage with Daggers
-- [Damage,Elemental,Fire,Cold,Lightning]
+- [Damage,Elemental,Fire,Cold,Lightning] {ElementalDamagePercent}
   T1 Prismatic i1: (8—12)% increased Elemental Damage
-- [Energy Shield]
+- [Energy Shield] {EnergyShieldPercent}
   T1 Shimmering i1: (12—18)% increased maximum Energy Shield
-- [Energy Shield]
+- [Energy Shield] {EnergyShieldDelay}
   T1 Serene i1: (10—15)% faster start of Energy Shield Recharge
-- [Energy Shield]
+- [Energy Shield] {FocusEnergyShield}
   T1 Focusing i1: (32—48)% increased Energy Shield from Equipped Focus
-- [Damage,Elemental,Fire,Ailment]
+- [Damage,Elemental,Fire,Ailment] {IgniteEffect}
   T1 Burning i1: (8—12)% increased Ignite Magnitude
-- [Damage,Minion]
+- [Damage,Minion] {MinionDamage}
   T1 Authoritative i1: Minions deal (8—12)% increased Damage
-- [Life,Minion]
+- [Life,Minion] {OfferingLife}
   T1 Sacrificial i1: Offerings have (16—24)% increased Maximum Life
-- [Elemental,Lightning,Ailment]
+- [Elemental,Lightning,Ailment] {ShockEffect}
   T1 Jolting i1: (10—15)% increased Magnitude of Shock you inflict
-- [Damage,Caster]
+- [Damage,Caster] {WeaponCasterDamagePrefix}
   T1 Mystic i1: (8—12)% increased Spell Damage
-- [Damage]
+- [Damage] {TrapDamage}
   T1 Trapping i1: (9—12)% increased Trap Damage
-- [Damage,Caster]
+- [Damage,Caster] {DamageWithTriggeredSpells}
   T1 Triggered i1: Triggered Spells deal (12—16)% increased Spell Damage
-- [Chaos]
+- [Chaos] {WitheredEffect}
   T1 Withering i1: (6—9)% increased Withered Magnitude
-- [Aura]
+- [Aura] {PresenceRadius}
   T1 Iconic i1: (16—24)% increased Presence Area of Effect
-- [Damage]
+- [Damage] {HazardRearmChance}
   T1 Clustered i1: Fragment Skills deal (10—15)% increased Damage
-- [Damage]
+- [Damage] {DamageForm}
   T1 Bestial i1: (5—15)% increased Damage while Shapeshifted
   T1 Overgrown i1: (5—15)% increased Damage with Plant Skills
 
 ## Base Suffix
-- [Ailment]
+- [Ailment] {AilmentChance}
   T1 of Ailing i1: (8—12)% increased chance to inflict Ailments
-- [Caster,Speed]
+- [Caster,Speed] {IncreasedCastSpeed}
   T1 of Enchanting i1: (2—4)% increased Cast Speed
-- [Elemental,Cold,Ailment]
+- [Elemental,Cold,Ailment] {IncreasedChillDuration}
   T1 of Frost i1: (16—24)% increased Chill Duration on Enemies
-- [Damage,Critical]
+- [Damage,Critical] {CriticalStrikeMultiplier}
   T1 of Potency i1: (12—18)% increased Critical Damage Bonus
-- [Caster,Curse]
+- [Caster,Curse] {CurseDelay}
   T1 of Chanting i1: 8% faster Curse Activation
-- [Caster,Curse]
+- [Caster,Curse] {BaseCurseDuration}
   T1 of Continuation i1: (16—24)% increased Curse Duration
-- [Life,Mana]
+- [Life,Mana] {DamageRemovedFromManaBeforeLife}
   T1 of Mind i1: 6% of Damage is taken from Mana before Life
-- [Ailment]
+- [Ailment] {DamagingAilmentDuration}
   T1 of Suffusion i1: (6—9)% increased Duration of Damaging Ailments on Enemies
-- []
+- [] {DebuffTime}
   T1 of Diminishing i1: Debuffs on you expire (6—9)% faster
-- []
+- [] {Energy}
   T1 of Generation i1: Meta Skills gain (4—8)% increased Energy
-- [Damage,Ailment]
+- [Damage,Ailment] {FasterAilmentDamage}
   T1 of Decrepifying i1: Damaging Ailments deal damage (4—6)% faster
-- [Elemental,Cold,Ailment]
+- [Elemental,Cold,Ailment] {FreezeDamageIncrease}
   T1 of Freezing i1: (12—18)% increased Freeze Buildup
-- [Elemental,Cold,Ailment]
+- [Elemental,Cold,Ailment] {FreezeThreshold}
   T1 of Snowbreathing i1: (20—30)% increased Freeze Threshold
-- [Elemental,Fire,Ailment]
+- [Elemental,Fire,Ailment] {IgniteChanceIncrease}
   T1 of Ignition i1: (12—18)% increased Flammability Magnitude
-- []
+- [] {SkillEffectDuration}
   T1 of Lengthening i1: (6—9)% increased Skill Effect Duration
-- [Life]
+- [Life] {MaximumLifeOnKillPercent}
   T1 of Success i1: Recover (1—2)% of maximum Life on Kill
-- [Life]
+- [Life] {DamageTakenGainedAsLife}
   T1 of Infusion i1: (2—3)% of Damage taken Recouped as Life
-- [Mana]
+- [Mana] {ManaGainedOnKillPercentage}
   T1 of Osmosis i1: Recover (1—2)% of maximum Mana on Kill
-- [Mana]
+- [Mana] {ManaRegeneration}
   T1 of Energy i1: (8—12)% increased Mana Regeneration Rate
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {MaximumColdResist}
   T1 of the Kraken i1: +1% to Maximum Cold Resistance
-- [Attack,Caster,Speed,Minion]
+- [Attack,Caster,Speed,Minion] {MinionAttackSpeedAndCastSpeed}
   T1 of Orchestration i1: Minions have (2—4)% increased Attack and Cast Speed
-- [Chaos,Resistance,Minion]
+- [Chaos,Resistance,Minion] {MinionChaosResistance}
   T1 of Righteousness i1: Minions have +(8—12)% to Chaos Resistance
-- [Damage,Minion,Critical]
+- [Damage,Minion,Critical] {MinionCriticalStrikeMultiplier}
   T1 of Gripping i1: Minions have (16—24)% increased Critical Damage Bonus
-- [Elemental,Fire,Cold,Lightning,Resistance,Minion]
+- [Elemental,Fire,Cold,Lightning,Resistance,Minion] {MinionElementalResistances}
   T1 of Acclimatisation i1: Minions have +(6—9)% to all Elemental Resistances
-- [Minion]
+- [Minion] {OfferingDuration}
   T1 of Offering i1: Offering Skills have (16—24)% increased Duration
-- [Elemental,Cold,Ailment]
+- [Elemental,Cold,Ailment] {QuarterstaffFreezeBuildup}
   T1 of Glaciers i1: (12—18)% increased Freeze Buildup with Quarterstaves
-- [Elemental,Lightning,Ailment]
+- [Elemental,Lightning,Ailment] {ShockChanceIncrease}
   T1 of Shocking i1: (12—18)% increased chance to Shock
-- [Elemental,Lightning,Ailment]
+- [Elemental,Lightning,Ailment] {ShockDuration}
   T1 of Paralyzing i1: (16—24)% increased Shock Duration
-- []
+- [] {StunThresholdfromEnergyShield}
   T1 of Barriers i1: Add (8—12)% of maximum Energy Shield to your Stun Threshold
-- [Ailment]
+- [Ailment] {AilmentThresholdfromEnergyShield}
   T1 of Inuring i1: Add (8—12)% of maximum Energy Shield to your Ailment Threshold
-- []
+- [] {TrapCooldownRecovery}
   T1 of Scavenging i1: (6—10)% increased Cooldown Recovery Rate for throwing Traps
-- [Life]
+- [Life] {ShadeLife}
   T1 Deepening i1: Shades have (10—15)% increased maximum Life
-- []
+- [] {ShadeDuration}
   T1 of Night i1: (10—15)% increased Shade duration
-- []
+- [] {HazardRearmChance}
   T1 of Rearming i1: Hazards have (4—6)% Surpassing Chance to Rearm
 
 ## Liquid Emotions Prefix
-- [Energy Shield]
+- [Energy Shield] {EnergyShieldPercent}
   T1 Diluted Liquid Ire i1: (12—18)% increased maximum Energy Shield
-- [Damage,Elemental,Cold]
+- [Damage,Elemental,Cold] {ColdDamagePercentage}
   T1 Diluted Liquid Guilt i1: (8—12)% increased Cold Damage
-- [Damage,Chaos]
+- [Damage,Chaos] {IncreasedChaosDamage}
   T1 Diluted Liquid Greed i1: (8—12)% increased Chaos Damage
-- [Damage,Caster]
+- [Damage,Caster] {WeaponCasterDamagePrefix}
   T1 Liquid Envy i1: (8—12)% increased Spell Damage
-- []
+- [] {AreaOfEffect}
   T1 Concentrated Liquid Suffering i1: (4—6)% increased Area of Effect
-- []
+- [] {LocalPrefixSuffixEffect}
   T1 Potent Liquid Ferocity i1: (40—60)% increased Effect of Suffixes
-- []
+- [] {MaxPrefixMaxSuffix}
   T1 Potent Liquid Contempt i1: +1 Suffix Modifier allowed
 
 ## Liquid Emotions Suffix
-- [Caster,Speed]
+- [Caster,Speed] {IncreasedCastSpeed}
   T1 Liquid Paranoia i1: (2—4)% increased Cast Speed
-- [Mana]
+- [Mana] {ManaGainedOnKillPercentage}
   T1 Liquid Disgust i1: Recover (1—2)% of maximum Mana on Kill
-- []
+- [] {SkillEffectDuration}
   T1 Liquid Despair i1: (6—9)% increased Skill Effect Duration
-- [Damage,Critical]
+- [Damage,Critical] {CriticalStrikeMultiplier}
   T1 Concentrated Liquid Fear i1: (12—18)% increased Critical Damage Bonus
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {MaximumColdResist}
   T1 Concentrated Liquid Isolation i1: +1% to Maximum Cold Resistance
-- [Elemental]
+- [Elemental] {JewelStatusOnHitWhileSocketed}
   T1 Potent Liquid Melancholy i1: Inflict Elemental Exposure on Hit while you have a Ruby and an Emerald socketed in your tree
-- []
+- [] {LocalPrefixSuffixEffect}
   T1 Potent Liquid Ferocity i1: (40—60)% increased Effect of Prefixes
-- []
+- [] {MaxPrefixMaxSuffix}
   T1 Potent Liquid Contempt i1: +1 Prefix Modifier allowed
 
 ## Desecrated Modifiers Prefix
-- [Damage,Armour,Evasion,Energy Shield,Elemental,Fire,Lightning,Cold,Life,Minion,Physical,Ailment,Chaos,Aura,Caster,Attack]
+- [Damage,Armour,Evasion,Energy Shield,Elemental,Fire,Lightning,Cold,Life,Minion,Physical,Ailment,Chaos,Aura,Caster,Attack] {AbyssJewelMod}
   T1 Lightless i1: (4—8)% increased Warcry Buff Effect(5—10)% increased Damage with Warcries
   T1 Lightless i1: (5—10)% increased Armour(4—8)% increased Totem Damage
   T1 Lightless i1: (5—10)% increased Evasion Rating(4—8)% increased Totem Damage
@@ -188,47 +188,47 @@
   T1 Lightless i1: (5—10)% increased maximum Energy Shield(4—8)% increased Thorns damage
 
 ## Desecrated Modifiers Suffix
-- [Attribute]
+- [Attribute] {AbyssJewelMod}
   T1 of the Abyss i1: (1—2)% increased Strength
   T1 of the Abyss i1: (1—2)% increased Dexterity
   T1 of the Abyss i1: (1—2)% increased Intelligence
 
 ## Corrupted
-- [Attribute]
+- [Attribute] {Strength}
   T1 CorruptionJewelStrength1 i1: +(4—6) to Strength
-- [Attribute]
+- [Attribute] {Dexterity}
   T1 CorruptionJewelDexterity1 i1: +(4—6) to Dexterity
-- [Attribute]
+- [Attribute] {Intelligence}
   T1 CorruptionJewelIntelligence1 i1: +(4—6) to Intelligence
-- [Elemental,Fire,Resistance]
+- [Elemental,Fire,Resistance] {FireResistance}
   T1 CorruptionJewelFireResist1 i1: +(5—10)% to Fire Resistance
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {ColdResistance}
   T1 CorruptionJewelColdResist1 i1: +(5—10)% to Cold Resistance
-- [Elemental,Lightning,Resistance]
+- [Elemental,Lightning,Resistance] {LightningResistance}
   T1 CorruptionJewelLightningResist1 i1: +(5—10)% to Lightning Resistance
-- [Chaos,Resistance]
+- [Chaos,Resistance] {ChaosResistance}
   T1 CorruptionJewelChaosResist1 i1: +(3—7)% to Chaos Resistance
-- []
+- [] {ImmuneToMaim}
   T1 CorruptionJewelMaimImmunity1 i1: Immune to Maim
-- []
+- [] {YouCannotBeHindered}
   T1 CorruptionJewelHinderImmunity1 i1: You cannot be Hindered
-- [Physical,Ailment]
+- [Physical,Ailment] {CorruptedBlood}
   T1 CorruptionJewelCorruptedBloodImmunity1 i1: Corrupted Blood cannot be inflicted on you
-- []
+- [] {ImmunityToBlind}
   T1 CorruptionJewelBlindImmunity1 i1: Cannot be Blinded
 
 ## Orb of Sacrifice
-- [Chaos,Resistance]
+- [Chaos,Resistance] {ChaosResistance}
   T1 CorruptionUpgradeJewelChaosResist1 i1: +(10—13)% to Chaos Resistance
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {ColdResistance}
   T1 CorruptionUpgradeJewelColdResist1 i1: +(15—20)% to Cold Resistance
-- [Attribute]
+- [Attribute] {Dexterity}
   T1 CorruptionUpgradeJewelDexterity1 i1: +(14—16) to Dexterity
-- [Elemental,Fire,Resistance]
+- [Elemental,Fire,Resistance] {FireResistance}
   T1 CorruptionUpgradeJewelFireResist1 i1: +(15—20)% to Fire Resistance
-- [Attribute]
+- [Attribute] {Intelligence}
   T1 CorruptionUpgradeJewelIntelligence1 i1: +(14—16) to Intelligence
-- [Elemental,Lightning,Resistance]
+- [Elemental,Lightning,Resistance] {LightningResistance}
   T1 CorruptionUpgradeJewelLightningResist1 i1: +(15—20)% to Lightning Resistance
-- [Attribute]
+- [Attribute] {Strength}
   T1 CorruptionUpgradeJewelStrength1 i1: +(14—16) to Strength

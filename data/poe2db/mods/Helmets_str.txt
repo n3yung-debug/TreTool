@@ -1,7 +1,7 @@
-# poe2db /us/Helmets_str | extracted 2026-12-28T19:55:10.909Z | format: T# affix-name i<min item level>: text [tags]
+# poe2db /us/Helmets_str | extracted 2026-12-29T00:12:01.000Z | format: T# affix-name i<min item level>: text [tags] {families}
 
 ## Base Prefix
-- [Life]
+- [Life] {IncreasedLife}
   T10 Hale i1: +(10—19) to maximum Life
   T9 Healthy i6: +(20—29) to maximum Life
   T8 Sanguine i16: +(30—39) to maximum Life
@@ -12,7 +12,7 @@
   T3 Virile i54: +(120—139) to maximum Life
   T2 Athlete's i60: +(140—159) to maximum Life
   T1 Fecund i65: +(160—179) to maximum Life
-- [Mana]
+- [Mana] {IncreasedMana}
   T10 Beryl i1: +(10—14) to maximum Mana
   T9 Cobalt i6: +(15—24) to maximum Mana
   T8 Azure i16: +(25—34) to maximum Mana
@@ -23,7 +23,7 @@
   T3 Gentian i54: +(90—104) to maximum Mana
   T2 Chalybeous i60: +(105—124) to maximum Mana
   T1 Mazarine i65: +(125—149) to maximum Mana
-- [Armour]
+- [Armour] {BaseLocalDefences}
   T8 Lacquered i1: +(16—27) to Armour
   T7 Studded i8: +(28—56) to Armour
   T6 Ribbed i16: +(57—77) to Armour
@@ -32,7 +32,7 @@
   T3 Carapaced i46: +(128—159) to Armour
   T2 Encased i54: +(160—190) to Armour
   T1 Enveloped i60: +(191—221) to Armour
-- [Armour]
+- [Armour] {DefencesPercent}
   T7 Reinforced i2: (15—26)% increased Armour
   T6 Layered i16: (27—42)% increased Armour
   T5 Lobstered i35: (43—55)% increased Armour
@@ -40,21 +40,21 @@
   T3 Thickened i54: (68—79)% increased Armour
   T2 Girded i60: (80—91)% increased Armour
   T1 Impregnable i65: (92—100)% increased Armour
-- [Life,Armour]
+- [Life,Armour] {BaseLocalDefencesAndLife}
   T6 Oyster's i8: (6—13)% increased Armour+(7—10) to maximum Life
   T5 Lobster's i16: (14—20)% increased Armour+(11—19) to maximum Life
   T4 Urchin's i33: (21—26)% increased Armour+(20—25) to maximum Life
   T3 Nautilus' i46: (27—32)% increased Armour+(26—32) to maximum Life
   T2 Octopus' i60: (33—38)% increased Armour+(33—41) to maximum Life
   T1 Crocodile's i78: (39—42)% increased Armour+(42—49) to maximum Life
-- [Mana,Armour]
+- [Mana,Armour] {BaseLocalDefencesAndMana}
   T6 Imposing i8: (6—13)% increased Armour+(6—8) to maximum Mana
   T5 Venerable i16: (14—20)% increased Armour+(9—16) to maximum Mana
   T4 Regal i33: (21—26)% increased Armour+(17—20) to maximum Mana
   T3 Colossal i46: (27—32)% increased Armour+(21—26) to maximum Mana
   T2 Chieftain's i60: (33—38)% increased Armour+(27—32) to maximum Mana
   T1 Ancestral i78: (39—42)% increased Armour+(33—39) to maximum Mana
-- [Attack]
+- [Attack] {IncreasedAccuracy}
   T9 Precise i1: +(11—32) to Accuracy Rating
   T8 Reliable i11: +(33—60) to Accuracy Rating
   T7 Focused i18: +(61—84) to Accuracy Rating
@@ -64,13 +64,13 @@
   T3 Hunter's i58: +(237—346) to Accuracy Rating
   T2 Ranger's i67: +(347—450) to Accuracy Rating
   T1 Amazon's i76: +(451—550) to Accuracy Rating
-- []
+- [] {ItemFoundRarityIncreasePrefix}
   T3 Magpie's i10: (8—11)% increased Rarity of Items found
   T2 Collector's i29: (12—15)% increased Rarity of Items found
   T1 Hoarder's i47: (16—19)% increased Rarity of Items found
 
 ## Base Suffix
-- [Attribute]
+- [Attribute] {Strength}
   T8 of the Brute i1: +(5—8) to Strength
   T7 of the Wrestler i11: +(9—12) to Strength
   T6 of the Bear i22: +(13—16) to Strength
@@ -79,7 +79,7 @@
   T3 of the Goliath i55: +(25—27) to Strength
   T2 of the Leviathan i66: +(28—30) to Strength
   T1 of the Titan i74: +(31—33) to Strength
-- [Attribute]
+- [Attribute] {Intelligence}
   T9 of the Pupil i1: +(5—8) to Intelligence
   T8 of the Student i11: +(9—12) to Intelligence
   T7 of the Prodigy i22: +(13—16) to Intelligence
@@ -89,7 +89,7 @@
   T3 of the Savant i66: +(28—30) to Intelligence
   T2 of the Virtuoso i74: +(31—33) to Intelligence
   T1 of the Genius i81: +(34—36) to Intelligence
-- [Elemental,Fire,Resistance]
+- [Elemental,Fire,Resistance] {FireResistance}
   T8 of the Whelpling i1: +(6—10)% to Fire Resistance
   T7 of the Salamander i12: +(11—15)% to Fire Resistance
   T6 of the Drake i24: +(16—20)% to Fire Resistance
@@ -98,7 +98,7 @@
   T3 of the Volcano i60: +(31—35)% to Fire Resistance
   T2 of Magma i71: +(36—40)% to Fire Resistance
   T1 of Tzteosh i82: +(41—45)% to Fire Resistance
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {ColdResistance}
   T8 of the Seal i1: +(6—10)% to Cold Resistance
   T7 of the Penguin i14: +(11—15)% to Cold Resistance
   T6 of the Narwhal i26: +(16—20)% to Cold Resistance
@@ -107,7 +107,7 @@
   T3 of the Polar Bear i60: +(31—35)% to Cold Resistance
   T2 of the Ice i71: +(36—40)% to Cold Resistance
   T1 of Haast i82: +(41—45)% to Cold Resistance
-- [Elemental,Lightning,Resistance]
+- [Elemental,Lightning,Resistance] {LightningResistance}
   T8 of the Cloud i1: +(6—10)% to Lightning Resistance
   T7 of the Squall i13: +(11—15)% to Lightning Resistance
   T6 of the Storm i25: +(16—20)% to Lightning Resistance
@@ -116,23 +116,23 @@
   T3 of the Maelstrom i60: +(31—35)% to Lightning Resistance
   T2 of the Lightning i71: +(36—40)% to Lightning Resistance
   T1 of Ephij i82: +(41—45)% to Lightning Resistance
-- [Chaos,Resistance]
+- [Chaos,Resistance] {ChaosResistance}
   T6 of the Lost i16: +(4—7)% to Chaos Resistance
   T5 of Banishment i30: +(8—11)% to Chaos Resistance
   T4 of Eviction i44: +(12—15)% to Chaos Resistance
   T3 of Expulsion i56: +(16—19)% to Chaos Resistance
   T2 of Exile i68: +(20—23)% to Chaos Resistance
   T1 of Bameth i81: +(24—27)% to Chaos Resistance
-- []
+- [] {LocalAttributeRequirements}
   T5 of the Worthy i24: 15% reduced Attribute Requirements
   T4 of the Apt i32: 20% reduced Attribute Requirements
   T3 of the Talented i40: 25% reduced Attribute Requirements
   T2 of the Skilled i52: 30% reduced Attribute Requirements
   T1 of the Proficient i60: 35% reduced Attribute Requirements
-- [Minion,Gem]
+- [Minion,Gem] {IncreaseSocketedGemLevel}
   T2 of the Taskmaster i5: +1 to Level of all Minion Skills
   T1 of the Despot i41: +2 to Level of all Minion Skills
-- [Life]
+- [Life] {LifeRegeneration}
   T8 of the Newt i1: (1—2) Life Regeneration per second
   T7 of the Lizard i5: (2.1—3) Life Regeneration per second
   T6 of the Flatworm i11: (3.1—4) Life Regeneration per second
@@ -141,21 +141,21 @@
   T3 of the Troll i35: (9.1—13) Life Regeneration per second
   T2 of Convalescence i47: (13.1—18) Life Regeneration per second
   T1 of Recuperation i58: (18.1—23) Life Regeneration per second
-- [Critical]
+- [Critical] {CriticalStrikeChanceIncrease}
   T5 of Menace i5: (10—14)% increased Critical Hit Chance
   T4 of Havoc i20: (15—19)% increased Critical Hit Chance
   T3 of Disaster i30: (20—24)% increased Critical Hit Chance
   T2 of Calamity i44: (25—29)% increased Critical Hit Chance
   T1 of Ruin i58: (30—34)% increased Critical Hit Chance
-- []
+- [] {ItemFoundRarityIncrease}
   T3 of Plunder i3: (6—10)% increased Rarity of Items found
   T2 of Raiding i24: (11—14)% increased Rarity of Items found
   T1 of Archaeology i40: (15—18)% increased Rarity of Items found
-- [Attack]
+- [Attack] {LightRadiusAndAccuracy}
   T3 of Shining i8: +(10—20) to Accuracy Rating5% increased Light Radius
   T2 of Light i15: +(21—40) to Accuracy Rating10% increased Light Radius
   T1 of Radiance i30: +(41—60) to Accuracy Rating15% increased Light Radius
-- [Armour,Elemental]
+- [Armour,Elemental] {ArmourAppliesToElementalDamage}
   T5 of Covering i1: +(14—19)% of Armour also applies to Elemental Damage
   T4 of Sheathing i16: +(20—25)% of Armour also applies to Elemental Damage
   T3 of Lining i36: +(26—31)% of Armour also applies to Elemental Damage
@@ -165,102 +165,102 @@
 ## Bloodmarks Prefix
 
 ## Bloodmarks Suffix
-- []
+- [] {ShrinesBecomeVampireShrines}
   T1 of Blood i65: Shrine Buffs you gain become Vampiric Shrine Buffs
-- [Caster,Curse]
+- [Caster,Curse] {CurseDuration}
   T1 of Blood i65: Curse Skills have (30—-50)% reduced Skill Effect Duration
-- []
+- [] {GloryOnWarcry}
   T1 of Blood i65: Skills generate (3—5) Glory when you Warcry
 
 ## Vorana's Carnage Prefix
-- []
+- [] {MaximumRage}
   T2 Vorana's i45: +(4—7) to Maximum Rage
   T1 Vorana's i75: +(8—12) to Maximum Rage
-- [Damage]
+- [Damage] {WarcryDamage}
   T3 Vorana's i45: (20—34)% increased Damage with Warcries
   T2 Vorana's i65: (35—49)% increased Damage with Warcries
   T1 Vorana's i75: (50—75)% increased Damage with Warcries
-- []
+- [] {WarcryPower}
   T2 Vorana's i45: (20—34)% increased total Power counted by Warcries
   T1 Vorana's i75: (35—55)% increased total Power counted by Warcries
-- [Physical]
+- [Physical] {ArmourBreakEffect}
   T3 Vorana's i45: (15—24)% increased effect of Fully Broken Armour
   T2 Vorana's i65: (25—39)% increased effect of Fully Broken Armour
   T1 Vorana's i75: (40—60)% increased effect of Fully Broken Armour
-- []
+- [] {GloryGeneration}
   T2 Vorana's i45: (20—49)% increased Glory generation
   T1 Vorana's i75: (50—85)% increased Glory generation
-- []
+- [] {RageCost}
   T2 Vorana's i45: (20—34)% increased Rage Cost Efficiency
   T1 Vorana's i75: (35—60)% increased Rage Cost Efficiency
 
 ## Vorana's Carnage Suffix
-- []
+- [] {RageLossDelay}
   T2 of the Berserker i45: Inherent Rage loss starts 1 second later
   T1 of the Berserker i75: Inherent Rage loss starts (3—5) seconds later
-- []
+- [] {GainRage}
   T2 of the Berserker i45: Gain (4—5) Rage when Hit by an Enemy
   T1 of the Berserker i75: Gain (6—10) Rage when Hit by an Enemy
-- [Speed]
+- [Speed] {WarcrySpeed}
   T2 of the Berserker i45: (23—36)% increased Warcry Speed
   T1 of the Berserker i75: (37—50)% increased Warcry Speed
-- []
+- [] {WarcryCooldownSpeed}
   T2 of the Berserker i45: (23—36)% increased Warcry Cooldown Recovery Rate
   T1 of the Berserker i75: (37—50)% increased Warcry Cooldown Recovery Rate
-- []
+- [] {AreaOfEffect}
   T2 of the Berserker i45: Warcry Skills have (15—29)% increased Area of Effect
   T1 of the Berserker i75: Warcry Skills have (30—50)% increased Area of Effect
-- []
+- [] {WarcryLifeRecovery}
   T2 of the Berserker i45: Recover (2—3)% of maximum Life when you use a Warcry
   T1 of the Berserker i75: Recover (4—5)% of maximum Life when you use a Warcry
-- []
+- [] {ArmourBreakDuration}
   T2 of the Berserker i45: (50—99)% increased Armour Break Duration
   T1 of the Berserker i75: (100—150)% increased Armour Break Duration
-- []
+- [] {AdditionalComboChance}
   T2 of the Berserker i45: (20—39)% chance to build an additional Combo on Hit
   T1 of the Berserker i75: (40—60)% chance to build an additional Combo on Hit
 
 ## Desecrated Modifiers Prefix
 
 ## Desecrated Modifiers Suffix
-- [amanamu,Aura]
+- [amanamu,Aura] {PresenceRadius}
   T1 of Amanamu i65: (25—35)% increased Presence Area of Effect
-- [amanamu,Elemental,Fire,Chaos,Resistance]
+- [amanamu,Elemental,Fire,Chaos,Resistance] {FireAndChaosDamageResistance}
   T1 of Amanamu i65: +(13—17)% to Fire and Chaos Resistances
-- [amanamu,Life]
+- [amanamu,Life] {DamageTakenGainedAsLife}
   T1 of Amanamu i65: (10—20)% of Damage taken Recouped as Life
-- [amanamu]
+- [amanamu] {SpiritReservationEfficiency}
   T1 of Amanamu i65: (4—8)% increased Spirit Reservation Efficiency of Skills
-- [amanamu,Attribute,ulaman]
+- [amanamu,Attribute,ulaman] {Strength,Intelligence}
   T1 of Amanamu i65: +(9—15) to Strength and Intelligence
-  T1 of Ulaman i65: +(9—15) to Strength and Dexterity
-- [amanamu]
+  T1 of Ulaman i65: +(9—15) to Strength and Dexterity {Strength,Dexterity}
+- [amanamu] {GloryGeneration}
   T1 of Amanamu i65: (10—20)% increased Glory generation
-- [kurgal,Elemental,Cold,Chaos,Resistance]
+- [kurgal,Elemental,Cold,Chaos,Resistance] {ColdAndChaosDamageResistance}
   T1 of Kurgal i65: +(13—17)% to Cold and Chaos Resistances
-- [kurgal,Mana]
+- [kurgal,Mana] {ManaCostEfficiency}
   T1 of Kurgal i65: (6—10)% increased Mana Cost Efficiency
-- [kurgal,Attribute]
+- [kurgal,Attribute] {Dexterity,Intelligence}
   T1 of Kurgal i65: +(9—15) to Dexterity and Intelligence
-- [kurgal]
+- [kurgal] {ArmourAppliesToChaosDamage}
   T1 of Kurgal i65: +(23—31)% of Armour also applies to Chaos Damage
-- [kurgal]
+- [kurgal] {ElementalDamageTakenRecoupedAsEnergyShield}
   T1 of Kurgal i65: (10—20)% of Elemental Damage taken Recouped as Energy Shield
-- [ulaman,Elemental,Lightning,Chaos,Resistance]
+- [ulaman,Elemental,Lightning,Chaos,Resistance] {LightningAndChaosDamageResistance}
   T1 of Ulaman i65: +(13—17)% to Lightning and Chaos Resistances
-- [ulaman,Life]
+- [ulaman,Life] {LifeCostEfficiency}
   T1 of Ulaman i65: (8—12)% increased Life Cost Efficiency
 
 ## Essence Prefix
-- [Life]
+- [Life] {IncreasedLife}
   T3 Lesser Essence of the Body i16: +(30—39) to maximum Life
   T2 Essence of the Body i46: +(100—119) to maximum Life
   T1 Greater Essence of the Body i54: +(120—139) to maximum Life
-- [Mana]
+- [Mana] {IncreasedMana}
   T3 Lesser Essence of the Mind i16: +(25—34) to maximum Mana
   T2 Essence of the Mind i38: +(65—79) to maximum Mana
   T1 Greater Essence of the Mind i46: +(80—89) to maximum Mana
-- [Evasion,Energy Shield]
+- [Armour,Evasion,Energy Shield] {DefencesPercent}
   T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
   T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
   T3 Lesser Essence of Enhancement i16: (27—42)% increased Armour, Evasion and Energy Shield
@@ -281,465 +281,465 @@
   T1 Greater Essence of Enhancement i54: (68—79)% increased Armour, Evasion and Energy Shield
 
 ## Essence Suffix
-- [Chaos,Resistance]
+- [Chaos,Resistance] {ChaosResistance}
   T3 Lesser Essence of Ruin i16: +(4—7)% to Chaos Resistance
   T2 Essence of Ruin i30: +(8—11)% to Chaos Resistance
   T1 Greater Essence of Ruin i56: +(16—19)% to Chaos Resistance
-- [Attribute]
+- [Attribute] {Strength}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Attribute]
+- [Attribute] {Dexterity}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Attribute]
+- [Attribute] {Intelligence}
   T3 Lesser Essence of the Infinite i11: +(9—12) to Strength, Dexterity or Intelligence
   T2 Essence of the Infinite i33: +(17—20) to Strength, Dexterity or Intelligence
   T1 Greater Essence of the Infinite i55: +(25—27) to Strength, Dexterity or Intelligence
-- [Elemental,Fire,Resistance]
+- [Elemental,Fire,Resistance] {FireResistance}
   T3 Lesser Essence of Insulation i12: +(11—15)% to Fire Resistance
   T2 Essence of Insulation i36: +(21—25)% to Fire Resistance
   T1 Greater Essence of Insulation i60: +(31—35)% to Fire Resistance
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {ColdResistance}
   T3 Lesser Essence of Thawing i14: +(11—15)% to Cold Resistance
   T2 Essence of Thawing i38: +(21—25)% to Cold Resistance
   T1 Greater Essence of Thawing i60: +(31—35)% to Cold Resistance
-- [Elemental,Lightning,Resistance]
+- [Elemental,Lightning,Resistance] {LightningResistance}
   T3 Lesser Essence of Grounding i13: +(11—15)% to Lightning Resistance
   T2 Essence of Grounding i37: +(21—25)% to Lightning Resistance
   T1 Greater Essence of Grounding i60: +(31—35)% to Lightning Resistance
-- []
+- [] {ItemFoundRarityIncrease}
   T3 Lesser Essence of Opulence i3: (6—10)% increased Rarity of Items found
   T2 Essence of Opulence i24: (11—14)% increased Rarity of Items found
   T1 Greater Essence of Opulence i40: (15—18)% increased Rarity of Items found
 
 ## Perfect Essence / Alloy Prefix
-- []
+- [] {EssenceAbyss}
   T1 Essence of the Abyss i1: Mark of the Abyssal Lord
-- [Mana]
+- [Mana] {ManaCostEfficiency}
   T1 Expansive Alloy i25: (18—29)% increased Mana Cost Efficiency
-- []
+- [] {LocalRunicWardPercent}
   T1 Sovereign Alloy i25: (24—30)% increased Runic Ward
 
 ## Perfect Essence / Alloy Suffix
-- [Minion,Gem]
+- [Minion,Gem] {IncreaseSocketedGemLevel}
   T1 Essence of Hysteria i5: +1 to Level of all Minion Skills
-- []
+- [] {EssenceAbyss}
   T1 Essence of the Abyss i1: Mark of the Abyssal Lord
-- [Life,Elemental,Cold]
+- [Life,Elemental,Cold] {ColdDamageTakenRecoupedAsLife}
   T1 Perfect Essence of Thawing i72: (26—30)% of Cold Damage taken Recouped as Life
-- []
+- [] {ArchonDuration}
   T1 Cyclonic Alloy i45: (35—42)% increased Archon Buff duration
-- [Caster]
+- [Caster] {SpellAreaOfEffect}
   T1 Mystic Alloy i45: Spell Skills have (10—15)% increased Area of Effect
 
 ## Rune
-- []
+- [] {DesertRune}
   T4 Lesser Desert Rune i1: +10% to Fire Resistance
   T3 Desert Rune i15: +14% to Fire Resistance
   T2 Greater Desert Rune i30: +18% to Fire Resistance
   T1 Perfect Desert Rune i50: +22% to Fire Resistance
-- []
+- [] {GlacialRune}
   T4 Lesser Glacial Rune i1: +10% to Cold Resistance
   T3 Glacial Rune i15: +14% to Cold Resistance
   T2 Greater Glacial Rune i30: +18% to Cold Resistance
   T1 Perfect Glacial Rune i50: +22% to Cold Resistance
-- []
+- [] {StormRune}
   T4 Lesser Storm Rune i1: +10% to Lightning Resistance
   T3 Storm Rune i15: +14% to Lightning Resistance
   T2 Greater Storm Rune i30: +18% to Lightning Resistance
   T1 Perfect Storm Rune i50: +22% to Lightning Resistance
-- []
+- [] {IronRune}
   T4 Lesser Iron Rune i1: 14% increased Armour, Evasion and Energy Shield
   T3 Iron Rune i15: 16% increased Armour, Evasion and Energy Shield
   T2 Greater Iron Rune i30: 18% increased Armour, Evasion and Energy Shield
   T1 Perfect Iron Rune i50: 20% increased Armour, Evasion and Energy Shield
-- []
+- [] {BodyRune}
   T4 Lesser Body Rune i1: +30 to maximum Life
   T3 Body Rune i15: +60 to maximum Life
   T2 Greater Body Rune i30: +75 to maximum Life
   T1 Perfect Body Rune i50: +90 to maximum Life
-- []
+- [] {MindRune}
   T4 Lesser Mind Rune i1: +20 to maximum Mana
   T3 Mind Rune i15: +30 to maximum Mana
   T2 Greater Mind Rune i30: +40 to maximum Mana
   T1 Perfect Mind Rune i50: +50 to maximum Mana
-- []
+- [] {RebirthRune}
   T4 Lesser Rebirth Rune i1: Regenerate 0.35% of maximum Life per second
   T3 Rebirth Rune i15: Regenerate 0.4% of maximum Life per second
   T2 Greater Rebirth Rune i30: Regenerate 0.45% of maximum Life per second
   T1 Perfect Rebirth Rune i50: Regenerate 0.5% of maximum Life per second
-- []
+- [] {InspirationRune}
   T4 Lesser Inspiration Rune i1: 12% increased Mana Regeneration Rate
   T3 Inspiration Rune i15: 15% increased Mana Regeneration Rate
   T2 Greater Inspiration Rune i30: 18% increased Mana Regeneration Rate
   T1 Perfect Inspiration Rune i50: 21% increased Mana Regeneration Rate
-- []
+- [] {StoneRune}
   T4 Lesser Stone Rune i1: +50 to Stun and Ailment Threshold
   T3 Stone Rune i15: +80 to Stun and Ailment Threshold
   T2 Greater Stone Rune i30: +110 to Stun and Ailment Threshold
   T1 Perfect Stone Rune i50: +140 to Stun and Ailment Threshold
-- []
+- [] {VisionRune}
   T4 Lesser Vision Rune i1: 8% increased Life and Mana Recovery from Flasks
   T3 Vision Rune i15: 12% increased Life and Mana Recovery from Flasks
   T2 Greater Vision Rune i30: 16% increased Life and Mana Recovery from Flasks
   T1 Perfect Vision Rune i50: 20% increased Life and Mana Recovery from Flasks
-- []
+- [] {RobustRune}
   T4 Lesser Robust Rune i1: +6 to Strength
   T3 Robust Rune i15: +9 to Strength
   T2 Greater Robust Rune i30: +12 to Strength
   T1 Perfect Robust Rune i50: +15 to Strength
-- []
+- [] {AdeptRune}
   T4 Lesser Adept Rune i1: +6 to Dexterity
   T3 Adept Rune i15: +9 to Dexterity
   T2 Greater Adept Rune i30: +12 to Dexterity
   T1 Perfect Adept Rune i50: +15 to Dexterity
-- []
+- [] {ResolveRune}
   T4 Lesser Resolve Rune i1: +6 to Intelligence
   T3 Resolve Rune i15: +9 to Intelligence
   T2 Greater Resolve Rune i30: +12 to Intelligence
   T1 Perfect Resolve Rune i50: +15 to Intelligence
-- []
+- [] {TemperedRune}
   T3 Lesser Tempered Rune i1: 6 to 9 Physical Thorns damage
   T2 Tempered Rune i15: 14 to 21 Physical Thorns damage
   T1 Greater Tempered Rune i30: 31 to 52 Physical Thorns damage
-- []
+- [] {MasterworkRune}
   T1 Masterwork Rune i1: Upgrades a socketed Rune
-- []
+- [] {WardRune}
   T4 Lesser Ward Rune i1: +15 to maximum Runic Ward
   T3 Ward Rune i15: +20 to maximum Runic Ward
   T2 Greater Ward Rune i30: +25 to maximum Runic Ward
   T1 Perfect Ward Rune i50: +30 to maximum Runic Ward
-- []
+- [] {ChargingRune}
   T4 Lesser Charging Rune i1: 8% increased Runic Ward Regeneration Rate
   T3 Charging Rune i15: 12% increased Runic Ward Regeneration Rate
   T2 Greater Charging Rune i30: 16% increased Runic Ward Regeneration Rate
   T1 Perfect Charging Rune i50: 20% increased Runic Ward Regeneration Rate
 
 ## Unique Rune
-- []
+- [] {RuneofLeadership}
   T1 Greater Rune of Leadership i1: Minions take 10% of Physical Damage as Lightning Damage
-- []
+- [] {RuneofTithing}
   T1 Greater Rune of Tithing i1: 1 to 100 Lightning Thorns damage
-- []
+- [] {RuneofAlacrity}
   T1 Greater Rune of Alacrity i1: Debuffs on you expire 8% faster
-- []
+- [] {RuneofNobility}
   T1 Greater Rune of Nobility i1: 10% reduced effect of Shock on you
-- []
+- [] {SaqawalsRuneofMemory}
   T1 Saqawal's Rune of Memory i50: 2% increased Experience gain
-- []
+- [] {SaqawalsRuneofErosion}
   T1 Saqawal's Rune of Erosion i50: 25% increased Exposure Effect
-- []
+- [] {EmergentVigour}
   T1 Emergent Vigour i60: +1 to maximum Life per 8 Armour on Equipped Helmet
-- []
+- [] {EmergentProtection}
   T1 Emergent Protection i60: Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds
-- []
+- [] {EmergentInstinct}
   T1 Emergent Instinct i60: Targets that are Blinded, Maimed, and Bleeding cannot Evade your Hits
-- []
+- [] {WardingRuneofReinforcement}
   T1 Warding Rune of Reinforcement i15: 20% increased Runic Ward
-- []
+- [] {WardingRuneofProtection}
   T1 Warding Rune of Protection i15: Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds
-- []
+- [] {WardingRuneofCourage}
   T1 Warding Rune of Courage i15: 25% increased Armour and Evasion Rating while on Low Runic Ward
-- []
+- [] {WardingRuneofNourishment}
   T1 Warding Rune of Nourishment i15: 15% Life Recovery from Flasks also applies to Runic Ward
-- []
+- [] {RuneofConsistency}
   T1 Rune of Consistency i15: 200% increased Critical Hit ChanceYou have no Critical Damage Bonus
-- []
+- [] {RuneofReach}
   T1 Rune of Reach i15: Remnants you create have 15% increased effect
-- []
+- [] {SerlesTriumph}
   T1 Serle's Triumph i1: +1 Suffix Modifier allowedlocal maximum mods allowed + [1]
-- []
+- [] {AstridsCreativity}
   T1 Astrid's Creativity i1: Can have 1 additional Crafted Modifiers
-- []
+- [] {VoranasCarnage}
   T1 Vorana's Carnage i1: Can roll Berserking modifiers
-- []
+- [] {AldursLegacy}
   T1 Aldur's Legacy i1: When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power
-- []
+- [] {LegacyofHornsofBrynden}
   T1 Legacy of Horns of Brynden i65: Every Rage also grants 1% increased ArmourGain 1 Rage on Melee Hit
-- []
+- [] {LegacyofWingsofCaelyn}
   T1 Legacy of Wings of Caelyn i65: Gain 1 Rage on Melee HitEvery Rage also grants 1% increased Stun Threshold
-- []
+- [] {LegacyofEzomytePeak}
   T1 Legacy of Ezomyte Peak i65: 15% increased Area of EffectUnwavering Stance
-- []
+- [] {LegacyofDeidbell}
   T1 Legacy of Deidbell i65: Warcries Explode Corpses dealing 10% of their Life as Physical Damage
-- []
+- [] {LegacyofElevore}
   T1 Legacy of Elevore i65: Use a Random Charm when you Deflect a Hit
-- []
+- [] {LegacyofStarkonjasHead}
   T1 Legacy of Starkonja's Head i65: 100% increased Global Evasion Rating when on Low Life5% of Damage from Hits is taken from your Damageable Companion's Life before you
-- []
+- [] {LegacyofCrownofThorns}
   T1 Legacy of Crown of Thorns i65: Pain Attunement
-- []
+- [] {LegacyofGreymake}
   T1 Legacy of Greymake i65: +50 to all Attributes
-- []
+- [] {LegacyofEriansCobble}
   T1 Legacy of Erian's Cobble i65: +30 to Accuracy Rating+10 to maximum Life+10 to maximum Mana10% increased Rarity of Items found10% increased Critical Hit Chance+5 to all Attributes+5% to all Elemental Resistances3 Life Regeneration per second
-- []
+- [] {LegacyofTheSmilingKnight}
   T1 Legacy of The Smiling Knight i65: 50% chance to Aggravate Bleeding on targets you Critically Hit with Attacks
-- []
+- [] {LegacyofTheVileKnight}
   T1 Legacy of The Vile Knight i65: Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%
-- []
+- [] {LegacyofKeeperoftheArc}
   T1 Legacy of Keeper of the Arc i65: Runic Influx
 
 ## Soul Core
-- []
+- [] {SoulCoreofTacati}
   T1 Soul Core of Tacati i1: +13% to Chaos Resistance
-- []
+- [] {SoulCoreofOpiloti}
   T1 Soul Core of Opiloti i1: 25% increased Pin Duration
-- []
+- [] {SoulCoreofZalatl}
   T1 Soul Core of Zalatl i1: 5% increased maximum Mana
-- []
+- [] {SoulCoreofCitaqualotl}
   T1 Soul Core of Citaqualotl i1: +6% to all Elemental Resistances
-- []
+- [] {SoulCoreofTzamoto}
   T1 Soul Core of Tzamoto i1: +2% to Maximum Cold Resistance
-- []
+- [] {SoulCoreofAtmohua}
   T1 Soul Core of Atmohua i1: Convert 40% of Requirements to Strength
-- []
+- [] {SoulCoreofCholotl}
   T1 Soul Core of Cholotl i1: Convert 40% of Requirements to Dexterity
-- []
+- [] {SoulCoreofZantipi}
   T1 Soul Core of Zantipi i1: Convert 40% of Requirements to Intelligence
-- []
+- [] {HayoxisSoulCoreofHeatproofing}
   T1 Hayoxi's Soul Core of Heatproofing i50: +40% of Armour also applies to Cold Damage
-- []
+- [] {QuipolatlsSoulCoreofFlow}
   T1 Quipolatl's Soul Core of Flow i50: 8% increased Skill Effect Duration8% increased Cooldown Recovery Rate
-- []
+- [] {TzamotosSoulCoreofFerocity}
   T1 Tzamoto's Soul Core of Ferocity i50: +4 to Maximum Rage
-- []
+- [] {EstazuntisSoulCoreofConvalescence}
   T1 Estazunti's Soul Core of Convalescence i50: 10% of Damage taken Recouped as Life
-- []
+- [] {TacatisSoulCoreofAffliction}
   T1 Tacati's Soul Core of Affliction i50: Enemies you Curse have -5% to Chaos Resistance
-- []
+- [] {AtzirisSoulCoreofDevotion}
   T1 Atziri's Soul Core of Devotion i50: 1% increased Spirit for each Corrupted Item EquippedCorrupting will always result in change
-- []
+- [] {GuatelitzisThesis}
   T1 Guatelitzi's Thesis i60: Gain Armour equal to 35% of Life Lost from Hits in the past 8 seconds
-- []
+- [] {JiquanisThesis}
   T1 Jiquani's Thesis i60: +1 to maximum Mana per 3 Item Armour on Equipped Helmet
-- []
+- [] {QuipolatlsThesis}
   T1 Quipolatl's Thesis i60: A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate
 
 ## Idol
-- []
+- [] {PrimateIdol}
   T1 Primate Idol i1: Minions have 15% increased maximum Life
-- []
+- [] {StagIdol}
   T1 Stag Idol i1: Projectiles have 15% chance to Fork
-- []
+- [] {BearIdol}
   T1 Bear Idol i1: 10% increased Area of Effect
-- []
+- [] {IdolofEeshta}
   T1 Idol of Eeshta i50: 15% increased Cost Efficiency
-- []
+- [] {IdolofEgrin}
   T1 Idol of Egrin i50: Enemies you Curse take 6% increased Damage
-- []
+- [] {IdolofRalakesh}
   T1 Idol of Ralakesh i50: 8% increased Reservation Efficiency of Minion Skills
-- []
+- [] {IdolofAlira}
   T1 Idol of Alira i50: 15% chance when you gain a Power Charge to gain an additional Power Charge
-- []
+- [] {CarvedCunning}
   T1 Carved Cunning i60: Enemies which are on Full Life cannot Evade your Hits
-- []
+- [] {CarvedMischief}
   T1 Carved Mischief i60: Gain Guard equal to 10% of maximum Life for 4 seconds on taking Savage Hit
-- []
+- [] {CarvedTenacity}
   T1 Carved Tenacity i60: Enemies have no Critical Damage Bonus for 4 seconds after you Blind them
 
 ## Abyssal Eye
-- []
+- [] {AmanamusGaze}
   T1 Amanamu's Gaze i60: Remove a Damaging Ailment when you use a Command Skill
-- []
+- [] {KurgalsGaze}
   T1 Kurgal's Gaze i60: Increases and Reductions to Life Regeneration Rate also apply to Mana Regeneration Rate
-- []
+- [] {UlamansGaze}
   T1 Ulaman's Gaze i60: +1 to Accuracy Rating per 1 Item Evasion Rating on Equipped Helmet
 
 ## Congealed Mist
-- []
+- [] {Raven-TouchedShard}
   T1 Raven-Touched Shard i60: Raven-Touched
 
 ## Bonded Modifiers
-- []
+- [] {DesertRune}
   T4 Lesser Desert Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Desert Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Desert Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Desert Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {GlacialRune}
   T4 Lesser Glacial Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Glacial Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Glacial Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Glacial Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {StormRune}
   T4 Lesser Storm Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Storm Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Storm Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Storm Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {IronRune}
   T4 Lesser Iron Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Iron Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Iron Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Iron Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {BodyRune}
   T4 Lesser Body Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Body Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Body Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Body Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {MindRune}
   T4 Lesser Mind Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Mind Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Mind Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Mind Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {RebirthRune}
   T4 Lesser Rebirth Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Rebirth Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Rebirth Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Rebirth Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {InspirationRune}
   T4 Lesser Inspiration Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Inspiration Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Inspiration Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Inspiration Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {StoneRune}
   T4 Lesser Stone Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Stone Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Stone Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Stone Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {VisionRune}
   T4 Lesser Vision Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Vision Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Vision Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Vision Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {RuneofLeadership}
   T1 Greater Rune of Leadership i1: Minions have +10% to all Elemental Resistances
-- []
+- [] {RuneofTithing}
   T1 Greater Rune of Tithing i1: 15% increased Thorns damage
-- []
+- [] {RuneofAlacrity}
   T1 Greater Rune of Alacrity i1: 15% increased Elemental Ailment Threshold
-- []
+- [] {RuneofNobility}
   T1 Greater Rune of Nobility i1: 10% reduced Shock duration on you
-- []
+- [] {RobustRune}
   T4 Lesser Robust Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Robust Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Robust Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Robust Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {AdeptRune}
   T4 Lesser Adept Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Adept Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Adept Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Adept Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {ResolveRune}
   T4 Lesser Resolve Rune i1: +20 to maximum Life+20 to maximum Mana
   T3 Resolve Rune i15: +20 to maximum Life+20 to maximum Mana
   T2 Greater Resolve Rune i30: +20 to maximum Life+20 to maximum Mana
   T1 Perfect Resolve Rune i50: +20 to maximum Life+20 to maximum Mana
-- []
+- [] {PrimateIdol}
   T1 Primate Idol i1: Remnants can be collected from 30% further away
-- []
+- [] {StagIdol}
   T1 Stag Idol i1: Projectiles have 25% chance for an additional Projectile when Forking
-- []
+- [] {BearIdol}
   T1 Bear Idol i1: 12% increased Reservation Efficiency of Companion Skills
-- []
+- [] {SaqawalsRuneofMemory}
   T1 Saqawal's Rune of Memory i50: +10% to all Elemental Resistances
-- []
+- [] {SaqawalsRuneofErosion}
   T1 Saqawal's Rune of Erosion i50: 15% increased Magnitude of Non-Damaging Ailments you inflict
-- []
+- [] {IdolofEeshta}
   T1 Idol of Eeshta i50: Meta Skills have 15% increased Reservation Efficiency
-- []
+- [] {IdolofEgrin}
   T1 Idol of Egrin i50: 20% increased Area of Effect of Curses
-- []
+- [] {IdolofRalakesh}
   T1 Idol of Ralakesh i50: Minions Revive 8% faster
-- []
+- [] {IdolofAlira}
   T1 Idol of Alira i50: +1 to Maximum Power Charges
-- []
+- [] {EmergentVigour}
   T1 Emergent Vigour i60: +20 to Spirit
-- []
+- [] {EmergentProtection}
   T1 Emergent Protection i60: 40% increased Endurance Charge Duration
-- []
+- [] {EmergentInstinct}
   T1 Emergent Instinct i60: 30% increased Immobilisation Buildup
-- []
+- [] {CarvedCunning}
   T1 Carved Cunning i60: 30% increased Accuracy Rating
-- []
+- [] {CarvedMischief}
   T1 Carved Mischief i60: Buffs on you expire 10% slower
-- []
+- [] {CarvedTenacity}
   T1 Carved Tenacity i60: 20% increased Blind Effect
-- []
+- [] {WardRune}
   T4 Lesser Ward Rune i1: 15% increased Global Armour, Evasion and Energy Shield
   T3 Ward Rune i15: 15% increased Global Armour, Evasion and Energy Shield
   T2 Greater Ward Rune i30: 15% increased Global Armour, Evasion and Energy Shield
   T1 Perfect Ward Rune i50: 15% increased Global Armour, Evasion and Energy Shield
-- []
+- [] {ChargingRune}
   T4 Lesser Charging Rune i1: Regenerate 10 Runic Ward per second
   T3 Charging Rune i15: Regenerate 15 Runic Ward per second
   T2 Greater Charging Rune i30: Regenerate 20 Runic Ward per second
   T1 Perfect Charging Rune i50: Regenerate 25 Runic Ward per second
-- []
+- [] {WardingRuneofReinforcement}
   T1 Warding Rune of Reinforcement i15: Gain 2% of maximum Life as Extra maximum Runic Ward
-- []
+- [] {WardingRuneofProtection}
   T1 Warding Rune of Protection i15: 8% increased Guard gained
-- []
+- [] {WardingRuneofCourage}
   T1 Warding Rune of Courage i15: 20% increased Armour and Evasion Rating when on Low Life
-- []
+- [] {WardingRuneofNourishment}
   T1 Warding Rune of Nourishment i15: 15% increased Life Recovery from Flasks
-- []
+- [] {RuneofConsistency}
   T1 Rune of Consistency i15: Hits against you have 25% reduced Critical Damage Bonus
-- []
+- [] {RuneofReach}
   T1 Rune of Reach i15: Recover 3% of Maximum Mana when you collect a Remnant
-- []
+- [] {VoranasCarnage}
   T1 Vorana's Carnage i1: Gain 2 Rage on Melee Hit
-- []
+- [] {LegacyofHornsofBrynden}
   T1 Legacy of Horns of Brynden i65: +3 to Maximum Rage
-- []
+- [] {LegacyofWingsofCaelyn}
   T1 Legacy of Wings of Caelyn i65: Every five Rage also grants you 1% increased Movement Speed
-- []
+- [] {LegacyofEzomytePeak}
   T1 Legacy of Ezomyte Peak i65: 50% reduced Slowing Potency of Debuffs on You
-- []
+- [] {LegacyofDeidbell}
   T1 Legacy of Deidbell i65: Warcry Skills have 20% increased Area of Effect
-- []
+- [] {LegacyofElevore}
   T1 Legacy of Elevore i65: Charms gain 0.5 charges per Second
-- []
+- [] {LegacyofStarkonjasHead}
   T1 Legacy of Starkonja's Head i65: 5% of Damage from Hits is taken from your Damageable Companion's Life before you
-- []
+- [] {LegacyofCrownofThorns}
   T1 Legacy of Crown of Thorns i65: 17 to 26 Physical Thorns damage
-- []
+- [] {LegacyofGreymake}
   T1 Legacy of Greymake i65: +1 Maximum Life per Level
-- []
+- [] {LegacyofEriansCobble}
   T1 Legacy of Erian's Cobble i65: +20 to Armour+20 to Evasion Rating+20 to maximum Energy Shield
-- []
+- [] {LegacyofTheSmilingKnight}
   T1 Legacy of The Smiling Knight i65: 15% increased Critical Hit Chance
-- []
+- [] {LegacyofTheVileKnight}
   T1 Legacy of The Vile Knight i65: 20% increased Presence Area of Effect
-- []
+- [] {LegacyofKeeperoftheArc}
   T1 Legacy of Keeper of the Arc i65: 25% increased Mana Regeneration Rate
 
 ## Corrupted
-- [Armour]
+- [Armour] {DefencesPercent}
   T1 CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1 i1: (15—25)% increased Armour
-- []
+- [] {LocalAttributeRequirements}
   T1 CorruptionReducedLocalAttributeRequirements1 i1: (20—10)% reduced Attribute Requirements
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {MaximumColdResist}
   T1 CorruptionMaximumColdResistance1 i1: +(1—3)% to Maximum Cold Resistance
-- []
+- [] {BaseSpirit}
   T1 CorruptionIncreasedSpirit1 i1: +(20—30) to Spirit
-- []
+- [] {IncreasedMaximumPowerCharges}
   T1 CorruptionMaximumPowerCharges1 i1: +1 to Maximum Power Charges
-- [Attack]
+- [Attack] {IncreasedAccuracy}
   T1 CorruptionIncreasedAccuracy1 i1: +(50—100) to Accuracy Rating
-- [Life]
+- [Life] {LifeRegenerationRate}
   T1 CorruptionLifeRegenerationRate1 i1: (15—25)% increased Life Regeneration rate
-- [Mana]
+- [Mana] {ManaRegeneration}
   T1 CorruptionManaRegeneration1 i1: (20—30)% increased Mana Regeneration Rate
-- [Minion,Gem]
+- [Minion,Gem] {IncreaseSocketedGemLevel}
   T1 CorruptionGlobalMinionSkillGemsLevel1 i1: +1 to Level of all Minion Skills
 
 ## Kopec's Orb of Sacrifice
-- [Minion,Gem]
+- [Minion,Gem] {IncreaseSocketedGemLevel}
   T1 CorruptionUpgradeGlobalMinionSkillGemsLevel1 i1: +2 to Level of all Minion Skills
-- [Attack]
+- [Attack] {IncreasedAccuracy}
   T1 CorruptionUpgradeIncreasedAccuracy1 i1: +(150—300) to Accuracy Rating
-- []
+- [] {BaseSpirit}
   T1 CorruptionUpgradeIncreasedSpirit1 i1: +(40—50) to Spirit
-- [Life]
+- [Life] {LifeRegenerationRate}
   T1 CorruptionUpgradeLifeRegenerationRate1 i1: (35—50)% increased Life Regeneration rate
-- [Armour]
+- [Armour] {DefencesPercent}
   T1 CorruptionUpgradeLocalIncreasedPhysicalDamageReductionRatingPercent1 i1: (40—60)% increased Armour
-- [Mana]
+- [Mana] {ManaRegeneration}
   T1 CorruptionUpgradeManaRegeneration1 i1: (35—50)% increased Mana Regeneration Rate
-- [Elemental,Cold,Resistance]
+- [Elemental,Cold,Resistance] {MaximumColdResist}
   T1 CorruptionUpgradeMaximumColdResistance1 i1: +(4—5)% to Maximum Cold Resistance
-- []
+- [] {IncreasedMaximumPowerCharges}
   T1 CorruptionUpgradeMaximumPowerCharges1 i1: +2 to Maximum Power Charges
-- []
+- [] {LocalAttributeRequirements}
   T1 CorruptionUpgradeReducedLocalAttributeRequirements1 i1: (50—30)% reduced Attribute Requirements

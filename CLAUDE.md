@@ -35,7 +35,8 @@ Build in the spec's phases, and update the phase notes below after each one.
 - One `- [tags]` group can hold several mods. A tier number that doesn't go down starts a new one.
   Tier numbers can have gaps.
 - Multi-line mods are run together with no separator. Some essence rows are repeated.
-- The page JSON has `ModFamilyList` (mods sharing a family exclude each other) and `DropChance`. poe2db
+- Headings end with `{families}`. A mod whose families differ has its own `{...}` after its text.
+- The page JSON also has `DropChance`. poe2db
   says weights can't be got from the game files, so never use `DropChance` as odds.
 - Desecrated mods on items can come from the Base sections as well as Desecrated Modifiers.
 - Armour files are picked by required attributes, then by defences. Jewels by base name.
@@ -58,11 +59,12 @@ Build in the spec's phases, and update the phase notes below after each one.
 - A step is guaranteed only if every possible outcome leads to the same place. A wanted mod in the
   removal pool makes it a gamble with a risk marker.
 - Routes sort: guaranteed first, then fully priced, then cost. Never add odds or expected cost.
+- An item can have one mod per family (`ModLadder.families`), prefix or suffix, across Base, essence,
+  alloy and desecrated mods. All 12 real items agree. "+ Strength, Dexterity or Intelligence" essences
+  exist in three families, so nothing blocks them (it isn't known which one you get).
 - `tests/test_planner.py::test_no_step_ever_breaks_a_rule` checks every state from random targets.
   Extend it when adding a new kind of step.
 - Assumptions, none confirmed in game:
-  - Mods under one `- [tags]` heading exclude each other. Whether an essence mod clashes with a
-    *different* mod from the normal pool isn't known, e.g. "+2 all Attack Skills" with "+4 Melee".
   - An essence or alloy isn't offered while a weaker version of the same mod is on the item.
   - A Necromancy omen isn't offered when only one side is open or removable (Nick's side rule).
   - Liquid Emotions add a crafted mod like Potent Liquid Contempt does. Crystallisation omens don't
@@ -127,8 +129,7 @@ Build in the spec's phases, and update the phase notes below after each one.
 - The refresh tool uses plain HTTP, not Playwright as the spec says: the mods are JSON in the raw page.
 - Tested: OCR in the built exe on GitHub's Windows machine with a made-up picture. The refresh tool
   reproduced all 8,797 mods of the 1.0.1 files. Its only differences are extra tags in 13 headings, which
-  the app doesn't use, so the files weren't rewritten.
+  the app doesn't use.
 - Uncertain: no real game screenshot has been tried (game font, transparent background, advanced text).
-- Known planner mistake: headings are families *within* a section only, so it doesn't see that an essence,
-  alloy or desecrated mod shares a family with a different normal mod, e.g. "+2 all Attack Skills" and
-  "+4 Melee". Such a pair can get an impossible route. The fix needs `ModFamilyList` in the data files.
+- Fixed afterwards: headings used to stand in for families, so an essence mod could be planned next to a
+  normal mod that excludes it. The mod files were rewritten with families; the mods themselves are the same.

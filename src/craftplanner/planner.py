@@ -102,7 +102,7 @@ class _Mod:
     side: Side
     label: str
     keep: bool
-    groups: frozenset = frozenset()
+    families: frozenset = frozenset()
     tags: frozenset = frozenset()
     level: int | None = None
     fractured: bool = False
@@ -255,7 +255,7 @@ class Planner:
             side=mod.side,
             label=label,
             keep=keep,
-            groups=frozenset() if mod.unrevealed else self._groups(mod.side, template),
+            families=frozenset() if mod.unrevealed else self._families(mod.side, template),
             tags=frozenset(mod.tags),
             level=levels.pop() if len(levels) == 1 else None,
             fractured=mod.fractured,
@@ -270,17 +270,23 @@ class Planner:
         text = " / ".join(mod.lines).removesuffix(" — Unscalable Value")
         return re.sub(r"(\d)\(-?[\d.]+--?[\d.]+\)", r"\1", text)
 
-    def _groups(self, side: Side | None, template: str) -> frozenset:
-        return frozenset(
-            (ladder.section, ladder.group)
+    def _families(self, side: Side | None, template: str) -> frozenset:
+        """Families every version of this mod has.
+
+        Only the "Strength, Dexterity or Intelligence" essences have versions in different
+        families, so nothing is known to block those.
+        """
+        found = [
+            ladder.families
             for ladder in self.mods.ladders
-            if ladder.side is side and any(t.shape[0] == template for t in ladder.tiers)
-        )
+            if side and ladder.side is side and any(t.shape[0] == template for t in ladder.tiers)
+        ]
+        return frozenset.intersection(*found) if found else frozenset()
 
     def _clash(self) -> str | None:
         for a, b in combinations(self.targets, 2):
-            shared = self._groups(a.side, a.family.template) & self._groups(b.side, b.family.template)
-            if a.side and shared:
+            same = a.side and (a.side, a.family.template) == (b.side, b.family.template)
+            if same or self._families(a.side, a.family.template) & self._families(b.side, b.family.template):
                 return f"“{a.text}” and “{b.text}” are the same type of mod, so one item can't have both."
         return None
 
@@ -294,8 +300,8 @@ class Planner:
         return len(state.on(side)) < self._cap(state, side)
 
     def _blockers(self, state: _State, target: Target) -> list[_Mod]:
-        groups = self._groups(target.side, target.family.template)
-        return [m for m in state.mods if m.groups & groups]
+        families = self._families(target.side, target.family.template)
+        return [m for m in state.mods if m.families & families]
 
     def _signature(self, state: _State, mod: _Mod) -> tuple:
         blocks = tuple(i for i in sorted(state.missing) if mod in self._blockers(state, self.targets[i]))
@@ -330,7 +336,7 @@ class Planner:
             side=target.side,
             label=tier.text,
             keep=True,
-            groups=self._groups(target.side, target.family.template),
+            families=self._families(target.side, target.family.template),
             tags=frozenset(ladder.tags),
             level=tier.item_level,
             element=resistance[1] if resistance else None,
@@ -651,7 +657,7 @@ class Planner:
                 victim,
                 label=f"+{low:g}% or more to {element} Resistance",
                 keep=True,
-                groups=self._groups(target.side, target.family.template),
+                families=self._families(target.side, target.family.template),
                 element=element,
                 value=None,
                 level=None,

@@ -15,7 +15,7 @@ VERSION = "poe2db.tw extract\ngame_version: 1.0.1\nextracted: 2026-12-28\nlicenc
 
 def mod(name, level, side, family, text, *tags):
     return {
-        "Name": name, "Level": level, "ModGenerationTypeID": side, "ModFamilyList": [family], "str": text,
+        "Name": name, "Level": level, "ModGenerationTypeID": side, "ModFamilyList": family.split(), "str": text,
         "mod_no": [f'<span class="badge">{tag}</span>' for tag in tags],
     }  # fmt: skip
 
@@ -27,7 +27,7 @@ def page(*extra):
             mod("Hale", "1", "1", "Life", '<span class="mod-value">+(10—19)</span> to maximum Life', "Life"),
             mod("Robust", "38", "1", "Life", "+(80—99) to maximum Life", "Life"),
             mod("of the Mage", 10, "2", "Gem", '+1 to <b>Spell</b><span class="badge">x</span>', "Caster"),
-            mod("of Combat", "5", "2", "Gem", "+1 to Melee &amp; more", "Attack"),
+            mod("of Combat", "5", "2", "Gem Other", "+1 to Melee &amp; more", "Attack"),
             *extra,
         ],
         "corrupted": [mod("Corr1", "1", "5", "Mana", "+5 Mana")],
@@ -36,20 +36,20 @@ def page(*extra):
     return f"<script>new ModsView({json.dumps(data)});</script>"
 
 
-EXPECTED = """# poe2db /us/Rings | extracted NOW | format: T# affix-name i<min item level>: text [tags]
+EXPECTED = """# poe2db /us/Rings | extracted NOW | format: T# affix-name i<min item level>: text [tags] {families}
 
 ## Base Prefix
-- [Life]
+- [Life] {Life}
   T2 Hale i1: +(10—19) to maximum Life
   T1 Robust i38: +(80—99) to maximum Life
 
 ## Base Suffix
-- [Caster,Attack]
+- [Caster,Attack] {Gem}
   T1 of the Mage i10: +1 to Spell
-  T2 of Combat i5: +1 to Melee & more
+  T2 of Combat i5: +1 to Melee & more {Gem,Other}
 
 ## Corrupted
-- []
+- [] {Mana}
   T1 Corr1 i1: +5 Mana"""
 
 
