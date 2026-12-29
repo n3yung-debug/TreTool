@@ -60,7 +60,7 @@ Build in the spec's phases, and update the phase notes below after each one.
   removal pool makes it a gamble with a risk marker.
 - Routes sort: guaranteed first, then fully priced, then cost. Never add odds or expected cost.
 - An item can have one mod per family (`ModLadder.families`), prefix or suffix, across Base, essence,
-  alloy and desecrated mods. All 12 real items agree. "+ Strength, Dexterity or Intelligence" essences
+  alloy and desecrated mods. All 10 real items it applies to agree. "+ Strength, Dexterity or Intelligence" essences
   exist in three families, so nothing blocks them (it isn't known which one you get).
 - `tests/test_planner.py::test_no_step_ever_breaks_a_rule` checks every state from random targets.
   Extend it when adding a new kind of step.
