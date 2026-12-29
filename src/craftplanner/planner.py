@@ -409,7 +409,8 @@ class Planner:
         for ladder, tier in target.sources("Perfect Essence / Alloy", "Liquid Emotions"):
             liquid = ladder.section == "Liquid Emotions"
             options = list(choices)
-            if not liquid and rules.side_omen_useful(natural):  # omens don't mention Liquid Emotions
+            omens = not liquid and rules.crystallisation_applies(tier.name)
+            if omens and rules.side_omen_useful(natural):  # omens don't mention Liquid Emotions
                 options += [(side, {side}) for side in Side]
             outcomes = {
                 (other.side, t.text)

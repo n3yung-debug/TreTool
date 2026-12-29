@@ -153,3 +153,12 @@ def test_self_test_report(window, tmp_path):
     report = tmp_path / "report.json"
     assert self_test(window.watcher_app, report) == 0
     assert json.loads(report.read_text(encoding="utf-8"))["classes"] == 22
+
+
+def test_ask_tab_uses_the_loaded_item(window):
+    window.load_text(item_text("ring_rare_brood_finger"))
+    window.ask.box.setText("omen of sinistral crystallisation with essence of the abyss <b>")
+    QTest.keyClick(window.ask.box, Qt.Key.Key_Return)
+    shown = window.ask.output.toPlainText()
+    assert "Yes." in shown and "Brood Finger" in shown and "<b>" in shown
+    assert window.ask.box.text() == ""

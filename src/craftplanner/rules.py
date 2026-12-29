@@ -110,6 +110,14 @@ def replaced_sides(new_side: Side, new_side_open: bool, removable: Collection[Si
     return set(removable) if new_side_open else set(removable) & {new_side}
 
 
+# The game's ids don't class these as Corrupted Essences, which is what the omens name.
+_NOT_NAMED_BY_CRYSTALLISATION = frozenset({"Bloodbound Essence", "Essence of the Sanguar"})
+
+
+def crystallisation_applies(essence: str) -> bool:
+    return essence not in _NOT_NAMED_BY_CRYSTALLISATION
+
+
 # --- 6. Lockouts ----------------------------------------------------------------------------
 
 

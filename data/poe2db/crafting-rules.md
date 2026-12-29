@@ -146,3 +146,25 @@ line. The mod tables in `mods/` are the source for tiers; this file is for mecha
 - Greater / Perfect Exalted Orbs: minimum mod level 35 / 50 (poe2wiki). The same for Chaos and
   Regal Orbs comes from one guide. WEB-RESEARCHED (secondary).
 - Collarbones also work on belts; Preserved Cranium is the jewel bone. WEB-RESEARCHED (secondary).
+
+## Added for the Ask tab (2026-12-29)
+
+- Omen of Sinistral / Dextral Crystallisation works with Essence of the Abyss: the omen names
+  "Alloy, Perfect or Corrupted Essence", and the game's id for the essence is
+  CurrencyCorruptedEssenceAbyss. The same goes for Hysteria, Delirium, Horror, Insanity and Breach.
+  WEB-RESEARCHED (secondary) (poe2db, 2026-12-29).
+- Bloodbound Essence and Essence of the Sanguar have "Conquerors" ids, not Corrupted Essence ones.
+  Whether Crystallisation omens affect them is UNVERIFIED.
+- Essence of the Abyss adds the Mark of the Abyssal Lord as a prefix OR a suffix and picks when
+  used. With both sides full and a Crystallisation omen, picking the other side gives "Failed to
+  apply item" and the essence isn't used: try again. WEB-RESEARCHED (secondary) (poe2wiki, read
+  through search excerpts, about six months old).
+- Desecrating an item with the Mark of the Abyssal Lord replaces the Mark. The Mark can't be added to an
+  item that already has a desecrated mod. WEB-RESEARCHED (secondary) (craftsimulation.com, search
+  excerpt, one source).
+- Exalted Orb omens also work on Greater and Perfect Exalted Orbs. Two omens for one orb both apply
+  if they change different things, e.g. Greater + Sinistral Exaltation; older pages disagree.
+  WEB-RESEARCHED (secondary) (conquestcapped, sportskeeda, poe2wiki).
+- Essence of the Breach (a prefix) on an amulet with 3 suffixes and 1 prefix: Nick recalls that only the
+  prefix goes (2026-12-29, not certain). The rule above says any removable mod can go while a prefix
+  slot is open. UNVERIFIED: needs a test on a cheap amulet.

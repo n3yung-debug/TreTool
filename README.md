@@ -12,6 +12,13 @@ Every push that changes the app builds `PoE2CraftPlanner.exe` on GitHub. Open th
 to GitHub) and unzip it. No Python or install needed. The exe isn't signed, so Windows may warn
 about an unknown publisher.
 
+## Asking questions
+
+The Ask tab answers things like "Can I use an omen of sinistral crystallisation with an essence of the
+abyss?", "best movement speed on boots" or "can I use an Exalted Orb on my item". It works offline from
+the bundled data and `crafting-rules.md`. It isn't an AI: if those don't settle a question, it shows the
+closest notes or says it doesn't know.
+
 ## Screenshots
 
 Copying with Ctrl+Alt+C is always more accurate. If you can't copy, press Win+Shift+S, select just the

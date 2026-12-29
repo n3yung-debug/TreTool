@@ -29,6 +29,7 @@ from ..models import Item, ModKind
 from ..prices import NinjaClient
 from ..ocr import OcrError, read_image
 from ..settings import Settings
+from .ask_view import AskView
 from .item_view import item_html
 from .plan_view import PlanView
 from .price_view import PriceView
@@ -87,6 +88,8 @@ class MainWindow(QMainWindow):
 
         self.tabs = QTabWidget()
         self.tabs.addTab(page, "Item")
+        self.ask = AskView(db, lambda: self.item)
+        self.tabs.addTab(self.ask, "Ask")
         self.tabs.addTab(self.prices, "Prices")
         self.tabs.addTab(self._settings_page(), "Settings")
         self.setCentralWidget(self.tabs)

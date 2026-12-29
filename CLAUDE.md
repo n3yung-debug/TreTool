@@ -67,6 +67,8 @@ Build in the spec's phases, and update the phase notes below after each one.
 - Assumptions, none confirmed in game:
   - An essence or alloy isn't offered while a weaker version of the same mod is on the item.
   - A Necromancy omen isn't offered when only one side is open or removable (Nick's side rule).
+  - Crystallisation omens aren't combined with Bloodbound Essence or Essence of the Sanguar: the game's ids
+    don't class them as Corrupted Essences (`rules.crystallisation_applies`).
   - Liquid Emotions add a crafted mod like Potent Liquid Contempt does. Crystallisation omens don't
     name them, so they aren't combined.
   - Perfect Essences and Alloys ignore item level, as regular essences do.
@@ -133,3 +135,12 @@ Build in the spec's phases, and update the phase notes below after each one.
 - Uncertain: no real game screenshot has been tried (game font, transparent background, advanced text).
 - Fixed afterwards: headings used to stand in for families, so an essence mod could be planned next to a
   normal mod that excludes it. The mod files were rewritten with families; the mods themselves are the same.
+
+### Ask tab (2026-12-29, asked for by Nick after Phase 5)
+
+- Built: `ask.py` and `ui/ask_view.py`. Offline and rule-based, because the spec rules out accounts and API
+  keys. New facts go in `crafting-rules.md` (its bullets are searched) or `rules.py`, not into canned answers.
+- A verdict needs the item text, mod tables or a rule behind it. Otherwise: closest notes, or "I don't know".
+- Tested: the questions in `tests/test_ask.py`, including typos, slang and a loaded item.
+- Uncertain: which mod Essence of the Breach takes with 3 suffixes and 1 prefix. Guides say any removable
+  mod, Nick recalls only the prefix. The Abyss details come from search excerpts of poe2wiki.
