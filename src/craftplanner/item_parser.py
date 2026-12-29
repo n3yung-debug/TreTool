@@ -18,7 +18,7 @@ _SCALING = re.compile(r"^(\d+)% (Increased|Reduced)$")
 _PROPERTY = re.compile(r"^([A-Z][^:{}]*): (.+)$")
 _QUALITY = re.compile(r"^Quality(?: \((.+)\))?$")
 _REQUIREMENT = re.compile(r"(\d+)(?: \([a-z]+\))? (Str|Dex|Int)\b")
-_TAGGED = re.compile(r"^(.*) \((rune|implicit|enchant|crafted|fractured|desecrated)\)$")
+_TAGGED = re.compile(r"^(.*) \((rune|implicit|enchant|crafted|fractured|desecrated|prefix|suffix)\)$")
 _USAGE = ("Place into ", "Right click ", "Can be ", "Used ")
 _HEADER_WORDS = {"Fractured", "Crafted", "Desecrated", "Implicit", "Unique", "Prefix", "Suffix", "Modifier"}
 
@@ -230,6 +230,11 @@ def _magic_base(item: Item) -> str:
 # --- Copies without "{ ... }" headers -------------------------------------------------------
 
 
+def _told_side(flags: set[str]) -> Side | None:
+    """ "(prefix)" and "(suffix)" aren't in game copies: the screenshot reader adds them."""
+    return next((side for side in Side if side.value in flags), None)
+
+
 def _parse_plain_mods(item: Item, plain: list[list[str]], mods: ClassMods | None, db: ModDb) -> None:
     """The first untagged block after the item level holds the mods; the rest is flavour."""
     if item.rarity is Rarity.NORMAL or item.unidentified:
@@ -261,6 +266,8 @@ def _parse_plain_mods(item: Item, plain: list[list[str]], mods: ClassMods | None
             if "crafted" in flags[start]:
                 sections |= {"Essence", "Perfect Essence / Alloy", "Liquid Emotions"}
             hits = mods.find(lines[start : start + length], sections) if mods else []
+            if told := _told_side(flags[start]):
+                hits = [(ladder, tier) for ladder, tier in hits if ladder.side is told]
             if hits:
                 size = length
                 break
@@ -279,6 +286,8 @@ def _parse_plain_mods(item: Item, plain: list[list[str]], mods: ClassMods | None
         tiers = {(ref.section, ref.name, ref.tier) for ref in mod.matches}
         if len(sides) == 1:
             mod.side = sides.pop()
+        elif not sides:
+            mod.side = _told_side(flags[start])
         if len(tiers) == 1:
             mod.name, mod.tier = mod.matches[0].name, mod.matches[0].tier
         mod.ambiguous = mod.side is None or mod.tier is None

@@ -26,10 +26,11 @@ jobs:
         run: |
           New-Item -ItemType Directory clean | Out-Null
           Copy-Item dist/PoE2CraftPlanner.exe clean
+          Copy-Item tests/fixtures/screens/made_up_ring.png $env:TEMP/ring.png
           $env:PATH = "$env:SystemRoot\System32;$env:SystemRoot"
           Remove-Item Env:pythonLocation, Env:PYTHONHOME, Env:PYTHONPATH -ErrorAction SilentlyContinue
           Set-Location clean
-          $run = Start-Process .\PoE2CraftPlanner.exe -ArgumentList "--self-test", "report.json" -PassThru
+          $run = Start-Process .\PoE2CraftPlanner.exe -ArgumentList "--self-test", "report.json", "$env:TEMP\ring.png" -PassThru
           if (-not $run.WaitForExit(120000)) { $run.Kill(); throw "The exe didn't finish" }
           Get-Content report.json
           if ($run.ExitCode -ne 0) { throw "Self-test failed" }

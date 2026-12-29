@@ -3,11 +3,16 @@
 from pathlib import Path
 
 from PySide6.QtCore import Qt
+from PySide6.QtGui import QDragEnterEvent, QDropEvent, QGuiApplication, QImage
 from PySide6.QtWidgets import (
     QCheckBox,
+    QDialog,
+    QFileDialog,
+    QHBoxLayout,
     QInputDialog,
     QLabel,
     QMainWindow,
+    QMessageBox,
     QPushButton,
     QSplitter,
     QTabWidget,
@@ -22,10 +27,12 @@ from ..item_parser import parse_item
 from ..moddb import ModDb
 from ..models import Item, ModKind
 from ..prices import NinjaClient
+from ..ocr import OcrError, read_image
 from ..settings import Settings
 from .item_view import item_html
 from .plan_view import PlanView
 from .price_view import PriceView
+from .screenshot_dialog import ScreenshotDialog
 
 _HELP = "<p>Hover over an item in game and press Ctrl+Alt+C. It will show up here.</p>"
 _ABOUT = f"""<p><b>PoE2 Craft Planner {__version__}</b></p>
@@ -54,7 +61,17 @@ class MainWindow(QMainWindow):
         left_layout = QVBoxLayout(left)
         left_layout.setContentsMargins(0, 0, 0, 0)
         left_layout.addWidget(self.item_box)
-        left_layout.addWidget(paste)
+        buttons = QHBoxLayout()
+        buttons.addWidget(paste)
+        for label, action in (
+            ("Load screenshot…", self._open_screenshot),
+            ("Screenshot from clipboard", self._clipboard_screenshot),
+        ):
+            button = QPushButton(label)
+            button.clicked.connect(action)
+            buttons.addWidget(button)
+        left_layout.addLayout(buttons)
+        self.setAcceptDrops(True)
 
         self.prices = PriceView(self.settings, folder, client)
         self.planner = PlanView(db, self.settings, lambda: self.prices.book)
@@ -124,6 +141,41 @@ class MainWindow(QMainWindow):
         text, accepted = QInputDialog.getMultiLineText(self, "Paste item text", "Item text:")
         if accepted:
             self.load_text(text)
+
+    # --- screenshots: the fallback when copying isn't possible ---
+
+    def _open_screenshot(self) -> None:
+        path, _ = QFileDialog.getOpenFileName(self, "Load screenshot", "", "Images (*.png *.jpg *.jpeg *.bmp *.webp)")
+        if path:
+            self.load_screenshot(QImage(path))
+
+    def _clipboard_screenshot(self) -> None:
+        image = QGuiApplication.clipboard().image()
+        if image.isNull():
+            text = "There's no picture on the clipboard. Press Win+Shift+S and select just the item box first."
+            QMessageBox.information(self, "Screenshot", text)
+        else:
+            self.load_screenshot(image)
+
+    def dragEnterEvent(self, event: QDragEnterEvent) -> None:
+        if any(url.isLocalFile() for url in event.mimeData().urls()):
+            event.acceptProposedAction()
+
+    def dropEvent(self, event: QDropEvent) -> None:
+        path = next((url.toLocalFile() for url in event.mimeData().urls() if url.isLocalFile()), None)
+        if path:
+            event.acceptProposedAction()
+            self.load_screenshot(QImage(path))
+
+    def load_screenshot(self, image: QImage) -> None:
+        try:
+            lines = read_image(image)
+        except (OcrError, OSError) as error:
+            QMessageBox.warning(self, "Screenshot", f"{error}\n\nCopying the item with Ctrl+Alt+C is more accurate.")
+            return
+        dialog = ScreenshotDialog(image, lines, self.db, self)
+        if dialog.exec() == QDialog.DialogCode.Accepted:
+            self.load_text(dialog.item_text())
 
     def load_text(self, text: str) -> None:
         try:

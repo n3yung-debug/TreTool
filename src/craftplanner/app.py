@@ -1,7 +1,7 @@
 """Entry point: python -m craftplanner.app
 
-With --self-test FILE it loads everything once without showing a window, writes what it found
-to FILE and exits. The packaging workflow uses this to prove the built exe works.
+With --self-test FILE [IMAGE] it loads everything once without showing a window, writes what it found
+to FILE and exits, reading IMAGE with OCR too if given. The packaging workflow uses this to prove the built exe works.
 """
 
 import json
@@ -11,11 +11,13 @@ import traceback
 from datetime import datetime
 from pathlib import Path
 
+from PySide6.QtGui import QImage
 from PySide6.QtWidgets import QApplication, QMessageBox
 
 from . import __version__
 from .clipboard_watch import ClipboardWatcher
 from .moddb import default_db
+from .ocr import read_image
 from .paths import user_dir
 from .planner import target_families
 from .prices import NinjaClient
@@ -47,7 +49,7 @@ def _report_crash(kind, error, trace) -> None:
         QMessageBox.critical(None, "PoE2 Craft Planner", f"Something went wrong: {error}\n\nDetails: {log}")
 
 
-def self_test(app: QApplication, output: Path) -> int:
+def self_test(app: QApplication, output: Path, image: Path | None = None) -> int:
     try:
         db = default_db()
         with tempfile.TemporaryDirectory() as folder:
@@ -63,6 +65,9 @@ def self_test(app: QApplication, output: Path) -> int:
                 "targets": len(target_families(db.get("Rings"), 81)),
                 "frozen": getattr(sys, "frozen", False),
             }
+        if image:
+            report["ocr_lines"] = read_image(QImage(str(image)))
+            report["ok"] = report["ok"] and bool(report["ocr_lines"])
     except Exception:
         report = {"ok": False, "error": traceback.format_exc()}
     output.write_text(json.dumps(report, indent=2), encoding="utf-8")
@@ -71,8 +76,8 @@ def self_test(app: QApplication, output: Path) -> int:
 
 def main() -> int:
     app = QApplication(sys.argv)
-    if len(sys.argv) == 3 and sys.argv[1] == "--self-test":
-        return self_test(app, Path(sys.argv[2]))
+    if len(sys.argv) in (3, 4) and sys.argv[1] == "--self-test":
+        return self_test(app, *map(Path, sys.argv[2:]))
     sys.excepthook = _report_crash
     watcher = ClipboardWatcher(app.clipboard())
     window = MainWindow(default_db(), watcher, user_dir(), NinjaClient())
